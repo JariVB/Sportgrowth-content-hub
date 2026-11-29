@@ -269,3 +269,5 @@ Bijgestuurd:
 **Vr 27/11:** ✅ visitekaartjes besteld bij Vistaprint (juist nummer 0787.731.753, QR getest). Factuur naar Claude → kostenregister.
 
 **Status za 28/11:** vr: ondernemingsnummer gecorrigeerd (0787.731.753), visitekaartjes besteld, shotlist Michelle klaar. Vandaag (gsm): Michelle voor-cijfers + account, cijfers uitslagen, PR #14 mergen. Zo: Kickstart-story. Ma 30/11: carrousel 18u, trendonderzoek, Peter na 16u, uur verkoop 20u.
+
+**Status zo 29/11:** PR #15 gemerged (juist ondernemingsnummer online). Shotlist Michelle met schetsen, zoom, gimbal/micro per shot (vast in zijbalk). Open → vandaag: Michelle voor-cijfers + account (dringend), cijfers uitslagen, Kickstart-story. Ma 30/11: carrousel 18u + story, trendonderzoek, Peter na 16u, uur verkoop 20u.
