@@ -271,3 +271,5 @@ Bijgestuurd:
 **Status za 28/11:** vr: ondernemingsnummer gecorrigeerd (0787.731.753), visitekaartjes besteld, shotlist Michelle klaar. Vandaag (gsm): Michelle voor-cijfers + account, cijfers uitslagen, PR #14 mergen. Zo: Kickstart-story. Ma 30/11: carrousel 18u, trendonderzoek, Peter na 16u, uur verkoop 20u.
 
 **Status zo 29/11:** PR #15 gemerged (juist ondernemingsnummer online). Shotlist Michelle met schetsen, zoom, gimbal/micro per shot (vast in zijbalk). Open → vandaag: Michelle voor-cijfers + account (dringend), cijfers uitslagen, Kickstart-story. Ma 30/11: carrousel 18u + story, trendonderzoek, Peter na 16u, uur verkoop 20u.
+
+**Status ma 30/11 (start nieuwe vaste week):** za/zo: cijfers uitslagen (1.385, beste overslaan 65%), shotlist Michelle met account/voor-cijfers. Vandaag: Kickstart-story (open), trendonderzoek 11u, carrousel 18u + story, Peter na 16u, uur verkoop 20u (10 zaken, 3 padel met voorbeeldfilmpje van Claude). Di 1/12: voorbereiding shoot. Wo 2/12: shoot Michelle 9u, Lokeren 10u30.
