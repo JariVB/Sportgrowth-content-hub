@@ -284,3 +284,5 @@ Bijgestuurd:
 - **Ma 14/12 · MENING · split-screen-carrousel "Prikbord vs. etalage"** (Brian): links ❌ affiche, rechts ✅ dezelfde info als reel met mensen (tornooi, jeugd, sponsor, lessen). Jari: 2 foto's in de studio-opstelling (frons / lach) bij de opnamesessie. Programma: Claude.
 - CTA overal: belofte "binnen 48 uur 3 verbeterpunten". Kickstart-stories: "Nog 2 plaatsen voor een start in januari".
 - Bewaard voor later: "De weddenschap" (Jari vs. vrijwilliger van een klant, 2 reels als collab, volgers stemmen) zodra er een klantclub is.
+
+**Ma 30/11 avond:** ✅ carrousel tijdsprobleem online 18u (nieuwe foto's slides 6-7) + story. ✅ Uur verkoop: 7 contacten, nog geen antwoord. Met voorbeeldfilmpje (nieuw netbeeld IMG_3706 + rally IMG_3707): Hangar Padel, TC De Vallei, Padel9000. DM: AKTIV Gym, The Fighters Academy, Eclips. Mail: Pure Life Studio. LAGO en SGW (Jari kent hen) en GymMAX (vereniging) geschrapt, MVP Padel naar januari, Fitness & Friends en Tom's Gym niet op Instagram. Opvolgen do 3/12 en ma 7/12. Volgende maandag: 10 zaken met gecontroleerd Instagram-account.
