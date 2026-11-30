@@ -70,8 +70,8 @@ Ketens (Basic-Fit, JIMS, Snap Fitness) overgeslagen: marketing zit centraal.
 | 18 | Padel Waasland | Temse | Padel | Playtomic | | |
 | 19 | Padel Company Zele | Zele (Huivelde 74) | Padel (vzw, sinds 2019) | KBO | | |
 | 20 | KAVD Padel | Dendermonde | Padelafdeling atletiekclub | KBO | | |
-| 21 | Fitness & Friends | Zele | Fitness | openingsuren.vlaanderen | | |
-| 22 | Tom's Gym | Zele | Fitness | openingsuren.vlaanderen | | |
+| 21 | Fitness & Friends | Zele | Fitness | openingsuren.vlaanderen | geen Instagram gevonden (30/11) | ✖ overslaan |
+| 22 | Tom's Gym | Zele | Fitness | openingsuren.vlaanderen | geen Instagram gevonden (30/11) | ✖ overslaan |
 | 23 | Easy Fit | Hamme | Fitness | openingsuren.vlaanderen | | |
 | 24 | Fitnessclub Streamline | Hamme | Fitness | openingsuren.vlaanderen | | |
 | 25 | Cross-World | Hamme | Crossfit/functional | openingsuren.vlaanderen | | |
