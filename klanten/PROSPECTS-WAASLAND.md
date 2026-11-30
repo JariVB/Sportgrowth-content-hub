@@ -12,7 +12,7 @@ Status: leeg = nog niets · 👍 account al goed (compliment of overslaan) · �
 |---|---|---|---|---|---|---|
 | 1 | Botz Padel | Lokeren, Sinaai, Sint-Niklaas (De Jasmijn) | 11 velden, 1 abonnement voor 3 locaties, 6 indoor in Sint-Niklaas | botzpadel.be | | ✖ voorlopig: gesprek gehad + 2 reminders, geen reactie (10/11). Niet meer opvolgen; reageren ze zelf, dan graag |
 | 2 | Hangar Padel Club | Beveren (Vesten 43) | Indoor + outdoor, ±9 velden, cafetaria, shop | hangarpadel.be | | |
-| 3 | LAGO Club Padel | Beveren (Pastoor Steenssensstraat 108a) | 3 velden (2 overdekt) | via Playtomic | | |
+| 3 | LAGO Club Padel | Beveren (Pastoor Steenssensstraat 108a) | 3 velden (2 overdekt) | via Playtomic | | ✖ Jari kent hen (30/11): niet koud benaderen |
 | 4 | Pelgrim Padel | Lokeren | Padel | - | | |
 
 ## Scholen en academies (lessen)
@@ -65,7 +65,7 @@ Ketens (Basic-Fit, JIMS, Snap Fitness) overgeslagen: marketing zit centraal.
 
 | # | Zaak | Waar | Wat | Bron | Instagram (volgers · laatste post · reels?) | Status |
 |---|---|---|---|---|---|---|
-| 16 | SGW Padel | Sint-Gillis-Waas (Reepstraat 208a) + Stekene (Brugstraat 33a) | 5 indoor + 1 outdoor, 2 panoramic in Stekene, cafetaria | Playtomic | | |
+| 16 | SGW Padel | Sint-Gillis-Waas (Reepstraat 208a) + Stekene (Brugstraat 33a) | 5 indoor + 1 outdoor, 2 panoramic in Stekene, cafetaria | Playtomic | | ✖ Jari kent hen (30/11): niet koud benaderen |
 | 17 | Boel Padel | Temse | Padel | Playtomic | | |
 | 18 | Padel Waasland | Temse | Padel | Playtomic | | |
 | 19 | Padel Company Zele | Zele (Huivelde 74) | Padel (vzw, sinds 2019) | KBO | | |
