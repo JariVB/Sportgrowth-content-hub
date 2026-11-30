@@ -227,6 +227,13 @@ const S = [
    {id:"E5", t:"Jij en Michelle bekijken samen een take op je gsm (lachen)", c:["half","6 s"]},
    {id:"E6", t:"Selfie met Michelle (foto) voor je story", c:["foto"]}
   ]},
+ {id:"sgm2", nav:"SGM 2", h:"Na de shoot · 2 SGM-reels (10u00)", time:"10 min",
+  note:"Voor de reel van ma 7/12 en de oprichtersreel van do 10/12. Jij alleen, gsm op de gimbal als statief.",
+  items:[
+   {id:"F1", t:"Deur-shot: jij duwt de deur van de fitness open en stapt naar buiten, recht naar de camera (2 takes)", c:["breed","5 s","statisch"], tip:"Gsm 3 m van de deur, op heuphoogte. Start de opname, wacht 1 s, dan pas de deur open. Loop door tot 1 m van de camera."},
+   {id:"F2", t:"3 zinnen in de camera, buiten aan de gevel (2 takes per zin)", c:["half","3 x 4 s"], say:"(1) Een jeugddebuut haalde 26 keer meer weergaven dan een affiche. (2) Mensen delen mensen. Geen affiches. (3) Wil je weten wat jullie club beter kan doen? Reageer ANALYSE.", tip:"Micro op jezelf. Pauze van 2 s tussen de zinnen."},
+   {id:"F3", t:"Rauwe praatvideo in de auto: waarom ik SGM begon (30-40 s, 2 takes)", c:["close","30-40 s","geen script"], say:"Vertel het in je eigen woorden: je geeft al jaren padeltraining en speelt voetbal, je zag elke week clubs vol leven maar met een lege Instagram, en daarom begon je SportGrowth Media. Wat je vandaag bij Michelle deed, is precies dat.", tip:"Gsm in de houder op het dashboard of in je hand, op ooghoogte, 1x. Auto stil, motor uit. Licht van voren (raam). Micro op jezelf."}
+  ]},
  {id:"na", nav:"Daarna", h:"Afsluiten (9u55)", time:"5 min", items:[
   {id:"N1", t:"Michelle bedanken + planning afspreken", say:"Binnen 3 dagen krijg je reel 1 om na te kijken. De andere posts volgen daarna, telkens met de caption en het moment waarop je ze post."},
   {id:"N2", t:"Doorverwijzing vragen", say:"Ken jij nog een zaakvoerder die hier iets aan heeft? Een collega, een andere zaak?"},
@@ -277,12 +284,15 @@ const V={
  E3:{d:topv(dot(100,36,JA,"jij met gimbal"),"2 m · van opzij"),f:frame(`${room}<g transform="translate(92,124)">${pers(0,0,1.7,JA)}<rect x="30" y="20" width="10" height="50" rx="4" fill="#222"/><rect x="24" y="2" width="30" height="20" rx="3" fill="#111" stroke="#00d4ff"/></g>${raster}${guideTxt("half · jij aan het filmen")}`)},
  E4:{d:topv(dot(100,40,MI,"Michelle")+`<circle cx="100" cy="88" r="9" fill="${JA}"/><text class="dlabel" x="122" y="92">jij</text>`,"over je schouder"),f:frame(`${room}${pers(95,100,1,MI,{hair:1})}<rect x="0" y="170" width="120" height="150" rx="50" fill="${JA}"/><rect x="70" y="150" width="70" height="120" rx="8" fill="#111"/><rect x="74" y="156" width="62" height="108" rx="5" fill="${W}"/>${pers(105,195,.6,MI,{hair:1})}${guideTxt("close-up · je scherm in beeld")}`)},
  E5:{d:topv(dot(80,36,JA,"jij")+dot(120,36,MI,"Michelle"),"2 m"),f:frame(`${room}${pers(68,125,1.3,JA)}${pers(116,128,1.25,MI,{hair:1,talk:1})}<rect x="80" y="180" width="26" height="40" rx="4" fill="#111"/>${raster}${guideTxt("half · samen een take bekijken")}`)},
+ F1:{d:topv(dot(100,30,"#8a93b8","deur")+dot(100,52,JA,"jij"),"3 m"),f:frame(`${room}<rect x="45" y="40" width="90" height="170" fill="#ffe9b8" opacity=".25"/><rect x="45" y="40" width="40" height="170" fill="#6b4a32" transform="skewY(-8)"/>${pers(100,120,1.3,JA)}${raster}${guideTxt("breed · deur gaat open, jij stapt naar buiten")}`)},
+ F2:{d:topv(dot(100,36,JA,"jij"),"1,5 m"),f:frame(`<rect width="180" height="320" fill="#9fb4d8"/><rect x="0" y="40" width="180" height="230" fill="#e9e4dc"/>${pers(92,120,2.2,JA,{mic:1,talk:1})}${raster}${guideTxt("half · buiten aan de gevel")}`)},
+ F3:{d:topv(dot(100,36,JA,"jij (bestuurder)"),"armlengte"),f:frame(`<rect width="180" height="320" fill="#2a2f3d"/><rect x="0" y="0" width="180" height="120" fill="#9fb4d8" opacity=".6"/>${pers(90,140,2.6,JA,{mic:1,talk:1})}${raster}${guideTxt("close · in de auto, rauw")}`)},
  E6:{d:topv(dot(85,40,JA,"jij")+dot(115,40,MI,"Michelle"),"armlengte"),f:frame(`${room}${pers(68,140,2.1,JA,{talk:1})}${pers(124,146,2,MI,{hair:1,talk:1})}${guideTxt("selfie · voor je story")}`)}
 };
 const visHtml=id=>{const v=V[id];return v?`<div class="visbox"><div class="vis"><figure>${v.d}<figcaption>Zo sta je</figcaption></figure><figure>${v.f}<figcaption>Zo ziet je beeld eruit</figcaption></figure></div></div>`:"";};
-const ZOOM={A1:"1x",A2:"1x",A3:"1x",A4:"2x",B1:"1x",B2:"1x",B3:"1x",B4:"1x",B5:"1x",C1:"1x",C2:"1x",C3:"0,5x",D1:"1x",D2:"0,5x",D3:"1x",D4:"2x",E1:"1x",E2:"1x",E3:"1x",E4:"1x",E5:"1x",E6:"selfiecamera 0,5x"};
-const TOOL={A1:"Gimbal · bewegen",A2:"Gimbal als statief",A3:"Gimbal als statief",A4:"Uit de hand",B1:"Gimbal als statief",B2:"Gimbal als statief",B3:"Gimbal als statief",B4:"Gimbal · bewegen",B5:"Gimbal als statief",C1:"Gimbal als statief",C2:"Uit de hand",C3:"Gimbal als statief",D1:"Uit de hand",D2:"Gimbal · traag draaien",D3:"Uit de hand (foto)",D4:"Uit de hand",E1:"Gimbal · iemand volgt jou",E2:"Gimbal als statief",E3:"2e gsm (Michelle of lid)",E4:"2e gsm (Michelle of lid)",E5:"2e gsm (Michelle of lid)",E6:"Uit de hand"};
-const MIC={A3:"Michelle",B1:"Michelle",B2:"Michelle",B3:"Michelle",B5:"Michelle",C1:"het lid"};
+const ZOOM={F1:"1x",F2:"1x",F3:"1x",A1:"1x",A2:"1x",A3:"1x",A4:"2x",B1:"1x",B2:"1x",B3:"1x",B4:"1x",B5:"1x",C1:"1x",C2:"1x",C3:"0,5x",D1:"1x",D2:"0,5x",D3:"1x",D4:"2x",E1:"1x",E2:"1x",E3:"1x",E4:"1x",E5:"1x",E6:"selfiecamera 0,5x"};
+const TOOL={F1:"Gimbal als statief",F2:"Gimbal als statief",F3:"Autohouder of hand",A1:"Gimbal · bewegen",A2:"Gimbal als statief",A3:"Gimbal als statief",A4:"Uit de hand",B1:"Gimbal als statief",B2:"Gimbal als statief",B3:"Gimbal als statief",B4:"Gimbal · bewegen",B5:"Gimbal als statief",C1:"Gimbal als statief",C2:"Uit de hand",C3:"Gimbal als statief",D1:"Uit de hand",D2:"Gimbal · traag draaien",D3:"Uit de hand (foto)",D4:"Uit de hand",E1:"Gimbal · iemand volgt jou",E2:"Gimbal als statief",E3:"2e gsm (Michelle of lid)",E4:"2e gsm (Michelle of lid)",E5:"2e gsm (Michelle of lid)",E6:"Uit de hand"};
+const MIC={F2:"jezelf",F3:"jezelf",A3:"Michelle",B1:"Michelle",B2:"Michelle",B3:"Michelle",B5:"Michelle",C1:"het lid"};
 const KEY="sgm-shotlist-michelle-2-12";
 let state={};try{state=JSON.parse(localStorage.getItem(KEY)||"{}")||{}}catch(e){state={}}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(state))}catch(e){document.getElementById("saved").textContent="Vinkjes worden niet bewaard in dit venster."}};
@@ -296,7 +306,7 @@ function render(){
   ${s.note?`<p class="note">${esc(s.note)}</p>`:""}
   <ul class="items">${s.items.map(it=>`<li class="item${state[it.id]?" is-done":""}" data-id="${it.id}">
    <label><input type="checkbox" id="cb-${it.id}" ${state[it.id]?"checked":""}><div class="body">
-   <div class="t">${/^[A-E]\d/.test(it.id)?`<span class="id">${it.id}</span>`:""}${esc(it.t)}</div>
+   <div class="t">${/^[A-F]\d/.test(it.id)?`<span class="id">${it.id}</span>`:""}${esc(it.t)}</div>
    ${(it.c||ZOOM[it.id]||TOOL[it.id])?`<div class="chips">${ZOOM[it.id]?`<span class="chip mv">📷 ${ZOOM[it.id]}</span>`:""}${TOOL[it.id]?`<span class="chip app">${TOOL[it.id]}</span>`:""}${MIC[it.id]?`<span class="chip app mimo">🎙 micro op ${MIC[it.id]}</span>`:""}${(it.c||[]).map(c=>`<span class="chip">${esc(c)}</span>`).join("")}</div>`:""}
    ${it.say?`<div class="say"><q>${esc(it.say)}</q></div>`:""}
    ${it.tip?`<div class="tip">${esc(it.tip)}</div>`:""}
