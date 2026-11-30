@@ -273,3 +273,14 @@ Bijgestuurd:
 **Status zo 29/11:** PR #15 gemerged (juist ondernemingsnummer online). Shotlist Michelle met schetsen, zoom, gimbal/micro per shot (vast in zijbalk). Open → vandaag: Michelle voor-cijfers + account (dringend), cijfers uitslagen, Kickstart-story. Ma 30/11: carrousel 18u + story, trendonderzoek, Peter na 16u, uur verkoop 20u.
 
 **Status ma 30/11 (start nieuwe vaste week):** za/zo: cijfers uitslagen (1.385, beste overslaan 65%), shotlist Michelle met account/voor-cijfers. Vandaag: Kickstart-story (open), trendonderzoek 11u, carrousel 18u + story, Peter na 16u, uur verkoop 20u (10 zaken, 3 padel met voorbeeldfilmpje van Claude). Di 1/12: voorbereiding shoot. Wo 2/12: shoot Michelle 9u, Lokeren 10u30.
+
+**Trendonderzoek 30/11 → posts (Claude beslist, CONTENTSYSTEEM 5q + 5r):**
+- **Ma 7/12 18u · MENING · reel "Een jeugddebuut haalde 26x meer weergaven dan een affiche." (18-20 s)** — vervangt de caption-reel.
+  Beeld: frame 0 = deur van het clubhuis/zaal gaat open, Jari stapt naar buiten (Tyler), tekst staat al in beeld. Daarna elke ±1 s een nieuw beeld (Kallaway): 3 screenshots met cijfers (HO Kalken 37,5K, KFC Merelbeke 114K, padelevent 306K) vliegen in, tegenover een affiche "4 likes". Slot Jari: "Mensen delen mensen. Geen affiches."
+  Jari filmt: wo 2/12 na Michelle, 2 takes deur-shot (gsm op gimbal als statief, 1x, 3 m) + 3 zinnen in de camera. Programma: Claude maakt het (gratis).
+  CTA: "Reageer ANALYSE en je krijgt binnen 48 uur 3 verbeterpunten voor jullie club."
+- **Di 8/12 18u · ACHTER DE SCHERMEN · "Zo ziet een filmdag bij een fitnesszaak eruit" (20 s)**: beelden 2/12 (E1-E5 + Michelle), elke ±1 s een cut. Programma: Claude.
+- **Do 10/12 18u · OPRICHTER · rauw (Brian 4,5x): praatvideo uit de auto (30-40 s)** "Waarom ik naast het lesgeven een bureau voor sportzaken begon." Jari filmt wo 2/12 in de auto na Michelle (gsm op het dashboard of in de hand, 1x, geen script, 2 takes). Opening: deur-shot E1 (binnenwandelen). Programma: Claude (ondertitels, geen studio).
+- **Ma 14/12 · MENING · split-screen-carrousel "Prikbord vs. etalage"** (Brian): links ❌ affiche, rechts ✅ dezelfde info als reel met mensen (tornooi, jeugd, sponsor, lessen). Jari: 2 foto's in de studio-opstelling (frons / lach) bij de opnamesessie. Programma: Claude.
+- CTA overal: belofte "binnen 48 uur 3 verbeterpunten". Kickstart-stories: "Nog 2 plaatsen voor een start in januari".
+- Bewaard voor later: "De weddenschap" (Jari vs. vrijwilliger van een klant, 2 reels als collab, volgers stemmen) zodra er een klantclub is.

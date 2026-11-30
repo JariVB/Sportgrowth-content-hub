@@ -359,3 +359,6 @@ Na elk trendonderzoek bepaalt Claude per post het soort video, de beelden en het
 - **Kickstart:** Claude levert bestanden + captions, de klant post zelf en nodigt SGM uit als bijdrager. Jari aanvaardt.
 - **Maandpakket:** toegang via Meta Business Suite (geen wachtwoorden), Jari plant de posts in vanaf het account van de klant.
 - Na elke collab: highlight van die klant aanvullen.
+
+## 5u. Vaste CTA met belofte (30/11)
+"Reageer ANALYSE (of stuur het in een DM) en je krijgt binnen 48 uur 3 verbeterpunten voor jullie club." Altijd de concrete belofte erbij. Schaarste in stories/aanbod: "Nog X plaatsen voor een start in januari".

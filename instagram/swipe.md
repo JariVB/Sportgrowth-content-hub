@@ -18,7 +18,19 @@ Werkwijze (vanaf 9/11):
 | @collabclub___ | clubsocials AU, 383 | meest vergelijkbaar met SGM: amateurclubs, reviews-highlight, los eventpakket |
 | @therealbrianmark | social media coach VS, 778K · vaste leermeester (Jari 24/11) | confronterende stelling in de camera, reactiewoord, split-screen-carrousel (2 beelden per slide, zin loopt van boven naar onder: 3.572x gedeeld) |
 | @kallawaymarketing | short-form strateeg (Kallaway), auteur van "Short-Form Storytelling Principles" (basis van onze scriptcheck 5p) · Jari 26/11 | hooks, opbouw van een verhaal in 30-60 s, visuele afwisseling |
+| @socialclips.nl | short-form bureau MKB, NL, 884 | case met cijfer vooraan (4x), klantnamen in bio, highlights Reviews/Virals, teamhumor |
 | @padelmyvibe | padel lifestyle | persoonlijk verhaal, "If I had to build a community for a padel club" |
+
+## Lessen 30/11 (Drive "SGM trendonderzoek 2026-11-30")
+1. **Reactiewoord met een tastbare belofte** wint: Kallaway "AUDIT" 3.151 reacties, Brian "HOOKS" 702, house.of.ag "event" 575 (template). Voor SGM: "Reageer ANALYSE en je krijgt binnen 48 uur 3 verbeterpunten voor jullie club." (geen freebie/template, wel een concrete belofte).
+2. **Case met een cijfer in de eerste zin**: @socialclips.nl (NL) 4x met "Dit is hoe we 1 miljoen views behaalden voor Auto Ventura". Klantnamen in bio + highlight Reviews. → SGM: case Jan Stilten / FLAXX / straks Michelle met het cijfer vooraan.
+3. **Schaarste + seizoensmoment**: "limited spots", "70% uitverkocht". → "Nog 2 plaatsen voor een start in januari".
+4. **Elke klantreel als collab** (Kallaway 186K, Sporting Social Club 26x, 4/6 clubtoppers). Bevestigt 5t.
+5. **Rauw en persoonlijk**: Brian 4,5x met praatvideo uit de auto ("Love the new content style"). SocialClips scoort met teamuitje en weddenschap.
+6. **Beeld (Tyler/Kallaway)**: beweging via een fysiek object in frame 0 (deur gaat open, Tyler stapt naar buiten: 109K, 7,6x). Kallaway: elke ±1 s iets nieuws (cut, tekst, label). Praatvideo opent nooit met een stilstaand gezicht.
+**Clubs:** jeugddebuut HO Kalken 37,5K (26x) · penaltysave Merelbeke 114K via collab met @eersteafdeling_vv · MVP Padel event 306K (43x, collab, "70% uitverkocht") · Padel 4U2 x Garrincha raadwedstrijd 36,9K (13x) · KFC Vrasene coachcitaat-humor 3,3x.
+**Klantformats:** mijlpaal-reel binnen 48u (debuut, 100e match) · partnercollab met actie (raden, tag, deel) · humor met coachcitaat op wedstrijdbeeld.
+Niet overnemen: templates/guides/giveaways als lokker, Black Friday-korting, academy/coaching.
 
 ## Lessen 23/11 · agencies (Drive "SGM trendonderzoek 2026-11-23", 10 agencies + 6 clubs)
 Wij: 101 volgers, mediaan ±580. Ter vergelijking: kleine sportagencies (600-2.000 volgers) zitten op een mediaan van 1.700-7.000.
