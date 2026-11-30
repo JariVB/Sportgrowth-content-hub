@@ -9,7 +9,7 @@ const S = [
  ['De meeste clubs hebben geen Instagram‑probleem.', 'Ze hebben een <c>tijdsprobleem</c>.'],
  ['Iedereen weet dat een filmpje beter werkt', 'dan een affiche.'],
  ['Maar de vrijwilliger die het moet doen', 'werkt al <c>40 uur</c> per week.'],
- ['Dus wordt het om <c>23u</c>', 'nog snel een affiche in Canva.'],
+ ['Dus wordt het om <c>23u</c>', 'nog snel een AI-affiche. Net als alle andere clubs.'],
  ['En dan zegt het bestuur:', '“Instagram werkt niet voor ons.”'],
  ['Instagram werkt wel.', 'Er is gewoon <c>niemand</c> die er tijd voor heeft.'],
  ['Dat is precies wat <c>wij</c> overnemen.', 'Wij filmen, maken en posten.'],
