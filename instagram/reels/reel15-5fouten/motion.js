@@ -76,15 +76,15 @@ window.render=function(t){
  show($('pr'),t,5.1,21.55,'flex');[...$('pr').children].forEach((e,i)=>e.className=(t>=K[i][1])?'on':'');
  // kaarten
  K.forEach(([id,a,b])=>{const e=$(id);show(e,t,a,b,'flex');const k=eb(p(t,a,a+0.3));e.style.transform='translateX('+(1-k)*-700+'px)';e.style.opacity=Math.min(1,k*2)*(1-p(t,b-0.15,b));});
- $('k5x').innerHTML=t<17.7?'De grootste':'Je vraagt nooit<br>om te reageren';
+ $('k5x').innerHTML=t<18.15?'De grootste':'Je vraagt nooit<br>om te reageren';
  // visuals onder de kaart
- const V=[['v1',5.25,6.95],['v2',7.1,8.8],['v3',9.0,12.55],['v4',12.8,15.9],['v5',17.7,21.55]];
+ const V=[['v1',5.25,6.95],['v2',7.1,8.8],['v3',9.0,12.55],['v4',12.8,15.9],['v5',18.2,21.55]];
  V.forEach(([id,a,b])=>{const e=$(id);show(e,t,a,b,'flex');const k=eb(p(t,a,a+0.35));e.style.transform='translateY('+(1-k)*400+'px) scale('+(.8+.2*k)+') rotate('+((id==='v1'?-5:id==='v4'?4:0)*k)+'deg)';e.style.opacity=Math.min(1,k*2)*(1-p(t,b-0.15,b));});
  [['x1',5.9],['x2',7.8]].forEach(([id,s])=>{const k=eb(p(t,s,s+0.25));$(id).style.opacity=cl(k*2);$(id).style.transform='scale('+(2-k)+')';});
  [...cal.children].forEach((d,i)=>{const w=i%7;const wk=Math.floor(i/7);d.className=(wk===0&&(w===0||w===2||w===4)&&t>=9.3+w*0.12)?'d on':'d';});
- cal.style.opacity=1;if(t>10.8){[...cal.children].forEach((d,i)=>{if(i>=7)d.style.background=(t>10.8+(i-7)*0.05)?'#cfd5e0':'#e4e8f0';});}
+ cal.style.opacity=1;if(t>11.2){[...cal.children].forEach((d,i)=>{if(i>=7)d.style.background=(t>11.2+(i-7)*0.05)?'#cfd5e0':'#e4e8f0';});}
  {const s=Math.min(3,Math.floor(p(t,12.8,15.3)*3.99));$('tm').textContent='0:0'+s;$('sw').style.transform='translateY('+(-260*eo(p(t,14.2,14.8)))+'px)';$('sw').style.opacity=1-p(t,14.6,14.9);}
- $('rc').textContent=t<19.7?'0 reacties':'0 reacties 🦗';
+ $('rc').textContent=t<20.4?'0 reacties':'0 reacties 🦗';
  // ondertitels
  const s=SUBS.find(x=>t>=x[0]-0.05&&t<x[1]);show($('sub'),t,0,E,'flex');$('sub').style.visibility=s?'visible':'hidden';if(s){$('stx').textContent=s[2];$('sub').style.transform='scale('+(.88+.12*eo(p(t,s[0]-.05,s[0]+.1)))+')';}
  show($('end'),t,E,99,'flex');$('end').style.opacity=eo(p(t,E,E+0.3));

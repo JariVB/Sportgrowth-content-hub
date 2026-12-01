@@ -11,7 +11,7 @@ pop=lambda t:math.exp(-t*25)*math.sin(2*math.pi*(500+700*math.exp(-t*20))*t)
 ding=lambda t:math.exp(-t*6)*(math.sin(2*math.pi*1320*t)+0.5*math.sin(2*math.pi*1980*t))
 add(0.0,thud,0.6,0.9); add(2.55,pop,0.3,0.5)
 for t in [5.10,6.95,8.80,12.55,15.90,21.55]: add(t-0.05,whoosh(.3),0.3,0.45)
-for t in [5.25,7.1,9.0,12.8,17.7]: add(t+0.2,pop,0.3,0.4)
+for t in [5.25,7.1,9.0,12.8,18.2]: add(t+0.2,pop,0.3,0.4)
 add(5.9,thud,0.5,0.6); add(7.8,thud,0.5,0.6); add(15.9,thud,0.6,0.8)
 add(24.4,thud,0.8,0.9); add(24.55,ding,0.6,0.35)
 pk=max(abs(x) for x in L);g=0.8/pk
