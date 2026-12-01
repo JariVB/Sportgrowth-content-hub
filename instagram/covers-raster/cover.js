@@ -10,6 +10,7 @@ const C = [
  ['december', 'Clubtip · december', ['Welke 4 posts', 'vergeet je club'], 'in december?', false],
  ['uitslagen', 'Mening', ['Voetbalclubs,', 'stop met enkel'], 'uitslagen posten', false],
  ['splitscreen', 'Amateur vs pro', ['Zelfde tornooi.', 'Welke post'], 'vult het?', false],
+ ['5fouten', 'Clubtip · checklist', ['5 fouten op', 'de Instagram'], 'van je club', false],
 ];
 (async () => {
   const b = await chromium.launch(); const p = await b.newPage({ viewport: { width: 1080, height: 1920 } });
