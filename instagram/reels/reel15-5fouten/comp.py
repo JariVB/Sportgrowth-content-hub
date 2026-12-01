@@ -5,7 +5,7 @@ import sys, subprocess, numpy as np, cv2, mediapipe as mp
 from mediapipe.tasks.python import vision, BaseOptions
 M, OUT = sys.argv[1:3]
 B = '/home/user/Sportgrowth-content-hub/instagram/studio/beeble/5fouten-deel%d.mp4'
-BGP = '/home/user/Sportgrowth-content-hub/instagram/studio/v2/studio-groot-sgm.png'  # de grote studio (CLAUDE.md)
+BGP = '/home/user/Sportgrowth-content-hub/instagram/studio/v2/studio-groot-sgm-leeg.png'  # de grote studio (CLAUDE.md), bureau zonder laptop/micro/tas
 # (deel, start in deel, duur, zoom)  · tijden uit IMG_3552 (deel1 = 1.1 s, deel2 = 11.3 s, deel3 = 19.25 s)
 SEG = [(1,0.15,5.10,1.00),(1,5.90,1.85,1.14),(1,8.10,1.85,1.00),(2,0.20,3.75,1.14),
        (2,4.50,3.35,1.00),(3,0.10,5.65,1.14),(3,6.30,2.85,1.00)]
@@ -40,6 +40,9 @@ for si, (p, ss, du, z) in enumerate(SEG):
         m = m if prev is None else a*m + (1-a)*prev; prev = m
         pm = cv2.resize(m, (round(W*PS), round(H*PS)))[PY:PY+H, PX:PX+W]
         pi = cv2.resize(im, (round(W*PS), round(H*PS)), interpolation=cv2.INTER_CUBIC)[PY:PY+H, PX:PX+W]
+        hsv = cv2.cvtColor(pi, cv2.COLOR_BGR2HSV)  # witte tafel uit de bron (onderaan) niet meenemen
+        wit = (hsv[..., 1] < 45) & (hsv[..., 2] > 140); wit[:1650] = False
+        pm = pm * (1 - cv2.GaussianBlur(wit.astype(np.float32), (9, 9), 0))
         mm = pm[..., None]; pf = pi.astype(np.float32) * np.array([0.92, 0.95, 1.0])
         edge = np.clip(mm - cv2.GaussianBlur(pm, (31,31), 0)[..., None], 0, 1) * .5
         o = bg*(1-mm) + pf*mm; o = o*(1-edge) + bgb*edge
