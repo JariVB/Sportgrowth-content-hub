@@ -5,16 +5,17 @@ import sys, subprocess, numpy as np, cv2, mediapipe as mp
 from mediapipe.tasks.python import vision, BaseOptions
 M, OUT = sys.argv[1:3]
 B = '/home/user/Sportgrowth-content-hub/instagram/studio/beeble/5fouten-deel%d.mp4'
-BGP = '/home/user/Sportgrowth-content-hub/instagram/studio/studio-sgm-zonderstoel.png'
+BGP = '/home/user/Sportgrowth-content-hub/instagram/studio/v2/studio-groot-sgm.png'  # de grote studio (CLAUDE.md)
 # (deel, start in deel, duur, zoom)  · tijden uit IMG_3552 (deel1 = 1.1 s, deel2 = 11.3 s, deel3 = 19.25 s)
 SEG = [(1,0.15,5.10,1.00),(1,5.90,1.85,1.14),(1,8.10,1.85,1.00),(2,0.20,3.75,1.14),
        (2,4.50,3.35,1.00),(3,0.10,5.65,1.14),(3,6.30,2.85,1.00)]
-W, H, Y0 = 1080, 1920, 330
+W, H = 1080, 1920; PS, PX, PY = 1.15, 81, 80  # Jari groot aan het bureau, hoofd ±y 520 (zoals reel 12-13)
 seg = vision.ImageSegmenter.create_from_options(vision.ImageSegmenterOptions(
     base_options=BaseOptions(model_asset_path=M), output_confidence_masks=True))
-bg = cv2.GaussianBlur(cv2.imread(BGP), (0,0), 9).astype(np.float32) * 0.85
+g = cv2.resize(cv2.imread(BGP), (1458, 2592), interpolation=cv2.INTER_CUBIC)[50:50+H, 189:189+W]  # studio x1,35
+bg = cv2.GaussianBlur(g, (0,0), 2.5).astype(np.float32) * 0.95
 bgb = cv2.GaussianBlur(bg, (41,41), 0)
-yy, xx = np.mgrid[0:H, 0:W]; d = np.sqrt(((xx-W*.5)/W)**2 + ((yy-H*.42)/H)**2)
+yy, xx = np.mgrid[0:H, 0:W]; d = np.sqrt(((xx-W*.5)/W)**2 + ((yy-H*.40)/H)**2)
 VIG = np.clip(1 - 0.55*d**2*2.2, 0.55, 1)[..., None]
 wr = subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r','30','-i','-',
                        '-c:v','libx264','-crf','16','-preset','fast','-pix_fmt','yuv420p',OUT], stdin=subprocess.PIPE)
@@ -37,8 +38,8 @@ for si, (p, ss, du, z) in enumerate(SEG):
         m = cv2.GaussianBlur(cv2.erode(m, np.ones((5,5), np.uint8)), (9,9), 0)
         a = 0.85 if si == 0 else 0.55
         m = m if prev is None else a*m + (1-a)*prev; prev = m
-        pm = np.zeros((H, W), np.float32); pi = np.zeros_like(im)
-        pm[Y0:] = m[:H-Y0]; pi[Y0:] = im[:H-Y0]
+        pm = cv2.resize(m, (round(W*PS), round(H*PS)))[PY:PY+H, PX:PX+W]
+        pi = cv2.resize(im, (round(W*PS), round(H*PS)), interpolation=cv2.INTER_CUBIC)[PY:PY+H, PX:PX+W]
         mm = pm[..., None]; pf = pi.astype(np.float32) * np.array([0.92, 0.95, 1.0])
         edge = np.clip(mm - cv2.GaussianBlur(pm, (31,31), 0)[..., None], 0, 1) * .5
         o = bg*(1-mm) + pf*mm; o = o*(1-edge) + bgb*edge
@@ -51,7 +52,7 @@ for si, (p, ss, du, z) in enumerate(SEG):
         if si == 0 and t < HOLD - 1e-6: continue
         if zz != 1.0:  # punch-in op het gezicht, verbergt de sprong tussen takes
             zw, zh = round(W*zz), round(H*zz); big = cv2.resize(f, (zw, zh), interpolation=cv2.INTER_CUBIC)
-            cx, cy = round(540*zz), round(1050*zz); f = big[cy-1050:cy-1050+H, cx-540:cx-540+W]
+            cx, cy = round(540*zz), round(850*zz); f = big[cy-850:cy-850+H, cx-540:cx-540+W]
         reps = round(HOLD*30) + 1 if (si == 0 and abs(t - HOLD) < 1e-6) else 1
         for _ in range(reps): wr.stdin.write(f.tobytes()); n += 1
 wr.stdin.close(); wr.wait(); print('frames', n, 'duur', n/30)

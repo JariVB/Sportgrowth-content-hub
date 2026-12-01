@@ -15,17 +15,17 @@ const html = `<style>
 @font-face{font-family:Rj;src:url(${f64(F+'/rajdhani-700.woff2')})}@font-face{font-family:In;src:url(${f64(F+'/inter-var.woff2')})}
 body{margin:0;background:transparent}#c{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:In}
 .a{position:absolute;display:none}
-#t{left:0;right:0;top:150px;text-align:center}
+#t{left:0;right:0;top:110px;text-align:center}
 #t .n{font:700 230px/0.85 Rj;color:#3fe0ff;text-shadow:0 0 40px rgba(63,224,255,.55),0 14px 40px rgba(0,0,0,.6)}
 #t .l{font:700 74px/1 Rj;color:#fff;text-transform:uppercase;letter-spacing:1px;text-shadow:0 10px 30px rgba(0,0,0,.6);margin-top:6px}
-#lz{left:0;right:0;top:560px;text-align:center}#lz b{display:inline-block;font:800 46px In;color:#0d1b3e;background:#ffd23f;padding:14px 26px;border-radius:18px;box-shadow:0 18px 40px rgba(0,0,0,.45)}
+#lz{left:0;right:0;top:1150px;text-align:center}#lz b{display:inline-block;font:800 46px In;color:#0d1b3e;background:#ffd23f;padding:14px 26px;border-radius:18px;box-shadow:0 18px 40px rgba(0,0,0,.45)}
 #pr{left:0;right:0;top:120px;display:flex;justify-content:center;gap:16px}
 #pr i{display:block;width:96px;height:12px;border-radius:8px;background:rgba(255,255,255,.25)}#pr i.on{background:#3fe0ff;box-shadow:0 0 16px rgba(63,224,255,.7)}
 .k{left:60px;right:60px;top:180px;display:flex;align-items:center;gap:26px}
 .k .b{flex:none;width:150px;height:150px;border-radius:34px;background:#ff3b30;color:#fff;font:700 120px/150px Rj;text-align:center;box-shadow:0 20px 50px rgba(0,0,0,.5)}
 .k .x{font:800 62px/1.08 In;color:#fff;text-shadow:0 8px 30px rgba(0,0,0,.7)}
 #k5 .b{background:#ffd23f;color:#0d1b3e}#k6 .b{background:#00d4ff;color:#0d1b3e;font-size:90px}
-.v{left:0;right:0;top:400px;display:flex;justify-content:center}
+.v{left:0;right:0;top:1090px;display:flex;justify-content:center}
 .card{background:#fff;border-radius:24px;box-shadow:0 26px 60px rgba(0,0,0,.55);padding:18px 22px;color:#0d1b3e}
 #v1 .card{width:250px;height:300px;padding:0;overflow:hidden;position:relative;background:linear-gradient(170deg,#ffb84d,#e8513a)}
 #v1 .card .pt{position:absolute;left:18px;right:18px;top:30px;font:700 52px/0.95 Rj;color:#fff;text-transform:uppercase}
