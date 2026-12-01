@@ -22,7 +22,10 @@ wr = subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bg
 rng = np.random.default_rng(3); n = 0
 # Opening (segment 0): handgebaar '5' is wazig tijdens het op- en neergaan.
 # 0-0,5 s: stilstaand beeld van de open hand (0,5 s) · 0,85-1,55 s: punch-in op het gezicht (hand uit beeld).
-HOLD, ZIN = 0.5, (0.85, 1.55, 1.5)
+HOLD = 0.5
+def zin(t):  # vloeiende camerazoom (1,0 -> 1,3 -> 1,0) terwijl de hand zakt
+    e = lambda x: 0.5 - 0.5*np.cos(np.pi*min(max(x, 0), 1))
+    return 1 + 0.3*(e((t-0.75)/0.35) - e((t-1.55)/0.6))
 for si, (p, ss, du, z) in enumerate(SEG):
     rd = subprocess.Popen(['ffmpeg','-v','error','-ss',str(ss),'-i',B % p,'-t',str(du),'-vf','scale=1080:1920:flags=lanczos',
                            '-r','30','-f','rawvideo','-pix_fmt','bgr24','-'], stdout=subprocess.PIPE)
@@ -51,11 +54,11 @@ for si, (p, ss, du, z) in enumerate(SEG):
         x = np.clip(x*.96 + .02, 0, 1) * VIG + rng.normal(0, .010, (H, W, 1))
         f = np.clip(x*255, 0, 255).astype(np.uint8)
         t = k / 30; k += 1
-        zz = ZIN[2] if (si == 0 and ZIN[0] <= t < ZIN[1]) else z
+        zz = zin(t) if si == 0 else z
         if si == 0 and t < HOLD - 1e-6: continue
-        if zz != 1.0:  # punch-in op het gezicht, verbergt de sprong tussen takes
+        if abs(zz - 1.0) > 1e-3:  # punch-in op het gezicht, verbergt de sprong tussen takes
             zw, zh = round(W*zz), round(H*zz); big = cv2.resize(f, (zw, zh), interpolation=cv2.INTER_CUBIC)
-            cx, cy = round(540*zz), round(850*zz); f = big[cy-850:cy-850+H, cx-540:cx-540+W]
+            fy = 780 if si == 0 else 850; cx, cy = round(540*zz), round(fy*zz); f = big[cy-fy:cy-fy+H, cx-540:cx-540+W]
         reps = round(HOLD*30) + 1 if (si == 0 and abs(t - HOLD) < 1e-6) else 1
         for _ in range(reps): wr.stdin.write(f.tobytes()); n += 1
 wr.stdin.close(); wr.wait(); print('frames', n, 'duur', n/30)
