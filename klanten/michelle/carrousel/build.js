@@ -11,7 +11,7 @@ const S = [
  ['s3.jpg', '50%', 'JE COACH', 'Je traint<br>nooit alleen', 'Ik ken je, ik weet wat je doel is en ik zet alles voor je klaar.'],
  ['s4.jpg', '50%', 'OP MAAT', 'Jouw training,<br>jouw tempo', 'E-FIT, I Ventri, wrap, kracht of cardio. Je doet wat jij nodig hebt.'],
  ['s5.jpg', '12%', 'NIEUW', 'EMS + Cryo<br>in 1 toestel', 'EMS voor stevige spieren en huid. Cryo voor de vetcellen.'],
- ['s6.jpg', '30%', 'CINDY · LID', 'Cindy liep de<br>10 Miles in Gent', '"Dankzij haar heb ik de 10 Miles in Gent kunnen lopen. Zonder haar was het mij niet gelukt."'],
+ ['s6.jpg', '50%', 'CINDY · LID', 'Cindy liep de<br>10 Miles in Gent', '"Dankzij haar heb ik de 10 Miles in Gent kunnen lopen. Zonder haar was het mij niet gelukt."'],
  ['s7.jpg', '50%', 'START IN JANUARI', 'Zin om<br>te starten?', 'Reageer START en ik stuur je een bericht 👇', 'cta'],
 ];
 (async () => {
