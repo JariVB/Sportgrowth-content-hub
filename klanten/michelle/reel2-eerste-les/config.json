@@ -1,7 +1,10 @@
-{"naam":"michelle-reel2-eerste-les","dur":24.6,
+{"naam":"michelle-reel2-eerste-les","dur":26.1,
  "segs":[["IMG_3917",0.8,3.5,1],["IMG_3874",3.5,2.5,0.3],["IMG_3876",16.0,2.0,0.3],["IMG_3877",10.0,2.0,0.3],
-         ["IMG_3879",10.0,2.0,0.3],["IMG_3890",22.0,2.5,0.3],["IMG_3892",8.0,2.0,0.3],["IMG_3895",10.0,2.0,0.3],["IMG_3926",0.9,4.2,1]],
- "title":[0,3.5,"E-FIT · JANUARI","Je eerste<br>les"],
- "chips":[[3.6,6.0,"1 · <i>Pak aan</i>"],[6.0,10.0,"2 · <i>Bevochtigen en aansluiten</i>"],[10.0,18.5,"3 · <i>Trainen met Michelle</i>"]],
- "subs":[[0.2,1.6,"Nieuw in januari?"],[1.8,3.4,"Zo verloopt je eerste les"],[18.75,20.3,"Wie neem jij mee in januari?"],[20.55,22.6,"Tag de persoon hieronder 👇"]],
- "end":{"t":22.7,"k":"VANAF JANUARI","h":"Je eerste<br>les","dm":"Stuur TEST in een bericht 📩"}}
+         ["IMG_3890",22.0,2.0,0.3],["IMG_3859",12.0,2.0,0.3],["DJI_20261202_105511_010_video",0.0,2.0,0.3],["IMG_3900",10.0,2.0,0.3],["IMG_3861",2.0,2.0,0.3],
+         ["IMG_3926",0.9,4.2,1]],
+ "title":[0,3.5,"JANUARI","Je eerste<br>les"],
+ "chips":[[3.6,6.0,"1 · <i>Omkleden</i>"],[6.0,10.0,"2 · <i>Klaarzetten met Michelle</i>"],
+          [10.0,12.0,"3 · Jouw training: <i>E-FIT</i>"],[12.0,14.0,"3 · Jouw training: <i>I Ventri</i>"],[14.0,16.0,"3 · Jouw training: <i>Wrap</i>"],
+          [16.0,18.0,"3 · Jouw training: <i>kracht</i>"],[18.0,20.0,"3 · Jouw training: <i>cardio</i>"]],
+ "subs":[[0.2,1.6,"Nieuw in januari?"],[1.8,3.4,"Zo verloopt je eerste les"],[20.25,22.2,"Wie neem jij mee in januari?"],[22.55,24.1,"Tag de persoon hieronder 👇"]],
+ "end":{"t":24.2,"k":"VANAF JANUARI","h":"Je eerste<br>les","dm":"Stuur TEST in een bericht 📩"}}
