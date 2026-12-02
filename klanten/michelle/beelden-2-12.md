@@ -12,9 +12,9 @@
 | IMG_3874-3879, 3884-3895, DJI 0939-0941 | Lid in blauw EMS-pak: aankleden, aansluiten met tablet, loopband, roeien, toestellen | Reel 2 (eerste les) |
 | IMG_3859-3863, 3867, 3900 | Leden op loopband, crosstrainer, beenpers, lat pull | B-roll |
 | IMG_3864-3873, 3888-3889 | Ruimte: trap, overzicht, toog met producten, E-FIT-stand | B-roll, carrousel |
-| IMG_3896 (29 s) | Lid 1: "knus en gezellig, nooit mega druk, Michelle kent je, heel persoonlijk" | Reel 3 |
-| IMG_3897 (21 s) | Lid 2 (blauw pak): "familiale sfeer … luistert naar je vragen en zorgen" | Reel 3 |
-| IMG_3899 (16 s) | Lid 3: "Dankzij haar heb ik de 10 Miles in Gent kunnen lopen" | Reel 3 (sterkste zin) |
+| IMG_3896 (29 s) | Eva (take 2): "knus en gezellig, nooit mega druk, Michelle kent je, heel persoonlijk" | Reel 3 |
+| IMG_3897 (21 s) | Eva (blauw pak, take 1): "familiale sfeer … luistert naar je vragen en zorgen" | Reel 3 |
+| IMG_3899 (16 s) | Cindy: "Dankzij haar heb ik de 10 Miles in Gent kunnen lopen" | Reel 3 (sterkste zin) |
 | IMG_3898, 4249-4254, image00004-6 | Jari filmt, achter de schermen (selfies lid met micro) | BTS-reel SGM di 8/12 |
 | DJI 1054-1055 | Jari aan het werk (bordeaux trui), drukpak-detail | BTS-reel SGM |
 | IMG_3936 (26 s) | F1 deur-shot + F2: "Mensen delen mensen. Geen affiches. … Reageer ANALYSE." (zin 1 ontbreekt) | Reel SGM ma 7/12 |
