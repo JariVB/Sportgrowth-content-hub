@@ -6,10 +6,10 @@ const f64 = p => 'data:font/woff2;base64,' + fs.readFileSync(p).toString('base64
 const img = p => 'data:image/jpeg;base64,' + fs.readFileSync(__dirname + '/beelden/' + p).toString('base64');
 // [beeld, object-position y, kicker, titel, tekst, cover?]
 const S = [
- ['s1.jpg', '45%', 'LOKEREN · JANUARI', 'Starten<br>in januari?', 'Zo ziet het eruit bij ons 👉', 'cover'],
+ ['s1.jpg', '50%', 'LOKEREN · JANUARI', 'Starten<br>in januari?', 'Zo ziet het eruit bij ons 👉', 'cover'],
  ['s2.jpg', '48%', 'WELKOM', 'Een fitness<br>zonder drukte', 'Klein, rustig en gezellig. Hier ben je geen nummer.'],
- ['s3.jpg', '30%', 'JE COACH', 'Je traint<br>nooit alleen', 'Ik ken je, ik weet wat je doel is en ik zet alles voor je klaar.'],
- ['s4.jpg', '55%', 'OP MAAT', 'Jouw training,<br>jouw tempo', 'E-FIT, I Ventri, wrap, kracht of cardio. Je doet wat jij nodig hebt.'],
+ ['s3.jpg', '50%', 'JE COACH', 'Je traint<br>nooit alleen', 'Ik ken je, ik weet wat je doel is en ik zet alles voor je klaar.'],
+ ['s4.jpg', '50%', 'OP MAAT', 'Jouw training,<br>jouw tempo', 'E-FIT, I Ventri, wrap, kracht of cardio. Je doet wat jij nodig hebt.'],
  ['s5.jpg', '12%', 'NIEUW', 'EMS + Cryo<br>in 1 toestel', 'EMS voor stevige spieren en huid. Cryo voor de vetcellen.'],
  ['s6.jpg', '30%', 'CINDY · LID', 'Cindy liep de<br>10 Miles in Gent', '"Dankzij haar heb ik de 10 Miles in Gent kunnen lopen. Zonder haar was het mij niet gelukt."'],
  ['s7.jpg', '50%', 'START IN JANUARI', 'Zin om<br>te starten?', 'Reageer START en ik stuur je een bericht 👇', 'cta'],
