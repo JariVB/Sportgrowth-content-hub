@@ -1,4 +1,4 @@
-{"soort":"factuur","nummer":"2026-001","datum":"02/12/2026","verval":"09/12/2026","iban":"[IBAN ZAKELIJKE REKENING]",
+{"soort":"factuur","nummer":"2026-001","datum":"[DATUM VERZENDING]","verval":"[DATUM + 7 DAGEN]","iban":"[IBAN ZAKELIJKE REKENING]",
  "van":{"adres":["Leeuwerikstraat 15","9160 Lokeren"]},
  "aan":{"naam":"Michelle De Tobel","adres":["Pastorijstraat 34","9160 Lokeren"],"ondernemingsnummer":"BE 0810.311.967"},
  "lijnen":[{"wat":"Kickstart · introductieprijs","detail":"Filmmoment 2/12/2026 · 3 reels · 1 carrousel · captions · story-sjablonen · rapport na 30 dagen (opdrachtbevestiging OB-2026-001)","aantal":1,"prijs":197}]}
