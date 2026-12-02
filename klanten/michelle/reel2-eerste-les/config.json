@@ -1,10 +1,160 @@
-{"naam":"michelle-reel2-eerste-les","dur":26.1,
- "segs":[["IMG_3917",0.8,3.5,1],["IMG_3874",3.5,2.5,0.3],["IMG_3876",16.0,2.0,0.3],["IMG_3877",10.0,2.0,0.3],
-         ["IMG_3890",22.0,2.0,0.3],["IMG_3859",12.0,2.0,0.3],["DJI_20261202_105511_010_video",0.0,2.0,0.3],["IMG_3900",10.0,2.0,0.3],["IMG_3861",2.0,2.0,0.3],
-         ["IMG_3926",0.9,4.2,1]],
- "title":[0,3.5,"JANUARI","Je eerste<br>les"],
- "chips":[[3.6,6.0,"1 · <i>Omkleden</i>"],[6.0,10.0,"2 · <i>Klaarzetten met Michelle</i>"],
-          [10.0,12.0,"3 · Jouw training: <i>E-FIT</i>"],[12.0,14.0,"3 · Jouw training: <i>I Ventri</i>"],[14.0,16.0,"3 · Jouw training: <i>Wrap</i>"],
-          [16.0,18.0,"3 · Jouw training: <i>kracht</i>"],[18.0,20.0,"3 · Jouw training: <i>cardio</i>"]],
- "subs":[[0.2,1.6,"Nieuw in januari?"],[1.8,3.4,"Zo verloopt je eerste les"],[20.25,22.2,"Wie neem jij mee in januari?"],[22.55,24.1,"Tag de persoon hieronder 👇"]],
- "end":{"t":24.2,"k":"VANAF JANUARI","h":"Je eerste<br>les","dm":"Stuur TEST in een bericht 📩"}}
+{
+ "naam": "michelle-reel2-eerste-les",
+ "dur": 30.0,
+ "segs": [
+  [
+   "IMG_3917",
+   0.8,
+   3.5,
+   1
+  ],
+  [
+   "gevel",
+   0.0,
+   1.2,
+   0.2
+  ],
+  [
+   "IMG_3864",
+   4.0,
+   1.8,
+   0.3
+  ],
+  [
+   "IMG_3872",
+   2.0,
+   1.5,
+   0.3
+  ],
+  [
+   "IMG_3874",
+   4.0,
+   2.0,
+   0.3
+  ],
+  [
+   "IMG_3876",
+   16.0,
+   2.0,
+   0.3
+  ],
+  [
+   "IMG_3877",
+   10.0,
+   2.0,
+   0.3
+  ],
+  [
+   "IMG_3890",
+   22.0,
+   2.0,
+   0.3
+  ],
+  [
+   "IMG_3859",
+   12.0,
+   2.0,
+   0.3
+  ],
+  [
+   "DJI_20261202_105511_010_video",
+   0.0,
+   2.0,
+   0.3
+  ],
+  [
+   "IMG_3900",
+   10.0,
+   2.0,
+   0.3
+  ],
+  [
+   "IMG_3861",
+   2.0,
+   2.0,
+   0.3
+  ],
+  [
+   "IMG_3926",
+   0.9,
+   4.2,
+   1
+  ]
+ ],
+ "title": [
+  0,
+  3.5,
+  "JANUARI",
+  "Je eerste<br>les"
+ ],
+ "chips": [
+  [
+   3.6,
+   8.0,
+   "📍 <i>Welkom bij Michelle</i>"
+  ],
+  [
+   8.0,
+   10.0,
+   "1 · <i>Omkleden</i>"
+  ],
+  [
+   10.0,
+   14.0,
+   "2 · <i>Klaarzetten met Michelle</i>"
+  ],
+  [
+   14.0,
+   16.0,
+   "3 · Jouw training: <i>E-FIT</i>"
+  ],
+  [
+   16.0,
+   18.0,
+   "3 · Jouw training: <i>I Ventri</i>"
+  ],
+  [
+   18.0,
+   20.0,
+   "3 · Jouw training: <i>Wrap</i>"
+  ],
+  [
+   20.0,
+   22.0,
+   "3 · Jouw training: <i>kracht</i>"
+  ],
+  [
+   22.0,
+   24.0,
+   "3 · Jouw training: <i>cardio</i>"
+  ]
+ ],
+ "subs": [
+  [
+   0.2,
+   1.6,
+   "Nieuw in januari?"
+  ],
+  [
+   1.8,
+   3.4,
+   "Zo verloopt je eerste les"
+  ],
+  [
+   24.25,
+   26.2,
+   "Wie neem jij mee in januari?"
+  ],
+  [
+   26.55,
+   28.1,
+   "Tag de persoon hieronder 👇"
+  ]
+ ],
+ "end": {
+  "t": 28.2,
+  "k": "VANAF JANUARI",
+  "h": "Je eerste<br>les",
+  "dm": "Stuur TEST in een bericht 📩"
+ }
+}
