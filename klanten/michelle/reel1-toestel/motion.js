@@ -29,7 +29,7 @@ body{margin:0;background:transparent}#c{position:relative;width:1080px;height:19
 <div id="c1" class="a chip"><b>⚡ EMS · <i>spieren en huid</i></b></div>
 <div id="c2" class="a chip"><b>❄️ Cryo · <i>vetcellen</i></b></div>
 <div id="sub" class="a"><span id="stx"></span></div>
-<div id="end" class="a"><div class="k">VANAF JANUARI</div><h2>Kom het<br>testen</h2><div class="dm">Stuur TEST in een bericht 📩</div></div>
+<div id="end" class="a"><div class="k">VANAF JANUARI</div><h2>Start in<br>januari</h2><div class="dm">Stuur START in een bericht 📩</div></div>
 ${WM ? '<div id="wm" class="a">Voorbeeld · SportGrowth Media</div>' : ''}
 </div><script>
 const $=id=>document.getElementById(id),cl=x=>Math.max(0,Math.min(1,x)),p=(t,a,b)=>cl((t-a)/(b-a));

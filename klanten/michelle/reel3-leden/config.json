@@ -1,8 +1,139 @@
-{"naam":"michelle-reel3-leden","dur":21.1,"titleTop":120,"chipTop":1380,
- "segs":[["IMG_3899",1.45,7.9,1],["IMG_3897",5.6,4.8,1],["IMG_3896",15.95,5.95,1]],
- "title":[0,3.6,"ECHTE LEDEN","Waarom ze<br>blijven"],
- "chips":[[3.85,7.9,"🏃‍♀️ <i>10 Miles Gent</i>"]],
- "subs":[[0.15,2.05,"Michelle is een heel goede coach"],[2.15,3.85,"Ze begrijpt ons heel goed"],[3.85,6.0,"Dankzij haar heb ik de 10 Miles in Gent kunnen lopen"],[6.0,7.85,"Zonder haar was het mij niet gelukt"],
-         [7.95,10.4,"Bij Michelle is het superleuk trainen"],[10.4,12.65,"want het is hier altijd een familiale sfeer"],
-         [12.75,13.6,"Michelle kent je ook"],[13.65,14.7,"Het is hier heel persoonlijk"],[14.75,18.6,"Ze beantwoordt al je wensen en vragen"]],
- "end":{"t":18.65,"k":"LOKEREN","h":"Train mee<br>in januari","dm":"Stuur TEST in een bericht 📩"}}
+{
+ "naam": "michelle-reel3-leden",
+ "dur": 21.1,
+ "titleTop": 120,
+ "chipTop": 1380,
+ "title": [
+  0,
+  3.6,
+  "ECHTE LEDEN",
+  "Waarom ze<br>blijven"
+ ],
+ "chips": [
+  [
+   3.85,
+   7.9,
+   "🏃‍♀️ <i>10 Miles Gent</i>"
+  ]
+ ],
+ "subs": [
+  [
+   0.15,
+   2.05,
+   "Michelle is een heel goede coach"
+  ],
+  [
+   2.15,
+   3.85,
+   "Ze begrijpt ons heel goed"
+  ],
+  [
+   3.85,
+   6.0,
+   "Dankzij haar heb ik de 10 Miles in Gent kunnen lopen"
+  ],
+  [
+   6.0,
+   7.85,
+   "Zonder haar was het mij niet gelukt"
+  ],
+  [
+   7.95,
+   10.4,
+   "Bij Michelle is het superleuk trainen"
+  ],
+  [
+   10.4,
+   12.65,
+   "want het is hier altijd een familiale sfeer"
+  ],
+  [
+   12.75,
+   13.6,
+   "Michelle kent je ook"
+  ],
+  [
+   13.65,
+   14.7,
+   "Het is hier heel persoonlijk"
+  ],
+  [
+   14.75,
+   18.6,
+   "Ze beantwoordt al je wensen en vragen"
+  ]
+ ],
+ "end": {
+  "t": 18.65,
+  "k": "LOKEREN",
+  "h": "Train mee<br>in januari",
+  "dm": "Stuur START in een bericht 📩"
+ },
+ "asegs": [
+  [
+   "IMG_3899",
+   1.45,
+   7.9,
+   1
+  ],
+  [
+   "IMG_3897",
+   5.6,
+   4.8,
+   1
+  ],
+  [
+   "IMG_3896",
+   15.95,
+   5.95,
+   1
+  ]
+ ],
+ "vsegs": [
+  [
+   "IMG_3899",
+   1.45,
+   2.2
+  ],
+  [
+   "IMG_3900",
+   8.0,
+   1.8
+  ],
+  [
+   "IMG_3899",
+   5.45,
+   2.0
+  ],
+  [
+   "IMG_3860",
+   8.0,
+   1.9
+  ],
+  [
+   "IMG_3897",
+   5.6,
+   2.4
+  ],
+  [
+   "IMG_3876",
+   24.0,
+   2.4
+  ],
+  [
+   "IMG_3896",
+   15.95,
+   2.0
+  ],
+  [
+   "IMG_3877",
+   10.0,
+   2.0
+  ],
+  [
+   "IMG_3891",
+   4.0,
+   1.95
+  ]
+ ]
+}
