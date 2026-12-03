@@ -21,6 +21,7 @@ VIG = np.clip(1 - 0.55*d**2*2.2, 0.55, 1)[..., None]
 wr = subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r','30','-i','-',
                        '-c:v','libx264','-crf','16','-preset','fast','-pix_fmt','yuv420p',OUT], stdin=subprocess.PIPE)
 rng = np.random.default_rng(3); n = 0
+# Matte (3/12): geen tijdsvertraging meer (gaf witte sporen bij bewegende handen).
 # Opening (segment 0): handgebaar '5' is wazig tijdens het op- en neergaan.
 # 0-0,5 s: stilstaand beeld van de open hand (0,5 s) · 0,85-1,55 s: punch-in op het gezicht (hand uit beeld).
 HOLD = 0.5
@@ -32,30 +33,17 @@ def segm(im):
     r = seg.segment(mp.Image(image_format=mp.ImageFormat.SRGB, data=cv2.cvtColor(cv2.resize(im, (540, 960)), cv2.COLOR_BGR2RGB)))
     m = 1 - np.squeeze(r.confidence_masks[0].numpy_view())
     return cv2.resize(np.clip((m - .25) / .5, 0, 1).astype(np.float32), (W, H))
-# Clean plate van de witte muur: gemiddelde van de muurpixels over de hele opname, gaten (achter Jari) opgevuld.
-acc = np.zeros((H, W, 3), np.float64); cnt = np.zeros((H, W), np.float64)
-for p in OFF:
-    for tt in np.arange(0.3, 8.5, 0.7):
-        im = subprocess.run(['ffmpeg','-v','error','-ss',str(OFF[p]+tt),'-i',SRC,'-frames:v','1','-vf',VF,'-f','rawvideo','-pix_fmt','bgr24','-'], capture_output=True).stdout
-        if len(im) < W*H*3: continue
-        im = np.frombuffer(im, np.uint8).reshape(H, W, 3)
-        wall = cv2.dilate(segm(im), np.ones((61, 61), np.uint8)) < 0.05
-        acc[wall] += im[wall]; cnt[wall] += 1
-known = cnt > 0
-plate = np.zeros((H, W, 3), np.uint8); plate[known] = (acc[known] / cnt[known][:, None]).astype(np.uint8)
-sp = cv2.resize(plate, (W//4, H//4)); sk = cv2.resize((~known).astype(np.uint8), (W//4, H//4), interpolation=cv2.INTER_NEAREST)
-fill = cv2.resize(cv2.inpaint(sp, sk, 25, cv2.INPAINT_TELEA), (W, H), interpolation=cv2.INTER_CUBIC)
-plate = np.where(known[..., None], plate, fill)
-PLATE = cv2.GaussianBlur(plate, (0, 0), 6).astype(np.float32)
-cv2.imwrite('/tmp/claude-0/-home-user-Sportgrowth-content-hub/0377841e-5e4e-590f-ab4a-00f0b5872ecb/scratchpad/r5/plate.png', PLATE)
 def matte(im, m):
-    # kleurverschil met de muur: handen in beweging (motion blur) krijgen een zachte, correcte alpha
-    d = np.sqrt(((im.astype(np.float32) - PLATE)**2).sum(axis=2)) / 255
-    key = np.clip((d - 0.07) / 0.16, 0, 1)
-    region = cv2.GaussianBlur(cv2.dilate(m, np.ones((121, 121), np.uint8)), (41, 41), 0)  # alleen rond Jari
-    core = cv2.erode(m, np.ones((15, 15), np.uint8))
-    a = np.maximum(key * region, core)
-    return cv2.GaussianBlur(a, (3, 3), 0)
+    # Witte muur eruit, handen erin: segmentatie zonder vertraging + kleurregels (muur = licht en grijs, huid = huidtint).
+    hsv = cv2.cvtColor(im, cv2.COLOR_BGR2HSV).astype(np.float32); h, s_, v = hsv[..., 0], hsv[..., 1], hsv[..., 2]
+    wall = np.clip((45 - s_) / 25, 0, 1) * np.clip((v - 75) / 45, 0, 1)
+    skin = ((h <= 22) | (h >= 168)).astype(np.float32) * np.clip((s_ - 50) / 30, 0, 1) * np.clip((v - 50) / 40, 0, 1)
+    dark = np.clip((80 - v) / 30, 0, 1)
+    zone = np.clip((np.arange(H)[:, None] - 1150) / 150, 0, 1).astype(np.float32)  # alleen de handenzone
+    near = cv2.GaussianBlur(cv2.dilate(m, np.ones((91, 91), np.uint8)), (31, 31), 0)
+    close = cv2.GaussianBlur(cv2.dilate(m, np.ones((31, 31), np.uint8)), (15, 15), 0)
+    a = np.maximum(m * (1 - wall * zone), zone * np.maximum(skin * near, dark * close * (1 - wall)))
+    return cv2.GaussianBlur(a, (5, 5), 0)
 for si, (p, ss, du, z) in enumerate(SEG):
     rd = subprocess.Popen(['ffmpeg','-v','error','-ss',str(OFF[p]+ss),'-i',SRC,'-t',str(du),'-vf',VF,
                            '-r','30','-f','rawvideo','-pix_fmt','bgr24','-'], stdout=subprocess.PIPE)
@@ -69,11 +57,9 @@ for si, (p, ss, du, z) in enumerate(SEG):
         hsv = cv2.cvtColor(im, cv2.COLOR_BGR2HSV)  # witte tafel uit de bron (onderaan) niet meenemen
         wit = (hsv[..., 1] < 45) & (hsv[..., 2] > 140); wit[:1650] = False
         a = a * (1 - cv2.GaussianBlur(wit.astype(np.float32), (9, 9), 0))
-        mm = a[..., None]; tint = np.array([0.92, 0.95, 1.0])
-        pf = im.astype(np.float32) * tint
-        # bewegingsonscherpte correct mengen: vervang de muur in de pixel door de studio (I + (1-a)(studio - muur))
-        o = pf + (1 - mm) * (bg - PLATE * tint)
-        o = np.where(mm > 0.02, o, bg)
+        mm = a[..., None]
+        pf = im.astype(np.float32) * np.array([0.92, 0.95, 1.0])
+        o = pf * mm + bg * (1 - mm)
         edge = np.clip(mm - cv2.GaussianBlur(a, (31,31), 0)[..., None], 0, 1) * .35
         o = o*(1-edge) + bgb*edge
         x = o/255; x = x*x*(3-2*x)*.55 + x*.45
