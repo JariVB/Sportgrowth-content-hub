@@ -82,3 +82,4 @@ Jari wil alle beroepskosten maximaal inbrengen (eenmanszaak bijberoep, btw-vrijs
 - Zet in de ochtend-to-do een kostentaak wanneer de kalender in `kostenplan.md` iets vraagt (factuur opzoeken, rittenlijst, jaarafsluiting) en de 1e maandag van elke maand: "facturen vorige maand in Drive + kostenregister + rittenlijst".
 - Meldt Jari een aankoop of wil hij iets kopen: zeg hoe het aftrekbaar is (%), wat hij moet bewaren, en of het nu of volgend jaar beter valt. Vraag nooit om te kopen enkel voor belastingvoordeel.
 - Elke nieuwe factuur: in Drive (2. Kosten) + kostenregister (md én Sheet).
+- Rittenlijst (`administratie/rittenlijst-2026.md` + tab "Rittenlijst" in het Sheet): elke dinsdag automatisch een rit The Padel Point (Gentse Baan 96, Sint-Niklaas), 18,4 km heen en terug, plus elke geplande shoot of klantbezoek (km door Jari).
