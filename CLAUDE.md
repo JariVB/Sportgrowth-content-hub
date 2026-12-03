@@ -75,3 +75,10 @@ Regels voor de planning:
 
 Schrijf in het Nederlands (Vlaams), kort en concreet.
 Geen komma vlak voor of na "en" (dus niet "wat, waar, en hoe" of "en, als je wil, …"). Herschrijf de zin als er een tussenzin nodig lijkt.
+
+## Kosten en belastingen
+
+Jari wil alle beroepskosten maximaal inbrengen (eenmanszaak bijberoep, btw-vrijstelling). Overzicht en kalender: `administratie/kostenplan.md`, register: `administratie/kostenregister-2026.md` + Google Sheet "Kostenregister 2026 SGM".
+- Zet in de ochtend-to-do een kostentaak wanneer de kalender in `kostenplan.md` iets vraagt (factuur opzoeken, rittenlijst, jaarafsluiting) en de 1e maandag van elke maand: "facturen vorige maand in Drive + kostenregister + rittenlijst".
+- Meldt Jari een aankoop of wil hij iets kopen: zeg hoe het aftrekbaar is (%), wat hij moet bewaren, en of het nu of volgend jaar beter valt. Vraag nooit om te kopen enkel voor belastingvoordeel.
+- Elke nieuwe factuur: in Drive (2. Kosten) + kostenregister (md én Sheet).
