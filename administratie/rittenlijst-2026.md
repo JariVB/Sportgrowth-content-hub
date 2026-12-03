@@ -3,13 +3,13 @@
 Bewijs voor de beroepskosten van de auto. Zelfde lijst als de tab "Rittenlijst" in het Google Sheet "Kostenregister 2026 SGM".
 Km: invullen met de teller of Google Maps (heen + terug). Claude zet elke geplande SGM-rit erbij; Jari vult de km in.
 
-**Opmerking dinsdag (The Padel Point):** Jari rijdt er ook naartoe om les te geven. Een rit die je toch al voor je trainersjob maakt, kan je normaal niet als SGM-kost inbrengen. Laten bevestigen door Xerius (mail 28/12).
+**Dinsdag (The Padel Point):** rit in functie van SGM (filmen voor beeldbank en voorbeeldfilmpjes), Jari geeft er ook les. Bewijs per dinsdag: de clips van die dag (datum in de bestanden). Elke dinsdag komt er automatisch een rij bij.
 
 ## Vanaf de start (26/11/2026)
 
 | Datum | Van | Naar | Doel | Km | Opmerking |
 |---|---|---|---|---|---|
-| di 1/12/2026 | Leeuwerikstraat 15, Lokeren | The Padel Point, Sint-Niklaas | beelden maken voor SGM | … | dinsdag-opmerking |
+| di 1/12/2026 | Leeuwerikstraat 15, Lokeren | The Padel Point, Sint-Niklaas | beelden maken voor SGM | … | SGM-rit, bewijs: clips |
 | wo 2/12/2026 | Leeuwerikstraat 15, Lokeren | Pastorijstraat 34, Lokeren (Michelle) | shoot Kickstart (klant) | … | |
 | do 3/12/2026 | Leeuwerikstraat 15, Lokeren | Pastorijstraat 34, Lokeren (Michelle) | klant: Meta-toegang + inplannen | … | |
 
@@ -20,7 +20,7 @@ Lokeren binnenlopen op 2/12: niet gebeurd (verschoven naar wo 9/12).
 | Datum | Van | Naar | Doel | Km | Opmerking |
 |---|---|---|---|---|---|
 | zo 1/11/2026 | Leeuwerikstraat 15, Lokeren | Nekkerhal, Mechelen (Sports NEXT) | FLAXX: filmen op de beurs | … | |
-| di 3/11/2026 | Leeuwerikstraat 15, Lokeren | The Padel Point, Sint-Niklaas | beelden maken voor SGM | … | dinsdag-opmerking |
-| di 10/11/2026 | idem | idem | idem | … | dinsdag-opmerking |
-| di 17/11/2026 | idem | idem | idem | … | dinsdag-opmerking |
-| di 24/11/2026 | idem | idem | beelden maken (14 clips) | … | dinsdag-opmerking |
+| di 3/11/2026 | Leeuwerikstraat 15, Lokeren | The Padel Point, Sint-Niklaas | beelden maken voor SGM | … | SGM-rit, bewijs: clips |
+| di 10/11/2026 | idem | idem | idem | … | SGM-rit, bewijs: clips |
+| di 17/11/2026 | idem | idem | idem | … | SGM-rit, bewijs: clips |
+| di 24/11/2026 | idem | idem | beelden maken (14 clips) | … | SGM-rit, bewijs: clips |
