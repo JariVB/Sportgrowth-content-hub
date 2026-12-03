@@ -23,7 +23,7 @@ Geen fiscaal advies van een erkend boekhouder: twijfelgevallen (auto, verlies ve
 | Gsm-abonnement + internet thuis | beroepsdeel (voorstel 50% gsm, 30% internet) | facturen | vanaf 26/11 |
 | Bureau thuis | 7% van elektriciteit, onroerende voorheffing, woningverzekering, intresten woonlening | jaarafrekeningen | vanaf 26/11 (zie bureau-thuis.md) |
 | Bureau-inrichting (stoel, lamp, scherm, decor studio) | 100% | factuur | nog niet |
-| Verplaatsingen met de auto (shoots, klanten, binnenlopen) | beroepsdeel volgens rittenlijst; % aftrek hangt af van de auto (CO₂) | **rittenlijst** + tank-/onderhoudsfacturen | ⏳ rittenlijst starten |
+| Verplaatsingen met de auto (shoots, klanten, binnenlopen) | beroepsdeel volgens rittenlijst; % aftrek hangt af van de auto (CO₂) | **rittenlijst** (rittenlijst-2026.md + tab in Sheet) + tank-/onderhoudsfacturen | ✅ gestart 3/12 |
 | Visitekaartjes, drukwerk, flyers | 100% | factuur | ⏳ Vistaprint-factuur |
 | Kledij **met SGM-logo** (merch Anthem) | 100% | factuur | gepland |
 | Gewone kledij | 0% | – | – |
