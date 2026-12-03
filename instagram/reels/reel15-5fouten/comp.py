@@ -4,15 +4,16 @@
 # python3 comp.py <selfie_multiclass.tflite> <uit.mp4>
 import sys, subprocess, numpy as np, cv2, mediapipe as mp
 from mediapipe.tasks.python import vision, BaseOptions
-M, OUT, SRC = sys.argv[1:4]  # SRC = pad naar IMG_3552.mov (4K)
+M, OUT, SRC = sys.argv[1:4]  # M = rvm_resnet50_fp32.onnx (Robust Video Matting), SRC = IMG_3552.mov (4K)
+import onnxruntime as ort
+RVM = ort.InferenceSession(M, providers=['CPUExecutionProvider']); DS = np.array([0.25], np.float32)
+WARM = 1.0  # s opwarmen vóór elk segment (RVM is recurrent)
 OFF = {1: 1.1, 2: 11.3, 3: 19.25}  # start van elk Beeble-deel in het origineel
 BGP = '/home/user/Sportgrowth-content-hub/instagram/studio/v2/studio-groot-sgm-leeg.png'  # de grote studio (CLAUDE.md), bureau zonder laptop/micro/tas
 # (deel, start in deel, duur, zoom)  · tijden uit IMG_3552 (deel1 = 1.1 s, deel2 = 11.3 s, deel3 = 19.25 s)
 SEG = [(1,0.15,5.10,1.00),(1,5.90,1.85,1.14),(1,8.10,1.85,1.00),(2,0.20,3.75,1.14),
        (2,4.50,3.35,1.00),(3,0.10,5.65,1.14),(3,6.30,2.85,1.00)]
 W, H = 1080, 1920; PS, PX, PY = 1.15, 81, 80  # Jari groot aan het bureau, hoofd ±y 520 (zoals reel 12-13)
-seg = vision.ImageSegmenter.create_from_options(vision.ImageSegmenterOptions(
-    base_options=BaseOptions(model_asset_path=M), output_confidence_masks=True))
 g = cv2.resize(cv2.imread(BGP), (1458, 2592), interpolation=cv2.INTER_CUBIC)[50:50+H, 189:189+W]  # studio x1,35
 bg = cv2.GaussianBlur(g, (0,0), 2.5).astype(np.float32) * 0.95
 bgb = cv2.GaussianBlur(bg, (41,41), 0)
@@ -21,7 +22,7 @@ VIG = np.clip(1 - 0.55*d**2*2.2, 0.55, 1)[..., None]
 wr = subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r','30','-i','-',
                        '-c:v','libx264','-crf','16','-preset','fast','-pix_fmt','yuv420p',OUT], stdin=subprocess.PIPE)
 rng = np.random.default_rng(3); n = 0
-# Matte (3/12): geen tijdsvertraging meer (gaf witte sporen bij bewegende handen).
+# Matte (3/12): Robust Video Matting (rvm_resnet50_fp32.onnx) i.p.v. MediaPipe: bewegende handen zonder witte zones.
 # Opening (segment 0): handgebaar '5' is wazig tijdens het op- en neergaan.
 # 0-0,5 s: stilstaand beeld van de open hand (0,5 s) · 0,85-1,55 s: punch-in op het gezicht (hand uit beeld).
 HOLD = 0.5
@@ -45,17 +46,20 @@ def matte(im, m):
     a = np.maximum(m * (1 - wall * zone), zone * np.maximum(skin * near, dark * close * (1 - wall)))
     return cv2.GaussianBlur(a, (5, 5), 0)
 for si, (p, ss, du, z) in enumerate(SEG):
-    rd = subprocess.Popen(['ffmpeg','-v','error','-ss',str(OFF[p]+ss),'-i',SRC,'-t',str(du),'-vf',VF,
+    w0 = min(WARM, OFF[p] + ss)
+    rd = subprocess.Popen(['ffmpeg','-v','error','-ss',str(OFF[p]+ss-w0),'-i',SRC,'-t',str(du+w0),'-vf',VF,
                            '-r','30','-f','rawvideo','-pix_fmt','bgr24','-'], stdout=subprocess.PIPE)
-    prev = None; k = 0
+    rec = [np.zeros([1, 1, 1, 1], np.float32)] * 4; k = 0; skip = round(w0 * 30)
     while True:
         b = rd.stdout.read(W*H*3)
         if len(b) < W*H*3: break
         im = np.frombuffer(b, np.uint8).reshape(H, W, 3)
-        m = segm(im)
-        a = matte(im, m)
+        src = (im[..., ::-1].astype(np.float32) / 255).transpose(2, 0, 1)[None]
+        _, pha, *rec = RVM.run(None, {'src': src, 'r1i': rec[0], 'r2i': rec[1], 'r3i': rec[2], 'r4i': rec[3], 'downsample_ratio': DS})
+        if skip > 0: skip -= 1; continue
+        a = pha[0, 0].astype(np.float32)
         hsv = cv2.cvtColor(im, cv2.COLOR_BGR2HSV)  # witte tafel uit de bron (onderaan) niet meenemen
-        wit = (hsv[..., 1] < 45) & (hsv[..., 2] > 140); wit[:1650] = False
+        wit = (hsv[..., 1] < 50) & (hsv[..., 2] > 105); wit[:1650] = False  # witte tafel
         a = a * (1 - cv2.GaussianBlur(wit.astype(np.float32), (9, 9), 0))
         mm = a[..., None]
         pf = im.astype(np.float32) * np.array([0.92, 0.95, 1.0])
