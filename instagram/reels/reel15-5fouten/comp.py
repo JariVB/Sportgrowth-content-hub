@@ -59,8 +59,12 @@ for si, (p, ss, du, z) in enumerate(SEG):
         if skip > 0: skip -= 1; continue
         a = pha[0, 0].astype(np.float32)
         hsv = cv2.cvtColor(im, cv2.COLOR_BGR2HSV)  # witte tafel uit de bron (onderaan) niet meenemen
-        wit = (hsv[..., 1] < 50) & (hsv[..., 2] > 105); wit[:1650] = False  # witte tafel
-        a = a * (1 - cv2.GaussianBlur(wit.astype(np.float32), (9, 9), 0))
+        # witte tafel onderaan: zachte 'grijs en licht'-maat, verbreed, zodat er geen witte vlekjes blijven
+        hs = hsv.astype(np.float32)
+        wit = np.clip((70 - hs[..., 1]) / 35, 0, 1) * np.clip((hs[..., 2] - 55) / 45, 0, 1)
+        wit = cv2.dilate(wit, np.ones((7, 7), np.uint8))
+        wit *= np.clip((np.arange(H)[:, None] - 1640) / 60, 0, 1)
+        a = a * (1 - cv2.GaussianBlur(wit, (11, 11), 0))
         mm = a[..., None]
         pf = im.astype(np.float32) * np.array([0.92, 0.95, 1.0])
         o = pf * mm + bg * (1 - mm)
