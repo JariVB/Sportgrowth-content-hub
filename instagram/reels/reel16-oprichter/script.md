@@ -14,3 +14,13 @@ Opname: auto geparkeerd, gsm op het dashboard of in de hand, 1x, rechtop, licht 
    "Benieuwd wat jullie club beter kan doen? Reageer ANALYSE. Je krijgt binnen 48 uur 3 verbeterpunten."
 
 Montage (Claude): deur-shot E1 als opening (jij die de fitness binnenwandelt), daarna de auto-take, ondertitels, geen studio.
+
+## Gebaren en spel per blok
+
+Basis: gsm op ooghoogte (niet van onder), ±50 cm, iets naar links of rechts van het midden zodat je hand in beeld past. Handen boven het stuur, niet erop leunen. Praat zoals tegen een vriend op de passagiersstoel.
+
+1. Hook: begin al pratend (geen "hallo"), wijs kort met je duim naar jezelf bij "Ik ben zelf trainer". Wenkbrauwen omhoog bij "hetzelfde gebeuren".
+2. Probleem: tel met je hand mee (jeugd · ouders · kantine), glimlach erbij. Bij "En dan kijk je op hun Instagram" neem je je gsm uit de houder of maak je een scrollbeweging met je duim. Pauze van 1 s, kleine zucht of schouderophalen bij "een affiche. Of niets."
+3. Oorzaak: handen open, palmen naar boven ("niet omdat ze niet willen"). Bij "niemand met tijd": hoofd licht schudden.
+4. Oplossing: leun een beetje naar de camera. Tik met je vingers op je handpalm bij elk werkwoord: filmen · maken · posten. Wijs naar de camera bij "Jullie doen wat je goed kan".
+5. Afsluiter: rustig, recht in de lens, kleine knik. Wijs naar beneden bij "Reageer ANALYSE" (waar de reacties staan).
