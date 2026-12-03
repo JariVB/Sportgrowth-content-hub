@@ -1,10 +1,11 @@
-# Reel 15 · 5 fouten · Jari (bron: studio/beeble/5fouten-deel*.mp4, witte muur) op de studio-achtergrond.
+# Reel 15 · 5 fouten · Jari (bron: origineel IMG_3552.mov in 4K, witte muur) op de studio-achtergrond.
+# v8: niet meer de 720p Beeble-delen maar het 4K-origineel, rechtstreeks geschaald naar het eindkader (scherper).
 # Segmentatie met MediaPipe, achtergrond studio-sgm-zonderstoel.png (wazig, donkerder), filmische grade.
 # python3 comp.py <selfie_multiclass.tflite> <uit.mp4>
 import sys, subprocess, numpy as np, cv2, mediapipe as mp
 from mediapipe.tasks.python import vision, BaseOptions
-M, OUT = sys.argv[1:3]
-B = '/home/user/Sportgrowth-content-hub/instagram/studio/beeble/5fouten-deel%d.mp4'
+M, OUT, SRC = sys.argv[1:4]  # SRC = pad naar IMG_3552.mov (4K)
+OFF = {1: 1.1, 2: 11.3, 3: 19.25}  # start van elk Beeble-deel in het origineel
 BGP = '/home/user/Sportgrowth-content-hub/instagram/studio/v2/studio-groot-sgm-leeg.png'  # de grote studio (CLAUDE.md), bureau zonder laptop/micro/tas
 # (deel, start in deel, duur, zoom)  · tijden uit IMG_3552 (deel1 = 1.1 s, deel2 = 11.3 s, deel3 = 19.25 s)
 SEG = [(1,0.15,5.10,1.00),(1,5.90,1.85,1.14),(1,8.10,1.85,1.00),(2,0.20,3.75,1.14),
@@ -27,7 +28,7 @@ def zin(t):  # vloeiende camerazoom (1,0 -> 1,3 -> 1,0) terwijl de hand zakt
     e = lambda x: 0.5 - 0.5*np.cos(np.pi*min(max(x, 0), 1))
     return 1 + 0.3*(e((t-0.75)/0.35) - e((t-1.55)/0.6))
 for si, (p, ss, du, z) in enumerate(SEG):
-    rd = subprocess.Popen(['ffmpeg','-v','error','-ss',str(ss),'-i',B % p,'-t',str(du),'-vf','scale=1080:1920:flags=lanczos',
+    rd = subprocess.Popen(['ffmpeg','-v','error','-ss',str(OFF[p]+ss),'-i',SRC,'-t',str(du),'-vf',f'scale={round(W*PS)}:{round(H*PS)}:flags=lanczos,crop={W}:{H}:{PX}:{PY},unsharp=5:5:0.4',
                            '-r','30','-f','rawvideo','-pix_fmt','bgr24','-'], stdout=subprocess.PIPE)
     prev = None; k = 0
     while True:
@@ -41,8 +42,7 @@ for si, (p, ss, du, z) in enumerate(SEG):
         m = cv2.GaussianBlur(cv2.erode(m, np.ones((5,5), np.uint8)), (9,9), 0)
         a = 0.85 if si == 0 else 0.55
         m = m if prev is None else a*m + (1-a)*prev; prev = m
-        pm = cv2.resize(m, (round(W*PS), round(H*PS)))[PY:PY+H, PX:PX+W]
-        pi = cv2.resize(im, (round(W*PS), round(H*PS)), interpolation=cv2.INTER_CUBIC)[PY:PY+H, PX:PX+W]
+        pm, pi = m, im  # bron is al op eindkader geschaald
         hsv = cv2.cvtColor(pi, cv2.COLOR_BGR2HSV)  # witte tafel uit de bron (onderaan) niet meenemen
         wit = (hsv[..., 1] < 45) & (hsv[..., 2] > 140); wit[:1650] = False
         pm = pm * (1 - cv2.GaussianBlur(wit.astype(np.float32), (9, 9), 0))
@@ -51,7 +51,7 @@ for si, (p, ss, du, z) in enumerate(SEG):
         o = bg*(1-mm) + pf*mm; o = o*(1-edge) + bgb*edge
         x = o/255; x = x*x*(3-2*x)*.55 + x*.45
         lum = x.mean(axis=2, keepdims=True); x = x - (lum-.5)*np.array([-.05, 0, .06])
-        x = np.clip(x*.96 + .02, 0, 1) * VIG + rng.normal(0, .010, (H, W, 1))
+        x = np.clip(x*.96 + .02, 0, 1) * VIG + rng.normal(0, .006, (H, W, 1))
         f = np.clip(x*255, 0, 255).astype(np.uint8)
         t = k / 30; k += 1
         zz = zin(t) if si == 0 else z
