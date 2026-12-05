@@ -6,7 +6,7 @@ The Padel Point (eerst checken of Jan Stilten daar lesgeeft; zo ja via Jan).
 
 Status: leeg = nog niets · 👍 account al goed (compliment of overslaan) · 📩 eerste bericht (datum) · 🎥 analyse gestuurd · 📞 gesprek · ✅ klant · ✖ geen interesse
 
-**Uur verkoop ma 30/11:** 7 contacten (Hangar, TC De Vallei, Padel9000 met filmpje; AKTIV, Fighters, Eclips DM; Pure Life mail). Opvolgen do 3/12 en ma 7/12.
+**Uur verkoop ma 30/11:** 7 contacten (Hangar, TC De Vallei, Padel9000 met filmpje; AKTIV, Fighters, Eclips DM; Pure Life mail). Opvolgen do 3/12 en ma 7/12. Za 5/12: nog niemand van de 7 gereageerd. Fighters Academy Lokeren → binnenlopen wo 9/12.
 
 ## Verhuur per uur
 
