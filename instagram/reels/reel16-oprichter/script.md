@@ -1,26 +1,29 @@
-# Reel 16 · Oprichtersreel uit de auto (do 10/12 18u, rauw, 30-40 s)
+# Reel 16 · Oprichtersreel · do 10/12 18u
 
-Opname: auto geparkeerd, gsm op het dashboard of in de hand, 1x, rechtop, licht van voren (gezicht naar de voorruit). Micro op je trui. 2 à 3 takes. Niet voorlezen: leer de 5 blokken, vertel ze in je eigen woorden. Kijk in de lens.
+**Nieuw (5/12):** de auto-video is geschrapt (Jari vond die vreemd). De reel wordt een voice-over over beelden van Jari als padeltrainer in The Padel Point.
 
-1. **Hook (0-3 s)**
-   "Ik ben zelf trainer. En elke week zie ik hetzelfde gebeuren."
-2. **Het probleem (3-12 s)**
-   "Clubs vol leven. Jeugd die lacht, ouders langs de lijn, mensen die blijven hangen in de kantine. En dan kijk je op hun Instagram… en daar zie je een affiche. Of niets."
-3. **De oorzaak (12-20 s)**
-   "Niet omdat ze niet willen. Er is gewoon niemand met tijd. De vrijwilliger die het doet, werkt al de hele week."
-4. **De oplossing (20-30 s)**
-   "Daarom ben ik SportGrowth Media begonnen. Wij komen langs, wij filmen, wij maken het en wij posten het. Jullie doen wat je goed kan: een club runnen."
-5. **Afsluiter (30-36 s)**
-   "Benieuwd wat jullie club beter kan doen? Reageer ANALYSE. Je krijgt binnen 48 uur 3 verbeterpunten."
+**Titel/hook in beeld:** "Waarom een padeltrainer een contentbureau begon"
 
-Montage (Claude): deur-shot E1 als opening (jij die de fitness binnenwandelt), daarna de auto-take, ondertitels, geen studio.
+## Voice-over (±30 s, di 8/12 middag, 3 takes)
 
-## Gebaren en spel per blok
+> Ik geef al jaren padel- en tennisles. Elke week zie ik hetzelfde: volle velden, lachende leden en spannende tornooien.
+> En dan kijk ik op Instagram. Een affiche. Of niets.
+> Dat vond ik zonde. Daarom begon ik SportGrowth Media.
+> Wij filmen wat er écht gebeurt in je club, zodat anderen zin krijgen om ook te komen.
+> Benieuwd wat dat voor jouw club kan doen? Reageer ANALYSE en je krijgt binnen 48 uur 3 verbeterpunten.
 
-Basis: gsm op ooghoogte (niet van onder), ±50 cm, iets naar links of rechts van het midden zodat je hand in beeld past. Handen boven het stuur, niet erop leunen. Praat zoals tegen een vriend op de passagiersstoel.
+## Shots (di 8/12 training 18u, gsm op gimbal als statief, 1x, rechtop, 4K 30 fps)
 
-1. Hook: begin al pratend (geen "hallo"), wijs kort met je duim naar jezelf bij "Ik ben zelf trainer". Wenkbrauwen omhoog bij "hetzelfde gebeuren".
-2. Probleem: tel met je hand mee (jeugd · ouders · kantine), glimlach erbij. Bij "En dan kijk je op hun Instagram" neem je je gsm uit de houder of maak je een scrollbeweging met je duim. Pauze van 1 s, kleine zucht of schouderophalen bij "een affiche. Of niets."
-3. Oorzaak: handen open, palmen naar boven ("niet omdat ze niet willen"). Bij "niemand met tijd": hoofd licht schudden.
-4. Oplossing: leun een beetje naar de camera. Tik met je vingers op je handpalm bij elk werkwoord: filmen · maken · posten. Wijs naar de camera bij "Jullie doen wat je goed kan".
-5. Afsluiter: rustig, recht in de lens, kleine knik. Wijs naar beneden bij "Reageer ANALYSE" (waar de reacties staan).
+1. Opening: Jari op het veld met racket, kijkt in de camera (5 s)
+2. Jari geeft uitleg aan de groep (5 s)
+3. Jari speelt ballen toe (5 s)
+4. Close-up: Jari lacht of geeft een high five (3 s)
+5. Breed: volle hal (5 s)
+
+Spelers vragen of ze herkenbaar in beeld mogen. Aanvullen met beeldbank (jari-tennis-*.jpg, padelclips).
+
+## Planning
+
+- Di 8/12: voice-over (middag) + shoot (training) → WeTransfer
+- Wo 9/12: montage Claude (ondertitels, geen studio)
+- Wo-avond: Jari plant in voor do 10/12 18u

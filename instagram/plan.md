@@ -303,3 +303,5 @@ Bijgestuurd:
 **Status za 5/12 (ochtend):** vr: uitlegfilmpje poll in je story gemaakt (klanten/uitleg-poll). Vandaag (gsm, voor 12u30): auto-video (oprichtersreel do 10/12), opvolging 7 zaken, Padel Point-bericht (filmen za 12/12 10u30 voorstellen), story achter de schermen, Vistaprint/iOttie-factuur. Claude maakt vandaag reel ma 7/12 (IMG_3936) en BTS di 8/12 ter goedkeuring. Zo 6/12: reel 7/12 inplannen, auto-video doorsturen.
 
 **Za 5/12 voormiddag:** ✅ stories gepost op @sportgrowth_media en privé (+ Facebook): story 1 filmdag-video (tags Michelle + Eva, privé "Filmdag voor @sportgrowth_media"), story 2 Kickstart-video (privé met "Ken jij iemand met een eigen zaak? Stuur dit door"). Bestanden: instagram/stories/kickstart-5-12/. Reacties KICKSTART opvolgen.
+
+**Za 5/12 middag:** oprichtersreel do 10/12: auto-video geschrapt → voice-over over padelbeelden (shoot di 8/12 training + voice-over di-middag, montage wo 9/12, script reel16-oprichter/script.md). Opvolging 6 zaken gestuurd (Pure Life: mail ma 7/12). Story wo 9/12 zonder "eerste klant".
