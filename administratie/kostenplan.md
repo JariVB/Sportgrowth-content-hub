@@ -18,7 +18,7 @@ Geen fiscaal advies van een erkend boekhouder: twijfelgevallen (auto, verlies ve
 |---|---|---|---|
 | Sociale bijdragen zelfstandige (Xerius) | 100% | betaalbewijzen bewaren | vanaf 1e kwartaal |
 | Abonnementen: Claude, Canva, Beeble, CapCut, domein, website | 100% | factuur + bankdetail | ✅ lopend |
-| Materiaal (gimbal, micro, statief, zuignap, lampen, lenzen) | 100% (onder ±€1.000 meteen, duurder: afschrijven op 3-5 jaar) | factuur | ✅ gimbal/micro · ⏳ iOttie |
+| Materiaal (gimbal, micro, statief, zuignap, lampen, lenzen) | 100% (onder ±€1.000 meteen, duurder: afschrijven op 3-5 jaar) | factuur | ✅ gimbal/micro (iOttie = cadeau, geen kost) |
 | Laptop, gsm (gemengd gebruik) | beroepsdeel (bv. 50%), afschrijven op 3 jaar | factuur + % noteren | nog niet |
 | Gsm-abonnement + internet thuis | beroepsdeel (voorstel 50% gsm, 30% internet) | facturen | vanaf 26/11 |
 | Bureau thuis | 7% van elektriciteit, onroerende voorheffing, woningverzekering, intresten woonlening | jaarafrekeningen | vanaf 26/11 (zie bureau-thuis.md) |
@@ -39,7 +39,7 @@ Geen fiscaal advies van een erkend boekhouder: twijfelgevallen (auto, verlies ve
 ## Kalender
 
 - **December 2026**
-  - Vistaprint-factuur (visitekaartjes) en iOttie Velox Pro opzoeken → kostenregister.
+  - Vistaprint-factuur (visitekaartjes) zodra ze er is (5/12: nog geen factuur) → kostenregister.
   - Rittenlijst starten vanaf 26/11 (shoot Michelle 2/12, Lokeren, Michelle 3/12).
   - Merch met logo (Anthem AM201 + AM015): als je ze toch in december bestelt, telt het voor 2026.
   - 11/12: Beeble opzeggen of bewust verlengen.

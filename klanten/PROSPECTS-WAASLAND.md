@@ -2,7 +2,7 @@
 
 Opgemaakt zo 18/10 via online zoeken. Instagram-accounts kon Claude niet openen: Jari vult de kolom
 "Instagram" in (volgers en laatste post). Niet op de lijst: Boba Racketsports (partner) en
-The Padel Point (eerst checken of Jan Stilten daar lesgeeft; zo ja via Jan).
+The Padel Point: geen prospect (5/12, Jari: niet mee samenwerken).
 
 Status: leeg = nog niets · 👍 account al goed (compliment of overslaan) · 📩 eerste bericht (datum) · 🎥 analyse gestuurd · 📞 gesprek · ✅ klant · ✖ geen interesse
 
