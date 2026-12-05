@@ -1,4 +1,4 @@
-// node story.js <bg1> <bg2>  → story1.png, story2.png (1080x1920)
+// node story.js <bg1> <bg2> [overlay]  → story1.png, story2.png (1080x1920); met "overlay": ov1.png/ov2.png transparant voor de video (zie video.sh)
 const { chromium } = require('/opt/node22/lib/node_modules/playwright');
 const fs = require('fs'); const R='/home/user/Sportgrowth-content-hub', F=R+'/website/site/fonts';
 const d=(p,t)=>`data:${t};base64,`+fs.readFileSync(p).toString('base64');
@@ -28,6 +28,7 @@ p{margin:0;font:600 42px/1.35 In;color:#c9d6f2}
 <div class="w"><img src="${logo}"><div class="k">KICKSTART · JANUARI</div><h1>Nog <span>2 plaatsen</span><br>voor een start<br>in januari</h1>
 <p>Wij filmen je zaak en maken je eerste reels.<br>Jij hoeft enkel te tonen wat je doet.</p>
 <div class="cta">Stuur ons een DM met<b>KICKSTART 📩</b></div></div></div>`;
+const ov=process.argv[4]==='overlay';
 (async()=>{const b=await chromium.launch();const pg=await b.newPage({viewport:{width:1080,height:1920}});
-for(const [h,o] of [[s1,'story1.png'],[s2,'story2.png']]){await pg.setContent(h);await pg.evaluate(()=>document.fonts.ready);await pg.waitForTimeout(200);await pg.locator('#c').screenshot({path:o});}
+for(const [h0,o] of [[s1,ov?'ov1.png':'story1.png'],[s2,ov?'ov2.png':'story2.png']]){const h=ov?h0.replace(/<div class="bg"[^>]*><\/div>/,'').replace('<style>','<style>body,#c{background:transparent!important}'):h0;await pg.setContent(h);await pg.evaluate(()=>document.fonts.ready);await pg.waitForTimeout(200);await pg.locator('#c').screenshot({path:o,omitBackground:ov});}
 await b.close();})();
