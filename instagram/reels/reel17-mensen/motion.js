@@ -5,9 +5,9 @@ const fs = require('fs'); const R='/home/user/Sportgrowth-content-hub', F=R+'/we
 const OUT=process.argv[2]; fs.mkdirSync(OUT,{recursive:true});
 const f64=p=>'data:font/woff2;base64,'+fs.readFileSync(p).toString('base64');
 const logo='data:image/png;base64,'+fs.readFileSync(R+'/instagram/beeldbank/logo-sgm-1080.png').toString('base64');
-// opbouw: actie-hook 0-2 · Jari deur 2-5.2 · actie + cijfers 5.2-8.8 · Jari analyse + CTA 8.8-16.4
-const FPS=30, DUR=16.4, H=2.0, A=5.2, B=3.6, N=3;
-const OFF=8.8-15.9; // brontijd → reeltijd voor het praatstuk
+// opbouw: 3 flitsende actiebeelden + hook 0-2.4 · actie + cijfers 2.4-6.0 · Jari analyse + CTA 6.0-13.6
+const FPS=30, DUR=13.6, H=2.4, A=2.4, B=3.6, N=3;
+const OFF=6.0-15.9; // brontijd → reeltijd voor het praatstuk
 const SUB=[[16.08,17.70,'Mensen delen <b>mensen</b>.'],[17.80,18.90,'Geen <b>affiche</b>.'],[19.08,20.42,'Wil jij weten wat jouw club'],[20.44,21.60,'<b>beter</b> kan doen?'],[21.78,23.40,'Reageer <b>ANALYSE</b> 👇']].map(([a,b,t])=>[a+OFF,b+OFF,t]);
 const CARDS=[
  ['🌟','Jeugdploeg · debuut','26x meer dan hun gemiddelde post',37500,'#3fe0ff','✅'],
@@ -44,7 +44,7 @@ const eb=x=>{x=cl(x);const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Mat
 const show=(id,on,d)=>{$(id).style.display=on?(d||'block'):'none'};
 const C=${JSON.stringify(CARDS)},SUB=${JSON.stringify(SUB)},H=${H},A=${A},B=${B},N=${N};
 window.render=function(t){
- show('hk',t<H);$('hk').style.transform='scale('+(0.9+0.1*eb(p(t,0,0.3)))+')';
+ show('hk',t<H);$('hk').style.transform='scale('+(0.9+0.1*eb(p(t,0,0.3)))+')';$('hk').style.opacity=1-p(t,H-0.12,H);
  show('dr',t>=H&&t<A);$('dr').style.opacity=eo(p(t,H,H+0.25))*(1-p(t,A-0.15,A));
  const inC=t>=A&&t<A+B;show('cards',inC);
  if(inC){const k=Math.min(N-1,Math.floor((t-A)/(B/N))),lt=t-A-k*B/N,c=C[k];$('cards').style.background='linear-gradient(#08122966,#08122900 40%,#08122900 70%,#08122999)';
