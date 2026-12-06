@@ -10,8 +10,8 @@ const OFF=7.2-15.9; // brontijd → reeltijd voor het praatstuk
 const SUB=[[16.08,17.70,'Mensen delen <b>mensen</b>.'],[17.80,18.90,'Geen <b>affiche</b>.'],[19.08,20.42,'Wil jij weten wat jouw club'],[20.44,21.60,'<b>beter</b> kan doen?'],[21.78,23.40,'Reageer <b>ANALYSE</b> 👇']].map(([a,b,t])=>[a+OFF,b+OFF,t]);
 const CARDS=[
  ['📄','Een affiche','Mooi gemaakt. Maar niemand deelt het.',null,'#ff5a5a','❌'],
- ['⚽','Voetbalclub · penaltysave','Een speler in actie',114000,'#3fe0ff','✅'],
- ['🤾','Handbalclub · jeugddebuut','26x meer dan hun gemiddelde post',37500,'#3fe0ff','✅'],
+ ['🌟','Jeugdploeg · debuut','26x meer dan hun gemiddelde post',37500,'#3fe0ff','✅'],
+ ['🎾','Padelclub · raadwedstrijd','13x meer dan hun gemiddelde post',36900,'#3fe0ff','✅'],
  ['🎾','Padelclub · event met spelers','43x meer dan hun gemiddelde post',306000,'#3fe0ff','✅'],
 ];
 const html=`<style>@font-face{font-family:Rj;src:url(${f64(F+'/rajdhani-700.woff2')})}@font-face{font-family:In;src:url(${f64(F+'/inter-var.woff2')})}
@@ -22,8 +22,8 @@ const html=`<style>@font-face{font-family:Rj;src:url(${f64(F+'/rajdhani-700.woff
 #hk .s{display:inline-block;background:#00d4ff;color:#0a1226;font:800 32px In;padding:10px 22px;border-radius:12px;letter-spacing:1px}
 #hk h1{margin:22px 0 0;font:700 104px/0.95 Rj;color:#fff;text-transform:uppercase;text-shadow:0 4px 30px rgba(0,0,0,.65)}#hk h1 span{color:#3fe0ff}
 #cards{inset:0;background:radial-gradient(120% 80% at 50% 0%,#16306a 0%,#0d1b3e 55%,#081229 100%)}
-#cards .tp{position:absolute;left:0;right:0;top:250px;text-align:center;font:700 54px Rj;letter-spacing:3px;color:#7f93bd}
-.cd{position:absolute;left:90px;right:90px;top:560px;background:#fff;border-radius:40px;padding:60px 56px;box-shadow:0 40px 90px rgba(0,0,0,.5)}
+#cards .tp{position:absolute;left:0;right:0;top:250px;text-align:center;font:700 54px Rj;letter-spacing:3px;color:#fff;text-shadow:0 2px 20px rgba(0,0,0,.8)}
+.cd{position:absolute;left:90px;right:90px;top:1180px;background:#fff;border-radius:40px;padding:60px 56px;box-shadow:0 40px 90px rgba(0,0,0,.5)}
 .cd .e{font-size:110px;line-height:1}.cd h2{margin:26px 0 0;font:800 50px/1.15 In;color:#0a1226}.cd p{margin:14px 0 0;font:600 36px/1.3 In;color:#5a6785}
 .cd .n{margin-top:34px;font:700 150px/0.9 Rj;color:#0a1226;font-variant-numeric:tabular-nums}.cd .n small{display:block;font:700 40px In;color:#5a6785;margin-top:8px}
 .cd .m{position:absolute;right:40px;top:40px;font-size:90px}
@@ -46,7 +46,7 @@ const C=${JSON.stringify(CARDS)},SUB=${JSON.stringify(SUB)},A=${A},B=${B};
 window.render=function(t){
  show('hk',t<A);$('hk').style.opacity=1-p(t,A-0.2,A);
  const inC=t>=A&&t<A+B;show('cards',inC);
- if(inC){const k=Math.min(3,Math.floor((t-A)/(B/4))),lt=t-A-k*B/4,c=C[k];
+ if(inC){const k=Math.min(3,Math.floor((t-A)/(B/4))),lt=t-A-k*B/4,c=C[k];$('cards').style.background=k===0?'':'linear-gradient(#08122966,#08122900 40%,#08122900 70%,#08122999)';
   $('ce').textContent=c[0];$('ch').textContent=c[1];$('cp').textContent=c[2];$('cm').textContent=c[5];
   $('cd').style.transform='translateX('+(1-eo(p(lt,0,0.22)))*900+'px) rotate('+(1-eo(p(lt,0,0.22)))*6+'deg)';
   $('cn').style.display=c[3]?'block':'none';

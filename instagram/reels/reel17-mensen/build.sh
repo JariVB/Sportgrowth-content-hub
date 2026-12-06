@@ -1,11 +1,14 @@
 #!/bin/bash
-# bash build.sh <IMG_3936.mov> <tmp>  → reel17-mensen.mp4 (14,8 s)
+# bash build.sh <IMG_3936.mov> <tmp> <map padelclips 24/11>  → reel17-mensen.mp4 (14,8 s)
 # deur-shot 12.6-15.8 · kaarten 4 s · Jari 15.9-23.5 (bron) · overlay uit motion.js
 SRC=$1; T=$2; mkdir -p $T; rm -rf $T/o; node motion.js $T/o >/dev/null
 V="scale=1080:1920:flags=lanczos,fps=30,setsar=1,format=yuv420p"
 E="-c:v libx264 -crf 16 -preset fast -c:a aac -ar 48000 -ac 1 -b:a 160k"
 ffmpeg -nostdin -loglevel error -y -i $SRC -vf "trim=12.6:15.8,setpts=PTS-STARTPTS,$V" -af "atrim=12.6:15.8,asetpts=PTS-STARTPTS,volume=0.5" $E $T/A.mp4
-ffmpeg -nostdin -loglevel error -y -f lavfi -i color=c=0x0d1b3e:s=1080x1920:r=30:d=4 -f lavfi -i anullsrc=r=48000:cl=mono -t 4 -vf format=yuv420p $E $T/B.mp4
+# kaarten: 1 s navy (affiche) + 3 x 1 s eigen actiebeelden padeltraining 24/11 (map $3)
+P=$3; X="$V,eq=brightness=-0.06:saturation=1.1"
+ffmpeg -nostdin -loglevel error -y -f lavfi -i color=c=0x0d1b3e:s=1080x1920:r=30:d=1 -ss 8.0 -t 1 -i $P/IMG_3697.mov -ss 3.5 -t 1 -i $P/IMG_3700.mov -ss 122.0 -t 1 -i $P/IMG_3707.mov -f lavfi -i anullsrc=r=48000:cl=mono \
+ -filter_complex "[0:v]format=yuv420p,setsar=1[a];[1:v]$X[b];[2:v]$X[c];[3:v]$X[d];[a][b][c][d]concat=n=4:v=1:a=0[v]" -map "[v]" -map 4:a -t 4 $E $T/B.mp4
 ffmpeg -nostdin -loglevel error -y -i $SRC -vf "trim=15.9:23.5,setpts=PTS-STARTPTS,$V" -af "atrim=15.9:23.5,asetpts=PTS-STARTPTS,volume=1.6,afade=t=out:st=7.3:d=0.3" $E $T/C.mp4
 printf "file '%s'\nfile '%s'\nfile '%s'\n" $T/A.mp4 $T/B.mp4 $T/C.mp4 > $T/list.txt
 ffmpeg -nostdin -loglevel error -y -f concat -safe 0 -i $T/list.txt -c copy $T/bg.mp4
