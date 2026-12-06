@@ -12,8 +12,18 @@
 > Wij filmen wat er écht gebeurt in je club, zodat anderen zin krijgen om ook te komen.
 > Benieuwd wat dat voor jouw club kan doen? Reageer ANALYSE en je krijgt binnen 48 uur 3 verbeterpunten.
 
-## Shots (di 8/12 training 18u, gsm op gimbal als statief, 1x, rechtop, 4K 30 fps)
+## Opbouw (voorbeeld Jari 6/12: doelpunt Elena Dhont, rtbfsport)
 
+1. **0-2 s · het hoogtepunt eerst:** 3-4 snelle close-ups van de viering na het beste punt (juichen, high five, lach). Hook-tekst blijft staan: "Waarom een padeltrainer een contentbureau begon".
+2. **2-8 s · de volledige actie:** hetzelfde punt breed, van begin tot winner, zodat je ziet hoe het hoogtepunt ontstond.
+3. **8-10 s · andere invalshoek:** close-up van het punt of de reactie van de spelers.
+4. **Daarna:** jouw voice-over loopt verder over trainingsbeelden + CTA ANALYSE.
+
+## Shots (di 8/12 training 18u, 4K 30 fps, rechtop)
+
+0. **Rally's tot er een sterk punt valt** (smash, lob, muurbal), met viering. Twee invalshoeken van hetzelfde punt:
+   - camera 1 op statief, breed achter het achterglas, blijft 10 min doorlopen
+   - camera 2 (tweede gsm, laten filmen door een speler of ouder) dichtbij aan de zijkant: punt + reacties
 1. Opening: Jari op het veld met racket, kijkt in de camera (5 s)
 2. Jari geeft uitleg aan de groep (5 s)
 3. Jari speelt ballen toe (5 s)
