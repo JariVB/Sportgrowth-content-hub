@@ -27,7 +27,7 @@ const html=`<style>@font-face{font-family:Rj;src:url(${f64(F+'/rajdhani-700.woff
 </style><div id="c">
 <div id="hk" class="a"><span class="s">ACHTER DE SCHERMEN</span><h1>Zo ziet een<br><span>filmdag</span> bij een<br>fitnesszaak eruit</h1></div>
 <div id="ch" class="a"><b id="cn"></b><span id="cl"></span></div>
-<div id="end" class="a"><img src="${logo}"><h1>3 reels<br><span>+ 1 carrousel</span></h1><p>Uit één ochtend filmen.<br>Woensdag 19u online bij @detobelmichelle</p><div class="k">Ook zo'n filmdag voor jouw zaak?<b>STUUR KICKSTART 📩</b></div></div>
+<div id="end" class="a"><img src="${logo}"><h1>3 reels<br><span>+ 1 carrousel</span></h1><p>Uit één ochtend filmen.<br>Woensdag 18u online bij @detobelmichelle</p><div class="k">Ook zo'n filmdag voor jouw zaak?<b>STUUR KICKSTART 📩</b></div></div>
 <img id="lg" class="a" src="${logo}">
 </div><script>
 const $=id=>document.getElementById(id),cl=x=>Math.max(0,Math.min(1,x)),p=(t,a,b)=>cl((t-a)/(b-a)),eo=x=>1-Math.pow(1-cl(x),3);
