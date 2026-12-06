@@ -305,3 +305,5 @@ Bijgestuurd:
 **Za 5/12 voormiddag:** ✅ stories gepost op @sportgrowth_media en privé (+ Facebook): story 1 filmdag-video (tags Michelle + Eva, privé "Filmdag voor @sportgrowth_media"), story 2 Kickstart-video (privé met "Ken jij iemand met een eigen zaak? Stuur dit door"). Bestanden: instagram/stories/kickstart-5-12/. Reacties KICKSTART opvolgen.
 
 **Za 5/12 middag:** oprichtersreel do 10/12: auto-video geschrapt → voice-over over padelbeelden (shoot di 8/12 training + voice-over di-middag, montage wo 9/12, script reel16-oprichter/script.md). Opvolging 6 zaken gestuurd (Pure Life: mail ma 7/12). Story wo 9/12 zonder "eerste klant".
+
+**Status zo 6/12 (ochtend):** za: ✅ stories (video, SGM + privé), ✅ opvolging 6 zaken (Pure Life ma), Padel Point geschrapt, iOttie = cadeau, oprichtersreel → padelveld + voice-over (di 8/12). Vandaag: reel 17 "Mensen delen mensen" klaar (instagram/reels/reel17-mensen) → Jari plant in voor ma 18u. Claude vandaag nog: BTS-reel di 8/12 + 10 prospects voor het uur verkoop ma 20u. Ma 7/12: reel 18u + story-poll, bank, Pure Life-mail, kosten november, uur verkoop.
