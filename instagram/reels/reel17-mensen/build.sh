@@ -22,6 +22,8 @@ add(3.2+0.45,lambda t:math.exp(-t*8)*math.sin(2*math.pi*180*t),0.35,0.4)
 w=wave.open(sys.argv[1],'wb');w.setnchannels(1);w.setsampwidth(2);w.setframerate(SR)
 w.writeframes(b''.join(struct.pack('<h',int(max(-1,min(1,x))*20000)) for x in L));w.close()
 P
-ffmpeg -nostdin -loglevel error -y -i $T/bg.mp4 -framerate 30 -i $T/o/o%04d.png -i $T/sfx.wav \
- -filter_complex "[0:v][1:v]overlay=0:0,unsharp=5:5:0.4,format=yuv420p[v];[0:a]volume=2.2[s];[s][2:a]amix=inputs=2:normalize=0:duration=first,alimiter=limit=0.85:latency=0[a]" \
+# geluid apart als één wav (sample-exact; concat van aac-stukken verschuift het geluid)
+ffmpeg -nostdin -loglevel error -y -i $SRC -filter_complex "[0:a]atrim=12.6:15.8,asetpts=PTS-STARTPTS,aresample=48000,volume=0.5[a];[0:a]atrim=15.9:23.5,asetpts=PTS-STARTPTS,aresample=48000,volume=1.6,afade=t=out:st=7.3:d=0.3,adelay=7200:all=1[c];[a][c]amix=inputs=2:normalize=0:duration=longest,apad=whole_dur=14.8,atrim=0:14.8,volume=2.2[m]" -map "[m]" -ac 1 $T/stem.wav
+ffmpeg -nostdin -loglevel error -y -i $T/bg.mp4 -framerate 30 -i $T/o/o%04d.png -i $T/stem.wav -i $T/sfx.wav \
+ -filter_complex "[0:v][1:v]overlay=0:0,unsharp=5:5:0.4,format=yuv420p[v];[2:a][3:a]amix=inputs=2:normalize=0:duration=first,alimiter=limit=0.85:latency=0[a]" \
  -map "[v]" -map "[a]" -t 14.8 -c:v libx264 -crf 18 -preset slow -c:a aac -b:a 160k -movflags +faststart reel17-mensen.mp4
