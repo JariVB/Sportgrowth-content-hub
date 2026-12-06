@@ -1,0 +1,35 @@
+# Uur verkoop ma 7/12 · 20u-21u
+
+Claude kon de Instagram-accounts niet zelf openen (online zoeken vond geen handles). Check per zaak 1 minuut:
+laatste post > 2 weken? < 1 post per week? enkel affiches/tekst? geen reels? → 2x ja = DM sturen. Anders overslaan.
+Al in oktober een bericht gestuurd? Dan niet opnieuw (Jari weet het).
+
+Nieuw: eerst 2 posts liken + 1 echte reactie onder een post, daarna pas de DM.
+
+| # | Zaak | Waar | Waarom | Instagram (Jari vult in) | Status |
+|---|---|---|---|---|---|
+| 1 | De FitFabriek | Sint-Niklaas | Personal training; draait Meta-advertenties sinds juli → heeft budget | | |
+| 2 | Fierce Studios | Sint-Niklaas (Heihoekstraat 264) + nieuw in Lokeren | Reformer pilates, nieuwe studio = nieuwe leden nodig | | |
+| 3 | Elite Gym · @elitegymlokeren | Lokeren (Spoele 40) | 114 volgers, laatste post 13/09; fight nights | | ook binnenlopen wo 9/12 |
+| 4 | City Lizard | Sint-Niklaas (August De Boeckstraat 9) | Boulderzaal: beweging = sterk beeld | | |
+| 5 | Rachids Gym | Sint-Niklaas | Thai-, kick- en Engels boksen, BJJ | | |
+| 6 | Lionheart Jiu-Jitsu Academy | Sint-Niklaas | BJJ | | |
+| 7 | Dansschool D.I.O.P. | Lokeren (sporthal Sterrenhof) | Dans kleuters tot volwassenen, gratis proefles | | |
+| 8 | Clapaja | Sint-Niklaas (Breedstraat 97) | Dansschool sinds 1971 | | |
+| 9 | WaterWijs | Lokeren | Privé zwemles, reeksen van 8 lessen | | |
+| 10 | Fightclub Zele · @fightclub.zele | Zele | Sterke fight-reels, laatste post 07/04/2024, geen bio | | |
+
+Reserve: Sportfun, Jeppa Sport, Little Ball Village, Pelgrim Padel, Aquavontuur.
+
+## DM (pas [observatie] aan)
+
+> Hey [naam]! Ik zag [observatie, bv. "jullie fight night van september" / "de nieuwe studio in Lokeren"] 🙌 Ik ben Jari van SportGrowth Media uit Lokeren: wij maken reels voor sportzaken in het Waasland. Zal ik eens 3 verbeterpunten voor jullie Instagram opsturen? Gratis, binnen 48 uur 🙂
+
+Antwoordt iemand ja: "Top! Ik stuur ze je [dag]." → naar Claude.
+Opvolgen: do 10/12 (na 3 dagen) en ma 14/12 (na 7 dagen).
+
+## Laatste opvolging zaken van 30/11 (alleen wie niet antwoordde)
+
+> Hey! Laatste berichtje van mij: als jullie ooit hulp willen met Instagram, weet je me te vinden. Veel succes! 🙌
+
+Hangar Padel, TC De Vallei, Padel9000, AKTIV Gym, The Fighters Academy, Eclips. Pure Life: mail ma-ochtend.
