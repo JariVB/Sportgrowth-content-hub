@@ -10,9 +10,9 @@ const FPS=30, DUR=13.6, H=2.4, A=2.4, B=3.6, N=3;
 const OFF=6.0-15.9; // brontijd → reeltijd voor het praatstuk
 const SUB=[[16.08,17.70,'Mensen delen <b>mensen</b>.'],[17.80,18.90,'Geen <b>affiche</b>.'],[19.08,20.42,'Wil jij weten wat jouw club'],[20.44,21.60,'<b>beter</b> kan doen?'],[21.78,23.40,'Reageer <b>ANALYSE</b> 👇']].map(([a,b,t])=>[a+OFF,b+OFF,t]);
 const CARDS=[
- ['🌟','Jeugdploeg · debuut','26x meer dan hun gemiddelde post',37500,'#3fe0ff','✅'],
- ['🎾','Padelclub · raadwedstrijd','13x meer dan hun gemiddelde post',36900,'#3fe0ff','✅'],
- ['🎾','Padelclub · event met spelers','43x meer dan hun gemiddelde post',306000,'#3fe0ff','✅'],
+ ['⚽','Penaltysave','Collab met @eersteafdeling_vv',114000,'#3fe0ff','✅','@kfcmerelbeke'],
+ ['🌟','Jeugdspeler debuteert','26x meer dan hun gemiddelde post',37500,'#3fe0ff','✅','@kfc_ho_kalken'],
+ ['🎉','Padelevent met DJ','43x meer dan hun gemiddelde post',306000,'#3fe0ff','✅','@mvp.padel'],
 ];
 const html=`<style>@font-face{font-family:Rj;src:url(${f64(F+'/rajdhani-700.woff2')})}@font-face{font-family:In;src:url(${f64(F+'/inter-var.woff2')})}
 *{box-sizing:border-box}body{margin:0;background:transparent}
@@ -26,7 +26,7 @@ const html=`<style>@font-face{font-family:Rj;src:url(${f64(F+'/rajdhani-700.woff
 .cd{position:absolute;left:90px;right:90px;top:1180px;background:#fff;border-radius:40px;padding:60px 56px;box-shadow:0 40px 90px rgba(0,0,0,.5)}
 .cd .e{font-size:110px;line-height:1}.cd h2{margin:26px 0 0;font:800 50px/1.15 In;color:#0a1226}.cd p{margin:14px 0 0;font:600 36px/1.3 In;color:#5a6785}
 .cd .n{margin-top:34px;font:700 150px/0.9 Rj;color:#0a1226;font-variant-numeric:tabular-nums}.cd .n small{display:block;font:700 40px In;color:#5a6785;margin-top:8px}
-.cd .m{position:absolute;right:40px;top:40px;font-size:90px}
+.cd .m{position:absolute;right:40px;top:40px;font-size:90px}.cd .src{position:absolute;left:0;top:-62px;font:700 30px In;color:#fff;text-shadow:0 2px 12px rgba(0,0,0,.8)}
 #sub{left:60px;right:60px;top:1240px;text-align:center}
 #sub span{display:inline-block;background:#0a1226e6;color:#fff;font:800 60px/1.15 In;padding:16px 30px;border-radius:20px}#sub b{color:#3fe0ff}
 #cta{left:90px;right:90px;top:1420px;text-align:center}
@@ -34,7 +34,7 @@ const html=`<style>@font-face{font-family:Rj;src:url(${f64(F+'/rajdhani-700.woff
 #lg{right:60px;top:240px;width:110px;height:110px;border-radius:50%}
 </style><div id="c">
 <div id="hk" class="a"><span class="s">MENING</span><h1>Dit soort video's:<br><span>306.000</span><br>weergaven</h1></div><div id="dr" class="a"><h1>Een affiche<br>deelt <span>niemand</span>.</h1><p>Ik zocht uit waarom 👇</p></div>
-<div id="cards" class="a"><div class="tp">WAT LEDEN ÉCHT DELEN</div><div class="cd" id="cd"><div class="m" id="cm"></div><div class="e" id="ce"></div><h2 id="ch"></h2><p id="cp"></p><div class="n" id="cn"></div></div></div>
+<div id="cards" class="a"><div class="tp">WAT LEDEN ÉCHT DELEN</div><div class="cd" id="cd"><div class="m" id="cm"></div><div class="src" id="cs"></div><div class="e" id="ce"></div><h2 id="ch"></h2><p id="cp"></p><div class="n" id="cn"></div></div></div>
 <div id="sub" class="a"><span id="st"></span></div>
 <div id="cta" class="a"><span>3 verbeterpunten voor jullie club,<br>binnen 48 uur 📩</span></div>
 <img id="lg" class="a" src="${logo}">
@@ -48,7 +48,7 @@ window.render=function(t){
  show('dr',t>=H&&t<A);$('dr').style.opacity=eo(p(t,H,H+0.25))*(1-p(t,A-0.15,A));
  const inC=t>=A&&t<A+B;show('cards',inC);
  if(inC){const k=Math.min(N-1,Math.floor((t-A)/(B/N))),lt=t-A-k*B/N,c=C[k];$('cards').style.background='linear-gradient(#08122966,#08122900 40%,#08122900 70%,#08122999)';
-  $('ce').textContent=c[0];$('ch').textContent=c[1];$('cp').textContent=c[2];$('cm').textContent=c[5];
+  $('ce').textContent=c[0];$('cs').textContent='Bron: '+c[6];$('ch').textContent=c[1];$('cp').textContent=c[2];$('cm').textContent=c[5];
   $('cd').style.transform='translateX('+(1-eo(p(lt,0,0.22)))*900+'px) rotate('+(1-eo(p(lt,0,0.22)))*6+'deg)';
   $('cn').style.display=c[3]?'block':'none';
   if(c[3]){const v=Math.round(c[3]*eo(p(lt,0.1,0.7)));$('cn').innerHTML=v.toLocaleString('nl-BE')+'<small>weergaven</small>';}
