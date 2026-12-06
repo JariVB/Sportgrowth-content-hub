@@ -309,3 +309,5 @@ Bijgestuurd:
 **Status zo 6/12 (ochtend):** za: ✅ stories (video, SGM + privé), ✅ opvolging 6 zaken (Pure Life ma), Padel Point geschrapt, iOttie = cadeau, oprichtersreel → padelveld + voice-over (di 8/12). Vandaag: reel 17 "Mensen delen mensen" klaar (instagram/reels/reel17-mensen) → Jari plant in voor ma 18u. Claude vandaag nog: BTS-reel di 8/12 + 10 prospects voor het uur verkoop ma 20u. Ma 7/12: reel 18u + story-poll, bank, Pure Life-mail, kosten november, uur verkoop.
 
 **Zo 6/12 middag:** ✅ reel 17 "Mensen delen mensen" ingepland ma 7/12 18u (echte voorbeelden als citaat met bron: penaltysave @kfcmerelbeke × @eersteafdeling_vv 114K, jeugddebuut @kfc_ho_kalken 38,5K, event @mvp.padel 306K + grids met spotlight; muziek uit Sound Collection, cover = Jari). Na het posten: DM aan de 3 clubs ("staat als sterk voorbeeld"). Muziek: zakelijk account = alleen Sound Collection; makersaccount later te bekijken.
+
+**Zo 6/12 namiddag:** ✅ reel 18 achter de schermen (filmdag Michelle) ingepland di 8/12 18u (instagram/reels/reel18-bts-fitness). Michelle-posts staan om 18u (niet 19u).
