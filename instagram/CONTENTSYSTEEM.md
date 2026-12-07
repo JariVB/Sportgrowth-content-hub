@@ -1,7 +1,23 @@
 # Contentsysteem SportGrowth Media
 
-Doel van elke post: een sportclub voelt zich aangesproken, ziet wat SGM voor haar doet, en stuurt een DM.
+Doel van elke post: een sportzaak (zaakvoerder) voelt zich aangesproken, ziet wat SGM voor haar doet, en stuurt een DM.
 Dit systeem herhaalt zich elke 4 weken. Alleen de onderwerpen veranderen, de vorm blijft.
+
+---
+
+## 0. Focus tot 31/1/2027 (test, beslist met Jari 7/12)
+**Sportzaken die leven van leden of boekingen, in het Waasland** (Lokeren, Sint-Niklaas, Beveren, Temse, Zele):
+1. **Eerst:** fitness en personal training, pilates/yoga/dans, vechtsport (boksen, BJJ, kickboks), zwemscholen.
+2. **Daarna:** padelhallen (Jari = trainer, geloofwaardig; grote hallen hebben vaak al iemand).
+Clubs (vzw) worden niet meer actief gezocht; een club met budget (bv. via sponsor) helpen we wel.
+
+- **Waarom:** een lid brengt €50-150/maand op, 1 nieuw lid betaalt de Kickstart terug. Januari = piek nieuwe leden. Bewijs: Michelle (fitness).
+- **Boodschap:** "Meer leden voor je sportzaak, met video's van je echte leden."
+- **Aanbod:** Kickstart-filmdag €197 (3 reels + 1 carrousel) als instap → na 30 dagen cijfers → maandpakket.
+- **Content:** spreekt zaakvoerders aan ("Heb jij een fitness of studio?"), niet "clubbestuur". Clubvoorbeelden mogen als bewijs van "mensen delen mensen".
+- **Verkoop:** ±60% van Jari's SGM-tijd (warm netwerk, binnenlopen, opvolgen, doorverwijzingen), ±40% content (Claude monteert, schrijft, plant).
+- **Doel:** 3 betalende Kickstart-klanten tegen 31/1. Lukt het: dit is de niche. Lukt het niet: samen kijken naar aanbod, prijs of aanpak.
+- Naam, huisstijl, logo, CTA ANALYSE en pakketten blijven. Naamveld profiel ("voor sportclubs" → "voor sportzaken"): beslist Jari.
 
 ---
 
