@@ -15,7 +15,7 @@ Nieuw: eerst 2 posts liken + 1 echte reactie onder een post, daarna pas de DM.
 | 5 | Rachids Gym | Sint-Niklaas | Thai-, kick- en Engels boksen, BJJ | | ✖ geschrapt 7/12: geen eigen locatie |
 | 6 | Lionheart Jiu-Jitsu Academy · @lionheart_jjacademy | Sinaai (Ter Beke) + Sint-Niklaas (sporthal De Witte Molen) + Antwerpen, Gent | BJJ, president Maarten Bauwens | 1.847 volgers, 261 posts, actief (medailles, seminars, technieken) | ✖ geschrapt 7/12: geen eigen locatie (sporthallen), vereniging |
 | 7 | Dansschool D.I.O.P. | Lokeren (sporthal Sterrenhof) | Dans kleuters tot volwassenen, gratis proefles | | |
-| 8 | Clapaja | Sint-Niklaas (Breedstraat 97) | Dansschool sinds 1971 | | |
+| 8 | Clapaja · @clapaja | Sint-Niklaas (Breedstraat 97, eigen danscenter) + lessen in Waasmunster, Temse, Stekene | Dansschool sinds 1971 (Claire Paniez, 85), 55 jaar, show "Movicals" 8-11/4/2027 Stadsschouwburg | 1.299 volgers, 274 posts. Veel showfoto's/-video's van ver, lesaffiches per locatie, merch. Weinig van dichtbij: een les, een kind dat iets leert, de dansers zelf aan het woord | DM klaar 7/12 (haakje: aanloop naar show april → reeks "achter de schermen"). Contact: 0495 87 50 04 (bellen kan) |
 | 9 | WaterWijs | Lokeren | Privé zwemles, reeksen van 8 lessen | | |
 | 10 | Fightclub Zele · @fightclub.zele | Zele | Sterke fight-reels, laatste post 07/04/2024, geen bio | | |
 
