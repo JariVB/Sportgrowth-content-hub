@@ -131,7 +131,7 @@ Bron: `statistieken.md`. Overslaan bepaalt het bereik: 44% → 3.061 weergaven, 
 - Hookbank: "Je kamp is nog niet vol?" · "Eén keer geproefd. Nooit teruggezien." · "Terrein 3 staat weer leeg." · "Weer een lid dat stopt." · "23u. Jij post nog voor de club." · "Laatste post: de BBQ van juni." · "Niemand weet hoe goed je trainers zijn."
 
 **Groei in bereik en volgers (naast het weekritme):**
-- **Proefreels (Trial Reels):** elke reel met een tweede opening (ander actiebeeld of andere tekst) als proefreel posten. Instagram toont die alleen aan niet-volgers; de beste opening gaat daarna naar de volgers.
+- **Proefreels (Trial Reels):** elke reel met een tweede opening (ander actiebeeld of andere tekst) als proefreel posten. Instagram toont die alleen aan niet-volgers; de beste opening gaat daarna naar de volgers. **Nog niet beschikbaar voor @sportgrowth_media (te weinig volgers, Jari 7/12).** Tot dan: elke dag 1-3 stories + een sterke reel na 3-4 weken opnieuw posten met een nieuwe hook en opening.
 - **Collabs:** een collab-post haalde 2,5x het gemiddelde. Minstens 1 per 2 weken: een club, trainer, merk of sportzaak die mee post.
 - **Laten delen:** elke getagde partner krijgt een kant-en-klaar storybericht om te delen (stories = 20% van de weergaven van de collab).
 - **Volgers oogsten:** op de eindkaart klein in beeld: "Volg voor wekelijkse clubtips". De caption houdt één oproep (DM).
