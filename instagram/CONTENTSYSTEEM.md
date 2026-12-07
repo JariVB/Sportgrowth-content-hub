@@ -17,7 +17,7 @@ Clubs (vzw) worden niet meer actief gezocht; een club met budget (bv. via sponso
 - **Content:** spreekt zaakvoerders aan ("Heb jij een fitness of studio?"), niet "clubbestuur". Clubvoorbeelden mogen als bewijs van "mensen delen mensen".
 - **Verkoop:** ±60% van Jari's SGM-tijd (warm netwerk, binnenlopen, opvolgen, doorverwijzingen), ±40% content (Claude monteert, schrijft, plant).
 - **Doel:** 3 betalende Kickstart-klanten tegen 31/1. Lukt het: dit is de niche. Lukt het niet: samen kijken naar aanbod, prijs of aanpak.
-- **Geen prijzen op Instagram** (posts, bio, stories): wel waarde en resultaat. Prijs pas in DM/gesprek of op de website. Vastgezette carrousel "Een maand Instagram" (vanaf €399) wordt bij de profielupdate 17/12 vervangen door de case Michelle.
+- **Geen prijzen op Instagram** (posts, bio, stories): wel waarde en resultaat. Prijs pas in DM/gesprek of op de website. Vastgezette carrousel "Een maand Instagram" (vanaf €399) losgemaakt op 7/12; plaats 1 bij profielupdate 17/12 = case Michelle.
 - Naam, huisstijl, logo, CTA ANALYSE en pakketten blijven. Naamveld profiel ("voor sportclubs" → "voor sportzaken"): beslist Jari.
 
 ---
