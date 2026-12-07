@@ -17,6 +17,7 @@ Clubs (vzw) worden niet meer actief gezocht; een club met budget (bv. via sponso
 - **Content:** spreekt zaakvoerders aan ("Heb jij een fitness of studio?"), niet "clubbestuur". Clubvoorbeelden mogen als bewijs van "mensen delen mensen".
 - **Verkoop:** ±60% van Jari's SGM-tijd (warm netwerk, binnenlopen, opvolgen, doorverwijzingen), ±40% content (Claude monteert, schrijft, plant).
 - **Doel:** 3 betalende Kickstart-klanten tegen 31/1. Lukt het: dit is de niche. Lukt het niet: samen kijken naar aanbod, prijs of aanpak.
+- **Geen prijzen op Instagram** (posts, bio, stories): wel waarde en resultaat. Prijs pas in DM/gesprek of op de website. Vastgezette carrousel "Een maand Instagram" (vanaf €399) wordt bij de profielupdate 17/12 vervangen door de case Michelle.
 - Naam, huisstijl, logo, CTA ANALYSE en pakketten blijven. Naamveld profiel ("voor sportclubs" → "voor sportzaken"): beslist Jari.
 
 ---
@@ -31,7 +32,7 @@ Clubs (vzw) worden niet meer actief gezocht; een club met budget (bv. via sponso
 
 VZW-clubs zijn niet langer de doelgroep van de verkoop (geen budget voor een abonnement). Een algemene clubtip mag nog, maar elke week minstens 2 van de 3 posts spreken uitbaters, academies of kampen aan.
 
-**Vaste regel per week:** 1 post voor zaken met verhuur of abonnement, 1 voor scholen/academies/trainers/kampen, 1 bewijs of aanbod (resultaat, voor/na-coaching, prijs). **De sport wisselt elke week** (padel, fitness, voetbalacademie, zwemschool, dans, vechtsport, klimzaal...); titels in algemene sporttaal waar het kan ("je sportcentrum", "je lessen", "je studio"). Titels in hun taal: geboekte uren, lesreeksen, inschrijvingen, niet "volgers".
+**Vaste regel per week:** 1 post voor zaken met verhuur of abonnement, 1 voor scholen/academies/trainers/kampen, 1 bewijs of aanbod (resultaat, voor/na-coaching; **geen prijzen op Instagram**, prijs in DM, gesprek of op de website, afspraak 7/12). **De sport wisselt elke week** (padel, fitness, voetbalacademie, zwemschool, dans, vechtsport, klimzaal...); titels in algemene sporttaal waar het kan ("je sportcentrum", "je lessen", "je studio"). Titels in hun taal: geboekte uren, lesreeksen, inschrijvingen, niet "volgers".
 Jari's beeld: **padel** (geeft elke dinsdag training, coacht hoorbaar: voor/na-coaching, zie `beeldbank/training-13-10.md`), **tennis**, **voetbal**.
 
 Twee soorten clubs, met een andere pijn:
