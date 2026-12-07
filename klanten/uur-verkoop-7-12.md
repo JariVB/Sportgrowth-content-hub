@@ -13,7 +13,7 @@ Nieuw: eerst 2 posts liken + 1 echte reactie onder een post, daarna pas de DM.
 | 3 | Elite Gym · @elitegymlokeren | Lokeren (Spoele 40) | 114 volgers, laatste post 13/09; fight nights | | ✖ geschrapt 7/12: geen eigen locatie (sportzaal van een school) |
 | 4 | City Lizard · @bouldergymcitylizard | Sint-Niklaas (Singel 5c, nieuwe zaal sinds 2025) | Boulderzaal: beweging = sterk beeld | 1.873 volgers, 282 posts. Veel echte actiefoto's en reels van klimmers, sfeer en bar; lessen (Start to boulder 3 lessen €65, jeugd €395/jaar, kampen) enkel via affiche. Geen reel die een les of beginner toont | 📩 ma 7/12 DM (aanbod: gratis reel van een Start to boulder-les, do 19u30). Opvolgen do 10/12, ma 14/12 |
 | 5 | Rachids Gym | Sint-Niklaas | Thai-, kick- en Engels boksen, BJJ | | ✖ geschrapt 7/12: geen eigen locatie |
-| 6 | Lionheart Jiu-Jitsu Academy | Sint-Niklaas | BJJ | | |
+| 6 | Lionheart Jiu-Jitsu Academy · @lionheart_jjacademy | Sinaai (Ter Beke) + Sint-Niklaas (sporthal De Witte Molen) + Antwerpen, Gent | BJJ, president Maarten Bauwens | 1.847 volgers, 261 posts, actief (medailles, seminars, technieken) | ✖ geschrapt 7/12: geen eigen locatie (sporthallen), vereniging |
 | 7 | Dansschool D.I.O.P. | Lokeren (sporthal Sterrenhof) | Dans kleuters tot volwassenen, gratis proefles | | |
 | 8 | Clapaja | Sint-Niklaas (Breedstraat 97) | Dansschool sinds 1971 | | |
 | 9 | WaterWijs | Lokeren | Privé zwemles, reeksen van 8 lessen | | |
