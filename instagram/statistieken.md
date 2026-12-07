@@ -60,3 +60,11 @@ Elke 2 weken (maandag): conclusies onderaan bijwerken en de volgende reels daaro
 8. **Stories verspreiden:** bij de jeugdreel kwam 62% van de weergaven via stories (gedeeld). Delen door anderen werkt, ook als het algoritme de reel niet oppikt.
 9. **Carrousels met een gezicht + cijfer op de cover doen het 2x beter** (een maand Instagram 332, hype naar gewoonte 295 vs ±150). Likes vooral op slide 1.
 10. **Bereik komt van niet-volgers** (80-95%). Carrousels bereiken vooral volgers: ze zijn er om te overtuigen, niet om te groeien.
+
+## Meetmoment profiel ma 7/12 (30 dagen, 7/11-6/12, screenshots Jari)
+- Weergaven 12.842 (+53,4%) · viewers 3.567 (+11,9%) · van volgers 3.718 (+56%) · van niet-volgers 9.116 (71%, +52,5%).
+- Per type: reels 7,6K · berichten 3,2K · verhalen 2,1K. Interacties: reels 167 · berichten 58 · verhalen 52.
+- Profielbezoeken 290 · tikken op link in bio 6 · volgers 107 (+21 netto, +23 nieuw).
+- **Doel 1 volger per 5 profielbezoeken: niet gehaald (23/290 = 1 op 13).** Wie op het profiel komt, volgt nog te weinig.
+- Doelgroep: 35+ = 60% (25-34 33%, 35-44 26,1%, 45-54 21,6%, 55-64 10,2%), 57% mannen, België 94,4%, Nederlands 97,2%.
+- Actiefst: zo, di, wo 18-21u → posten om 18u klopt.
