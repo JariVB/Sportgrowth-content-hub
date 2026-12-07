@@ -1,14 +1,16 @@
-// node covers.js → omslag-*.png (1080x1920; Instagram toont enkel de cirkel in het midden)
+// node covers.js → omslag-michelle.png in de stijl van de bestaande hoogtepunten (navy, dunne cyaan ring, lijnicoon)
+// Instagram toont de cirkel in het midden (1080x1920-beeld).
 const { chromium } = require('/opt/node22/lib/node_modules/playwright');
-const fs=require('fs'),F='/home/user/Sportgrowth-content-hub/website/site/fonts';
-const f64=p=>'data:font/woff2;base64,'+fs.readFileSync(p).toString('base64');
-const PAD=`<svg width="230" height="300" viewBox="0 0 200 260"><rect x="88" y="170" width="24" height="80" rx="10" fill="#c9d6f2"/><rect x="84" y="150" width="32" height="30" rx="8" fill="#00d4ff"/><ellipse cx="100" cy="100" rx="62" ry="78" fill="#fff"/><ellipse cx="100" cy="100" rx="62" ry="78" fill="none" stroke="#00d4ff" stroke-width="10"/><circle cx="88" cy="60" r="7" fill="#0d1b3e"/><circle cx="114" cy="60" r="7" fill="#0d1b3e"/><circle cx="62" cy="86" r="7" fill="#0d1b3e"/><circle cx="88" cy="86" r="7" fill="#0d1b3e"/><circle cx="114" cy="86" r="7" fill="#0d1b3e"/><circle cx="62" cy="112" r="7" fill="#0d1b3e"/><circle cx="88" cy="112" r="7" fill="#0d1b3e"/><circle cx="114" cy="112" r="7" fill="#0d1b3e"/><circle cx="88" cy="138" r="7" fill="#0d1b3e"/><circle cx="114" cy="138" r="7" fill="#0d1b3e"/></svg>`;
-const C=[['jan','🎾','JAN'],['flaxx','PADEL','FLAXX'],['michelle','🏋️','MICHELLE']];
+const C='#5cd3ef';
+const ICONS={
+ michelle:`<g fill="none" stroke="${C}" stroke-width="13" stroke-linecap="round" stroke-linejoin="round" transform="rotate(-35 150 150)">
+  <line x1="95" y1="150" x2="205" y2="150"/><rect x="62" y="92" width="33" height="116" rx="10"/><rect x="205" y="92" width="33" height="116" rx="10"/>
+  <rect x="34" y="118" width="28" height="64" rx="8"/><rect x="238" y="118" width="28" height="64" rx="8"/></g>`,
+};
 (async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1080,height:1920}});
-for(const [f,e,t] of C){await p.setContent(`<style>@font-face{font-family:Rj;src:url(${f64(F+'/rajdhani-700.woff2')})}
-body{margin:0}#c{width:1080px;height:1920px;background:radial-gradient(70% 40% at 50% 50%,#16306a 0%,#0d1b3e 60%,#081229 100%);display:flex;align-items:center;justify-content:center}
-.r{width:640px;height:640px;border-radius:50%;border:14px solid #00d4ff;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;box-shadow:0 0 80px rgba(0,212,255,.35)}
-.e{font:220px/1 'Noto Color Emoji'}.t{font:700 ${t.length>6?92:120}px/1 Rj;color:#fff;letter-spacing:4px}</style>
-<div id="c"><div class="r">${e==='PADEL'?PAD:`<div class="e">${e}</div>`}<div class="t">${t}</div></div></div>`);
-await p.evaluate(()=>document.fonts.ready);await p.locator('#c').screenshot({path:`omslag-${f}.png`});}
+for(const [f,ic] of Object.entries(ICONS)){await p.setContent(`<style>body{margin:0}
+#c{width:1080px;height:1920px;background:radial-gradient(560px 560px at 50% 50%,#16265a 0%,#111d44 55%,#0d1633 100%);display:flex;align-items:center;justify-content:center}
+.r{width:820px;height:820px;border-radius:50%;border:7px solid ${C};display:flex;align-items:center;justify-content:center}</style>
+<div id="c"><div class="r"><svg width="420" height="420" viewBox="0 0 300 300">${ic}</svg></div></div>`);
+await p.locator('#c').screenshot({path:`omslag-${f}.png`});}
 await b.close();})();
