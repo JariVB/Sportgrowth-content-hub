@@ -9,7 +9,7 @@ Dit systeem herhaalt zich elke 4 weken. Alleen de onderwerpen veranderen, de vor
 **Sportzaken die leven van leden of boekingen, in het Waasland** (Lokeren, Sint-Niklaas, Beveren, Temse, Zele):
 1. **Eerst:** fitness en personal training, pilates/yoga/dans, vechtsport (boksen, BJJ, kickboks), zwemscholen.
 2. **Daarna:** padelhallen (Jari = trainer, geloofwaardig; grote hallen hebben vaak al iemand).
-Clubs (vzw) worden niet meer actief gezocht; een club met budget (bv. via sponsor) helpen we wel.
+**Criterium (Jari 7/12): eigen locatie** (geen les in een schoolsportzaal of gehuurde zaal). Clubs (vzw) worden niet meer actief gezocht; een club met budget (bv. via sponsor) helpen we wel.
 
 - **Waarom:** een lid brengt €50-150/maand op, 1 nieuw lid betaalt de Kickstart terug. Januari = piek nieuwe leden. Bewijs: Michelle (fitness).
 - **Boodschap:** "Meer leden voor je sportzaak, met video's van je echte leden."
