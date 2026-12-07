@@ -8,7 +8,7 @@ Nieuw: eerst 2 posts liken + 1 echte reactie onder een post, daarna pas de DM.
 
 | # | Zaak | Waar | Waarom | Instagram (Jari vult in) | Status |
 |---|---|---|---|---|---|
-| 1 | De FitFabriek · @defitfabriek.be | Sint-Niklaas (nieuw) + Nijlen? | Personal training; draait Meta-advertenties sinds juli → heeft budget | 1.390 volgers, 1.097 posts, actief. Bijna enkel ontworpen tip-carrousels met stockfoto's, trainersportretten met naam (eigenaar Thomas), amper reels, geen leden in actie. Nieuwe vestiging Sint-Niklaas vastgezet. Bio: 30 dagen risicovrij testen | DM klaar 7/12 (haakje: nieuwe vestiging + echte leden i.p.v. stockfoto's) |
+| 1 | De FitFabriek · @defitfabriek.be | Sint-Niklaas (nieuw) + Nijlen? | Personal training; draait Meta-advertenties sinds juli → heeft budget | 1.390 volgers, 1.097 posts, actief. Bijna enkel ontworpen tip-carrousels met stockfoto's, trainersportretten met naam (eigenaar Thomas), amper reels, geen leden in actie. Nieuwe vestiging Sint-Niklaas vastgezet. Bio: 30 dagen risicovrij testen | 📩 ma 7/12 DM aan Thomas (eigenaar) + like/reactie Sint-Niklaas-post. Opvolgen do 10/12, ma 14/12 |
 | 2 | Fierce Studios | Sint-Niklaas (Heihoekstraat 264) + nieuw in Lokeren | Reformer pilates, nieuwe studio = nieuwe leden nodig | | |
 | 3 | Elite Gym · @elitegymlokeren | Lokeren (Spoele 40) | 114 volgers, laatste post 13/09; fight nights | | ook binnenlopen wo 9/12 |
 | 4 | City Lizard | Sint-Niklaas (August De Boeckstraat 9) | Boulderzaal: beweging = sterk beeld | | |
