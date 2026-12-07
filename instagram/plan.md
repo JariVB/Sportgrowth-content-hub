@@ -322,3 +322,5 @@ Bijgestuurd:
 - **Reserve ma 21/12 · MENING · "Affiche vs. verhaal" met twee Jari's** (vorm Tyler, kloon-effect 109K): links Jari (SGM), rechts Jari met pet als "bestuurslid dat affiches post", stickers met echte cijfers (17,9K titel in de slotminuut vs. 7 likes affiche). Jari filmt bij de opnamesessie wo 16/12 2 takes (gewone outfit + pet/zonnebril). Programma: Claude (RVM-kloon, studio).
 - **Later · "Het Clubhuis-model"** (vorm Kallaway Story Diamond): SGM's eigen methode met 4 vakken (Naam, Gevoel, Afloop, Partner), CTA blijft ANALYSE.
 - **Klantidee december:** "12 dagen van de club" (vrijwilligers/trainers/sponsors met naam, collab) → voorstellen aan een club bij de eerste reacties op ANALYSE.
+
+**Afspraak 7/12:** elke dag 1-3 stories (Claude zet een kant-en-klare story in de ochtendlijst) · sterke reels na 3-4 weken opnieuw posten met nieuwe hook (eerste kandidaat: reel 5 fouten v11) · proefreels pas als het account er recht op heeft.
