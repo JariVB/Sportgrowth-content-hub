@@ -16,6 +16,8 @@ De `ig-*` skills in `.claude/skills/` komen uit
 - Uitleg voor het team: `instagram/HANDLEIDING.md`.
 - Officieel logo: S / G in een blauwe cirkel (`instagram/beeldbank/logo-sgm-origineel.png`, scherpe versie `logo-sgm-1080.png`). Gebruik dit op eindkaarten en covers.
 - **Contentsysteem** (reeksen, weekritme, opbouw, afsluiter, gratis-analysetraject (DM)): `instagram/CONTENTSYSTEEM.md`. Elke nieuwe post volgt dit systeem.
+- **SGM-skills** (sgm-business, sgm-content-creator, sgm-designer, sgm-strateeg, sgm-webdevelopper): gebruik ze bij elke taak die erbij past (verkoop, posts, beelden, plannen, website). De bijgewerkte versie staat in `skills-sgm/` (herschreven 9/12); lees die als de geladen skill ervan afwijkt. Bij tegenspraak wint `instagram/CONTENTSYSTEEM.md` (recentste beslissingen). Geen bliksemschicht in de huisstijl.
+- Zakelijk e-mailadres: jari@sportgrowthmedia.be.
 
 ## Dagelijkse to-do
 
