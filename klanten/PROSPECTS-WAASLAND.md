@@ -117,7 +117,7 @@ Overgeslagen: Hammer Padel (Spaans merk), Cross Training Gym Lokeren (stil sinds
 | 7 | 3 | Elite Gym · @elitegymlokeren | Lokeren | 114 | 13/09/2026 | Thai/kickboks, coach Ali Elouachikhi, fight nights | later |
 | 8 | 2 | GymMAX Dendermonde · @gymmax_dendermonde | Dendermonde | 1.205 | nov 2026 | Turnvereniging (vzw), zoekt dringend trainers, sponsor Onslow doet visuele communicatie. Geen DM mogelijk | ✖ 30/11: club, geen commerciële zaak (5s) |
 | 9 | 3 | Happy Gym Gent · @happygymgent | Gent | 627 | 25/09/2026 | Ritmische gym, GoFundMe (club) | later |
-| - | 2 | MVP Padel · @mvp.padel | Evergem | 2.538 | nov 2026 | 14 terreinen, drone-reels, P1000, MVP Masters vanaf 11/12. Sterk, wellicht fotograaf/bureau | warm contact 7/12 (reageerde op DM over reel 17; Buenas-samenwerking gestopt; Jari was op hun event in Knokke). Januari: events 2027 navragen |
+| - | 2 | MVP Padel · @mvp.padel | Evergem | 2.538 | nov 2026 | 14 terreinen, drone-reels, P1000, MVP Masters vanaf 11/12. Sterk, wellicht fotograaf/bureau | warm contact 7/12 (reageerde op DM over reel 17; Buenas-samenwerking gestopt; Jari was op hun event in Knokke). 8/12 (Messenger): "Wij zullen er een paar lanceren" in 2027 → zacht aanbod gedaan (event filmen). Januari: opvolgen welke events |
 | - | 2 | Triatlon & Duatlon Wetteren | Wetteren | 573 | 08/11/2026 | Crossduatlon met LEGO | club |
 | - | 2 | Handbalclub Dendermonde · @hbcdendermonde | Dendermonde | 871 | 19/11/2026 | Matchday-affiches | club, actief |
 | - | 2 | Athletic Club Sint-Niklaas · @ac_sintniklaas | Sint-Niklaas | 207 | 17/11/2026 | Uitslag-graphics | club |
