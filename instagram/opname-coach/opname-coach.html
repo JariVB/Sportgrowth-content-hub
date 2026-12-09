@@ -1,0 +1,697 @@
+<title>Opname-coach SGM</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Rajdhani:wght@600;700&display=swap">
+<style>
+:root{
+  --bg:#f3f6fa; --card:#ffffff; --fg:#0d1b2e; --muted:#53627a; --line:#d8e0ea;
+  --accent:#0f8fb3; --accent-fg:#ffffff; --soft:#e4f4f9; --ok:#1d8a4e; --warn:#b26a00; --bad:#c0392b;
+  --guide:#0f8fb3;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#0a1424; --card:#111f36; --fg:#e8eef7; --muted:#9aabc4; --line:#22344f;
+  --accent:#5cd3ef; --accent-fg:#06121f; --soft:#14304a; --ok:#4cc98a; --warn:#f0a840; --bad:#ff7a6b;
+  --guide:#5cd3ef; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0a1424; --card:#111f36; --fg:#e8eef7; --muted:#9aabc4; --line:#22344f;
+  --accent:#5cd3ef; --accent-fg:#06121f; --soft:#14304a; --ok:#4cc98a; --warn:#f0a840; --bad:#ff7a6b;
+  --guide:#5cd3ef; color-scheme:dark}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{background:var(--bg);color:var(--fg);font:16px/1.5 Inter,system-ui,-apple-system,sans-serif;padding-inline:16px;padding-block:20px 60px}
+main{max-width:720px;margin:0 auto;display:grid;gap:20px}
+h1,h2{font-family:Rajdhani,Inter,sans-serif;letter-spacing:.02em;line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:2.1rem}
+h2{font-size:1.45rem}
+.sub{color:var(--muted);margin:.3rem 0 0}
+section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px;display:grid;gap:14px;min-width:0}
+.num{display:inline-grid;place-items:center;width:1.7rem;height:1.7rem;border-radius:50%;background:var(--accent);color:var(--accent-fg);font:700 1rem Rajdhani,sans-serif;margin-right:.45rem;vertical-align:.1rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+button,.btn{font:600 1rem Inter,sans-serif;border:0;border-radius:10px;padding:.75rem 1rem;background:var(--accent);color:var(--accent-fg);cursor:pointer;min-height:48px}
+button.ghost,.btn.ghost{background:transparent;color:var(--fg);border:1px solid var(--line)}
+button:disabled{opacity:.5;cursor:default}
+.seg{display:flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.seg button{border-radius:0;background:transparent;color:var(--fg);flex:1;min-height:44px;font-weight:500}
+.seg button[aria-pressed="true"]{background:var(--accent);color:var(--accent-fg)}
+label.small{font-size:.85rem;color:var(--muted);display:flex;gap:8px;align-items:center}
+ol.steps{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+ol.steps li{padding:.6rem .75rem;border-radius:10px;border:1px solid transparent;cursor:pointer}
+ol.steps li b{font-weight:600}
+ol.steps li.now{background:var(--soft);border-color:var(--accent)}
+ol.steps li .k{font:700 .78rem Rajdhani,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);display:block}
+.frame-wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px;align-items:start}
+@media (max-width:560px){.frame-wrap{grid-template-columns:1fr}}
+.frame-wrap figure{margin:0;display:grid;gap:6px}
+.frame-wrap figcaption{font-size:.82rem;color:var(--muted)}
+svg.guide,canvas{width:100%;max-width:100%;height:auto;display:block;border-radius:10px}
+.targets{font-size:.88rem;display:grid;gap:4px;margin:0;padding:0;list-style:none}
+.targets li{display:flex;justify-content:space-between;gap:8px;border-bottom:1px dashed var(--line);padding:3px 0}
+.targets span:last-child{font-variant-numeric:tabular-nums;font-weight:600}
+.upload{border:2px dashed var(--line);border-radius:12px;padding:16px;text-align:center;display:grid;gap:8px;cursor:pointer}
+.upload input{display:none}
+.result{display:grid;gap:10px}
+.verdict{font:700 1.4rem Rajdhani,sans-serif;letter-spacing:.04em}
+.verdict.goed{color:var(--ok)} .verdict.bijna{color:var(--warn)} .verdict.opnieuw{color:var(--bad)}
+.checks{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+.checks li{font-size:.82rem;padding:.25rem .6rem;border-radius:999px;border:1px solid var(--line)}
+.checks li.ok{border-color:var(--ok);color:var(--ok)} .checks li.warn{border-color:var(--warn);color:var(--warn)} .checks li.bad{border-color:var(--bad);color:var(--bad)}
+ul.points{margin:0;padding-left:1.2rem;display:grid;gap:4px}
+.status{color:var(--muted);font-size:.92rem;min-height:1.4em}
+select{width:100%;font:600 1rem Inter,sans-serif;padding:.7rem;border-radius:10px;border:1px solid var(--line);background:var(--bg);color:var(--fg);min-height:48px}
+.opinfo{background:var(--soft);border-radius:10px;padding:12px;display:grid;gap:4px;font-size:.92rem}
+.opinfo b{font-family:Rajdhani,sans-serif;font-size:1.15rem}
+.takes{display:grid;gap:6px;margin:0;padding:0;list-style:none;font-size:.88rem}
+.takes li{border:1px solid var(--line);border-radius:10px;padding:8px 10px}
+textarea{width:100%;min-height:120px;font:15px/1.45 Inter,sans-serif;border:1px solid var(--line);border-radius:10px;padding:10px;background:var(--bg);color:var(--fg)}
+.regie{display:grid;gap:8px}
+.regie .zin{padding:10px;border-radius:10px;border:1px solid var(--line);display:grid;gap:4px}
+.regie .zin.now{border-color:var(--accent);background:var(--soft)}
+.regie .zin q{font-weight:600}
+.regie .zin dl{display:grid;grid-template-columns:auto 1fr;gap:2px 10px;margin:0;font-size:.9rem}
+.regie .zin dt{color:var(--muted)}
+.regie .zin dd{margin:0}
+.speaking{position:sticky;bottom:calc(env(safe-area-inset-bottom,0px) + 10px);background:var(--fg);color:var(--bg);border-radius:12px;padding:10px 14px;display:flex;gap:10px;align-items:center;justify-content:space-between}
+.speaking p{margin:0;font-size:.92rem}
+.speaking button{background:var(--bg);color:var(--fg);min-height:40px;padding:.4rem .8rem}
+.note{font-size:.85rem;color:var(--muted);margin:0}
+</style>
+
+<main>
+  <header>
+    <h1>Opname-coach</h1>
+    <p class="sub">Leest je opstelling, houding en regie luidop voor en geeft feedback op je testbeeld en elke take.</p>
+  </header>
+
+  <section aria-labelledby="h-set">
+    <h2 id="h-set"><span class="num">1</span>Wat neem je op?</h2>
+    <select id="opnameSel" aria-label="Opname uit het contentplan"><option value="">Vrije opname (geen script)</option></select>
+    <div id="opnameInfo" class="opinfo" hidden></div>
+    <div class="seg" role="group" aria-label="Soort opname">
+      <button data-preset="studio" aria-pressed="true">Studio · zittend</button>
+      <button data-preset="staand" aria-pressed="false">Staand · locatie</button>
+      <button data-preset="voice" aria-pressed="false">Voice-over</button>
+    </div>
+    <div class="row">
+      <label class="small">Tempo stem <input id="rate" type="range" min="0.8" max="1.3" step="0.05" value="1"></label>
+      <label class="small">Pauze tussen stappen <select id="pause"><option value="3">3 s</option><option value="5" selected>5 s</option><option value="8">8 s</option><option value="0">wacht op Volgende</option></select></label>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-op">
+    <h2 id="h-op"><span class="num">2</span>Opstelling</h2>
+    <div class="frame-wrap" id="frameWrap">
+      <figure>
+        <svg class="guide" id="guide" viewBox="0 0 270 480" role="img" aria-label="Kader met de juiste plaats van je hoofd, ogen en tafel"></svg>
+        <figcaption id="guideCap">Doelkader: blauwe zones = waar je kruin, ogen en onderkant moeten vallen.</figcaption>
+      </figure>
+      <div style="display:grid;gap:10px;min-width:0">
+        <ul class="targets" id="targets"></ul>
+        <figure id="refFig">
+          <img id="refImg" alt="Referentie: jouw opname van 21/11 met de juiste kadrering" style="border-radius:10px;width:100%">
+          <figcaption>Referentie: jouw take van 21/11 (reel 5 fouten). Zo moet het eruitzien.</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div class="row">
+      <button id="playSetup">▶ Lees opstelling voor</button>
+      <button class="ghost" id="prevStep">Vorige</button>
+      <button class="ghost" id="nextStep">Volgende</button>
+    </div>
+    <ol class="steps" id="setupSteps"></ol>
+  </section>
+
+  <section aria-labelledby="h-spel">
+    <h2 id="h-spel"><span class="num">3</span>Houding en spel</h2>
+    <div class="row">
+      <button id="playSpel">▶ Lees houding en spel voor</button>
+    </div>
+    <ol class="steps" id="spelSteps"></ol>
+  </section>
+
+  <section aria-labelledby="h-test" id="secTest">
+    <h2 id="h-test"><span class="num">4</span>Testbeeld</h2>
+    <p class="note">Neem met de Camera-app een foto of een clip van 3 seconden vanaf je plek (zelfontspanner 10 s). Kies hem hieronder. Je krijgt meteen te horen wat er moet bewegen.</p>
+    <label class="upload" id="testDrop"><input type="file" id="testFile" accept="image/*,video/*"><strong>Kies testfoto of -clip</strong><span class="note">uit je fotorol</span></label>
+    <div class="status" id="testStatus"></div>
+    <div class="result" id="testResult" hidden>
+      <canvas id="testCanvas" width="270" height="480" style="max-width:300px;justify-self:center"></canvas>
+      <div class="verdict" id="testVerdict"></div>
+      <ul class="checks" id="testChecks"></ul>
+      <ul class="points" id="testPoints"></ul>
+      <p id="testGood" class="note"></p>
+      <div class="row"><button class="ghost" id="testReplay">🔊 Nog eens voorlezen</button></div>
+    </div>
+  </section>
+
+  <section aria-labelledby="h-regie">
+    <h2 id="h-regie"><span class="num">5</span>Regie per zin</h2>
+    <p class="note">Plak de tekst die je gaat inspreken. Je krijgt per zin te horen waar je kijkt, welk gebaar je maakt en hoe je het zegt.</p>
+    <textarea id="script" placeholder="Bv. Een affiche? Hoeveel likes kreeg die?"></textarea>
+    <div class="row">
+      <button id="makeRegie">Maak regie</button>
+      <button class="ghost" id="playRegie" disabled>▶ Lees regie voor</button>
+    </div>
+    <div class="status" id="regieStatus"></div>
+    <div class="regie" id="regieList"></div>
+  </section>
+
+  <section aria-labelledby="h-take">
+    <h2 id="h-take"><span class="num">6</span>Feedback op je take</h2>
+    <p class="note">Stop de opname en kies de take. Ik bekijk beeld, houding, blik, gebaren, licht en geluid. Daarna hoor je wat beter moet voor de volgende take.</p>
+    <label class="upload"><input type="file" id="takeFile" accept="video/*,audio/*"><strong>Kies je take</strong><span class="note">video uit je fotorol</span></label>
+    <div class="status" id="takeStatus"></div>
+    <div class="result" id="takeResult" hidden>
+      <div class="verdict" id="takeVerdict"></div>
+      <ul class="checks" id="takeChecks"></ul>
+      <ul class="points" id="takePoints"></ul>
+      <p class="note" id="takeNext"></p>
+      <div class="row"><button class="ghost" id="takeReplay">🔊 Nog eens voorlezen</button></div>
+    </div>
+    <div id="takesBox" hidden><h3 style="margin:0;font:700 1.1rem Rajdhani,sans-serif">Takes van deze opname</h3><ul class="takes" id="takesList"></ul><p class="note">Bewaard: Claude kiest hiermee de beste take bij het monteren.</p></div>
+  </section>
+
+  <div class="speaking" id="speakBar" hidden><p id="speakText"></p><button id="stopSpeak">Stop</button></div>
+</main>
+
+<script>
+const REF = "data:image/jpeg;base64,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";
+document.getElementById('refImg').src = REF;
+
+// ---------- Presets ----------
+const PRESETS = {
+  studio: {
+    naam: "Studio, zittend aan tafel",
+    doel: {kruin:[24,31], ogen:[36,42], hoofd:[21,28], neus:[46,54], onder:[80,88]},
+    onderLabel: "Tafelrand",
+    onderTekst: "tafelrand en je handen in beeld (80-88%)",
+    ref: true,
+    setup: [
+      ["Gsm", "Zet de gsm rechtop op het statief. Gebruik de achtercamera op 1x. Niet zoomen en geen portretmodus."],
+      ["Instellingen", "Camera op 4K en 30 beelden per seconde. Zet HDR-video uit."],
+      ["Hoogte", "Zet de lens op de hoogte van je ogen als je zit. Hou de gsm kaarsrecht: niet naar boven of naar beneden gekanteld."],
+      ["Afstand", "Zet de gsm op ongeveer een tot anderhalve meter. Je hoofd, van kruin tot kin, moet ongeveer een kwart van de beeldhoogte vullen. Kleiner? Kom dichterbij. Groter? Schuif achteruit."],
+      ["Licht", "Licht van voren, iets boven je ogen. Geen raam en geen lamp achter je."],
+      ["Achtergrond", "Effen muur achter je, op een tot anderhalve meter. Ga niet tegen de muur zitten."],
+      ["Midden", "Ga recht voor de gsm zitten. Je neus staat op de middellijn van het beeld."],
+      ["Boven je hoofd", "Boven je hoofd blijft ongeveer een kwart van het beeld vrij. In de montage zoom ik nog in, dus liever iets te veel ruimte dan te weinig."],
+      ["Onderaan en opzij", "Onderaan zie je de tafelrand en je handen. Links en rechts blijft er ruimte naast je armen, zodat je gebaren niet afgesneden worden."],
+      ["Kledij", "Zwarte t-shirt, even over met de kledingroller. Micro op je borst, in het midden."],
+      ["Scherpte", "Tik lang op de plek waar je hoofd komt, tot je AE AF-vergrendeling ziet. Dan verspringt de scherpte niet."],
+      ["Start", "Start de opname. Ga zitten, wacht twee tellen, kijk in de lens en begin. Op het einde blijf je nog twee tellen stil zitten."]
+    ],
+    spel: [
+      ["Zitten", "Zit rechtop op het voorste deel van je stoel. Leun een klein beetje naar de camera toe: dat oogt betrokken."],
+      ["Armen", "Ellebogen los op tafel, handen samen voor je als rustpositie. Daar keer je na elk gebaar naar terug."],
+      ["Schouders", "Schouders laag en ontspannen. Adem één keer diep uit voor je begint."],
+      ["Blik", "Kijk in de lens, niet naar het scherm. De lens is het kleine zwarte rondje. Stel je voor dat daar een zaakvoerder zit die je iets uitlegt."],
+      ["Wegkijken", "Wil je even nadenken of iets opsommen, kijk dan kort opzij en kom terug naar de lens voor het belangrijkste woord."],
+      ["Gebaren", "Gebaren blijven tussen je borst en je kin, binnen je schouders. Zo vallen ze nooit buiten beeld."],
+      ["Open handen", "Gebruik open handpalmen naar de camera als je iets uitlegt. Dat oogt eerlijk."],
+      ["Tellen", "Som je iets op, tel dan op je vingers: één, twee, drie. Hou elke vinger even stil zodat de camera hem ziet."],
+      ["Wijzen", "Bij een oproep zoals 'reageer ANALYSE' wijs je kort naar onder, naar de reacties."],
+      ["Stem", "Spreek iets luider en trager dan normaal. Laat je zinseindes dalen, niet omhoog als een vraag."],
+      ["Gezicht", "Start met een lichte glimlach. Bij een probleem mag je even fronsen. Je gezicht moet de zin al vertellen voor de ondertitel dat doet."],
+      ["Pauzes", "Na elke zin een halve tel pauze. Ik knip ze er later uit, maar zo heb ik ruimte om te monteren."]
+    ]
+  },
+  staand: {
+    naam: "Staand, op locatie",
+    doel: {kruin:[6,12], ogen:[15,21], hoofd:[10,15], neus:[42,58], onder:[60,75]},
+    onderLabel: "Onderkant",
+    onderTekst: "beeld stopt halverwege je dijen",
+    ref: false,
+    setup: [
+      ["Gsm", "Zet de gsm rechtop op het statief. Achtercamera op 1x. Niet zoomen."],
+      ["Instellingen", "Camera op 4K en 30 beelden per seconde. HDR-video uit."],
+      ["Hoogte", "Zet de lens op borsthoogte tot ooghoogte. Hou de gsm recht, niet gekanteld."],
+      ["Afstand", "Ga op ongeveer twee meter staan. Je hoofd vult ongeveer een achtste van de beeldhoogte."],
+      ["Licht", "Zon of licht schuin van voren. Niet met de zon of een fel raam in je rug."],
+      ["Achtergrond", "Zoek een achtergrond die toont waar je bent: een veld, een zaal, toestellen. Sta minstens twee meter voor de achtergrond."],
+      ["Midden", "Sta in het midden van het beeld, je neus op de middellijn."],
+      ["Boven je hoofd", "Boven je hoofd is er ongeveer een handbreedte ruimte. Niet meer: anders lijk je klein."],
+      ["Onderaan", "Het beeld stopt ongeveer halverwege je dijen. Zo zie je je handen en je houding."],
+      ["Scherpte", "Tik lang op de plek waar je komt te staan, tot je AE AF-vergrendeling ziet."],
+      ["Start", "Start de opname, stap in beeld, wacht twee tellen en begin. Op het einde twee tellen stil blijven staan."]
+    ],
+    spel: [
+      ["Staan", "Voeten op heupbreedte, gewicht op beide benen. Niet wiebelen of van been wisselen."],
+      ["Armen", "Rustpositie: handen losjes samen ter hoogte van je navel. Niet in je zakken en niet gekruist."],
+      ["Blik", "Kijk in de lens, het kleine zwarte rondje. Spreek tegen één persoon, niet tegen een publiek."],
+      ["Gebaren", "Gebaren tussen je navel en je kin. Wijs naar wat je toont: het veld, een toestel, een speler."],
+      ["Bewegen", "Wil je wandelen, doe dan twee of drie rustige stappen naar de camera op een belangrijk woord. Stop voor je volgende zin."],
+      ["Stem", "Buiten spreek je luider dan je denkt. Laat je zinseindes dalen."],
+      ["Gezicht", "Start met een glimlach of een opgetrokken wenkbrauw. Energie zit in je gezicht, niet in snel praten."],
+      ["Pauzes", "Na elke zin een halve tel stil. Dat geeft mij ruimte om te monteren."]
+    ]
+  }
+};
+PRESETS.voice = {
+  naam: "Voice-over (alleen stem)",
+  doel: null, ref: false,
+  setup: [
+    ["Ruimte", "Kies een kleine kamer met zachte dingen: een slaapkamer met bed en gordijnen is ideaal. Geen keuken of lege kamer, die galmen."],
+    ["Stil", "Ramen dicht, ventilator en wasmachine uit, gsm van je andere toestellen op stil."],
+    ["Micro", "Gebruik je dasspeldmicro, of hou de gsm op een handbreedte schuin onder je mond. Niet recht ervoor, dan hoor je je adem."],
+    ["Start", "Start een video-opname of Dictafoon. Wacht twee tellen stilte, dan begin je. Op het einde nog twee tellen stil."]
+  ],
+  spel: [
+    ["Staan", "Sta recht of zit rechtop. Je stem klinkt dan voller en energieker."],
+    ["Glimlach", "Glimlach licht terwijl je spreekt. Je hoort het in je stem."],
+    ["Tegen één persoon", "Stel je één zaakvoerder voor tegenover je. Vertel het hem, lees het niet voor."],
+    ["Tempo", "Iets trager dan normaal. Na elke zin een halve tel stil. Dan kan ik de beelden op je zinnen knippen."],
+    ["Zinseindes", "Laat je zinseindes dalen. Zeg de belangrijkste woorden net iets luider."],
+    ["Drie keer", "Spreek elke zin drie keer in. Ik kies de beste."]
+  ]
+};
+let presetKey = "studio", opname = null;
+try { const p = localStorage.getItem("coach-preset"); if (PRESETS[p]) presetKey = p; } catch(e){}
+const P = () => { const b = PRESETS[presetKey]; return (opname && opname.doel && b.doel) ? Object.assign({}, b, {doel: Object.assign({}, b.doel, opname.doel)}) : b; };
+
+// ---------- Speech ----------
+let tts = null, ttsTried = false;
+if (window.claude && claude.use) {
+  claude.use("tts").then(t => { tts = t; }).catch(() => {});
+}
+let sample = null;
+if (window.claude && claude.use) {
+  claude.use("sample").then(s => { sample = s; }).catch(() => {});
+}
+let rate = 1;
+try { rate = parseFloat(localStorage.getItem("coach-rate")) || 1; } catch(e){}
+const rateEl = document.getElementById("rate"); rateEl.value = rate;
+rateEl.oninput = () => { rate = parseFloat(rateEl.value); try{localStorage.setItem("coach-rate", rate)}catch(e){} };
+const pauseEl = document.getElementById("pause");
+
+let runId = 0;
+const speakBar = document.getElementById("speakBar"), speakText = document.getElementById("speakText");
+function stopAll(){ runId++; try{ tts && tts.stop(); }catch(e){} try{ speechSynthesis.cancel(); }catch(e){} speakBar.hidden = true; }
+document.getElementById("stopSpeak").onclick = stopAll;
+
+function nlVoice(){
+  try { const v = speechSynthesis.getVoices(); return v.find(x=>/nl-BE/i.test(x.lang)) || v.find(x=>/^nl/i.test(x.lang)) || null; } catch(e){ return null; }
+}
+async function say(text){
+  speakBar.hidden = false; speakText.textContent = text;
+  if (tts) {
+    try { await tts.speak(text, {language:"nl", rate}); return true; }
+    catch(e){
+      if (e && (e.code === "not_granted" || e.code === "unavailable")) { tts = null; }
+      else if (e && (e.code === "stopped" || e.code === "viewer_stopped" || e.code === "replaced")) return false;
+      else if (e && e.code === "busy") return false;
+    }
+  }
+  if ("speechSynthesis" in window) {
+    return new Promise(res => {
+      const u = new SpeechSynthesisUtterance(text);
+      u.lang = "nl-BE"; const v = nlVoice(); if (v) u.voice = v; u.rate = rate;
+      u.onend = () => res(true); u.onerror = () => res(false);
+      speechSynthesis.cancel(); speechSynthesis.speak(u);
+    });
+  }
+  return true;
+}
+const wait = ms => new Promise(r => setTimeout(r, ms));
+
+// ---------- Step lists ----------
+let nextResolver = null;
+function renderSteps(id, list){
+  const ol = document.getElementById(id); ol.textContent = "";
+  list.forEach(([k, t], i) => {
+    const li = document.createElement("li");
+    const s = document.createElement("span"); s.className = "k"; s.textContent = (i+1) + " · " + k;
+    li.append(s, document.createTextNode(t));
+    li.onclick = () => playList(id, list, i, true);
+    ol.append(li);
+  });
+}
+let cur = {id:null, i:0};
+function mark(id, i){
+  document.querySelectorAll("ol.steps li.now").forEach(x=>x.classList.remove("now"));
+  const li = document.getElementById(id).children[i];
+  if (li){ li.classList.add("now"); li.scrollIntoView({block:"nearest", behavior:"smooth"}); }
+}
+async function playList(id, list, start=0, single=false){
+  stopAll(); const my = ++runId;
+  for (let i = start; i < list.length; i++){
+    if (my !== runId) return;
+    cur = {id, i}; mark(id, i);
+    const ok = await say(list[i][1]);
+    if (my !== runId || ok === false) return;
+    if (single) break;
+    const p = parseInt(pauseEl.value, 10);
+    if (p === 0) { await new Promise(r => nextResolver = r); nextResolver = null; }
+    else await wait(p*1000);
+  }
+  if (my === runId) speakBar.hidden = true;
+}
+document.getElementById("playSetup").onclick = () => playList("setupSteps", P().setup, 0);
+document.getElementById("playSpel").onclick = () => playList("spelSteps", P().spel, 0);
+document.getElementById("nextStep").onclick = () => {
+  if (nextResolver) { nextResolver(); return; }
+  const list = cur.id === "spelSteps" ? P().spel : P().setup;
+  const id = cur.id || "setupSteps";
+  const i = cur.id ? Math.min(cur.i + 1, list.length - 1) : 0;
+  playList(id, list, i, false);
+};
+document.getElementById("prevStep").onclick = () => {
+  const list = cur.id === "spelSteps" ? P().spel : P().setup;
+  const id = cur.id || "setupSteps";
+  playList(id, list, Math.max((cur.i||0) - 1, 0), false);
+};
+
+// ---------- Guide drawing ----------
+function cssVar(n){ return getComputedStyle(document.documentElement).getPropertyValue(n).trim(); }
+function drawGuide(){
+  const noFrame = !P().doel;
+  document.getElementById("frameWrap").hidden = noFrame; document.getElementById("secTest").hidden = noFrame;
+  if (noFrame) return;
+  const d = P().doel, svg = document.getElementById("guide"), W=270, H=480;
+  const y = p => (p/100*H).toFixed(1);
+  const band = (r, label) => `<rect x="0" y="${y(r[0])}" width="${W}" height="${(y(r[1])-y(r[0])).toFixed(1)}" fill="var(--guide)" fill-opacity=".22"/><text x="6" y="${(+y(r[0])+13).toFixed(1)}" font-size="11" font-family="Inter,sans-serif" font-weight="600" fill="var(--fg)">${label}</text>`;
+  const headTop = (d.kruin[0]+d.kruin[1])/2, headH = (d.hoofd[0]+d.hoofd[1])/2;
+  const cx = W/2, hy = (headTop + headH/2)/100*H, rx = headH/100*H*0.36, ry = headH/100*H/2;
+  const shoulderY = (headTop + headH*1.15)/100*H;
+  svg.innerHTML =
+    `<rect x="0" y="0" width="${W}" height="${H}" fill="var(--soft)"/>` +
+    band(d.kruin, "Kruin") + band(d.ogen, "Ogen") + band(d.onder, P().onderLabel) +
+    `<line x1="${cx}" y1="0" x2="${cx}" y2="${H}" stroke="var(--guide)" stroke-dasharray="4 4"/>` +
+    `<line x1="${W*.15}" y1="0" x2="${W*.15}" y2="${H}" stroke="var(--muted)" stroke-dasharray="2 5" stroke-opacity=".6"/>` +
+    `<line x1="${W*.85}" y1="0" x2="${W*.85}" y2="${H}" stroke="var(--muted)" stroke-dasharray="2 5" stroke-opacity=".6"/>` +
+    `<ellipse cx="${cx}" cy="${hy}" rx="${rx}" ry="${ry}" fill="none" stroke="var(--fg)" stroke-width="2"/>` +
+    `<path d="M ${cx-rx*2.9} ${H} L ${cx-rx*2.9} ${shoulderY+ry*0.9} Q ${cx-rx*2.6} ${shoulderY} ${cx-rx*0.6} ${shoulderY} L ${cx+rx*0.6} ${shoulderY} Q ${cx+rx*2.6} ${shoulderY} ${cx+rx*2.9} ${shoulderY+ry*0.9} L ${cx+rx*2.9} ${H}" fill="none" stroke="var(--fg)" stroke-width="2"/>` +
+    `<text x="${W-6}" y="${H-8}" text-anchor="end" font-size="10" font-family="Inter,sans-serif" fill="var(--muted)">gebaren binnen de stippellijnen</text>`;
+  const t = document.getElementById("targets"); t.textContent = "";
+  [["Kruin (bovenkant haar)", d.kruin], ["Ogen", d.ogen], ["Hoofd, kruin tot kin", d.hoofd, "hoogte"], ["Neus, van links", d.neus]].forEach(([k, r, w]) => {
+    const li = document.createElement("li"); const a = document.createElement("span"); a.textContent = k;
+    const b = document.createElement("span"); b.textContent = r[0] + "–" + r[1] + "% " + (w || "van boven");
+    if (k.startsWith("Neus")) b.textContent = r[0] + "–" + r[1] + "%";
+    li.append(a, b); t.append(li);
+  });
+  const li = document.createElement("li"); const a = document.createElement("span"); a.textContent = P().onderLabel;
+  const b = document.createElement("span"); b.textContent = P().onderTekst; li.append(a, b); t.append(li);
+  document.getElementById("refFig").hidden = !P().ref;
+}
+function applyPreset(){
+  document.querySelectorAll("[data-preset]").forEach(b => b.setAttribute("aria-pressed", b.dataset.preset === presetKey));
+  renderSteps("setupSteps", P().setup); renderSteps("spelSteps", P().spel); drawGuide(); cur = {id:null, i:0};
+}
+document.querySelectorAll("[data-preset]").forEach(b => b.onclick = () => { presetKey = b.dataset.preset; try{localStorage.setItem("coach-preset", presetKey)}catch(e){} stopAll(); applyPreset(); });
+applyPreset();
+
+// ---------- Image helpers ----------
+function loadVideo(file){
+  return new Promise((res, rej) => {
+    const v = document.createElement("video"); v.muted = true; v.playsInline = true; v.preload = "auto";
+    v.src = URL.createObjectURL(file);
+    v.onloadedmetadata = () => res(v); v.onerror = () => rej(new Error("video"));
+  });
+}
+function seek(v, t){ return new Promise(res => { const done = () => { v.removeEventListener("seeked", done); setTimeout(res, 60); }; v.addEventListener("seeked", done); v.currentTime = Math.max(0, Math.min(t, (v.duration||1) - 0.05)); }); }
+function loadImage(file){ return new Promise((res, rej) => { const i = new Image(); i.onload = () => res(i); i.onerror = rej; i.src = URL.createObjectURL(file); }); }
+function toCanvas(src, w, h){
+  const sw = src.videoWidth || src.naturalWidth, sh = src.videoHeight || src.naturalHeight;
+  const W = w, H = Math.round(w * sh / sw); const c = document.createElement("canvas"); c.width = W; c.height = H;
+  c.getContext("2d").drawImage(src, 0, 0, W, H); return c;
+}
+function metrics(c){
+  const ctx = c.getContext("2d"), {width:W, height:H} = c, d = ctx.getImageData(0, 0, W, H).data;
+  let sum = 0, hi = 0, lo = 0; const g = new Float32Array(W*H);
+  for (let i = 0, p = 0; i < d.length; i += 4, p++){ const l = 0.2126*d[i] + 0.7152*d[i+1] + 0.0722*d[i+2]; g[p] = l; sum += l; if (l > 250) hi++; if (l < 8) lo++; }
+  // sharpness: Laplacian variance in the upper-middle region (face)
+  let n = 0, m = 0, m2 = 0;
+  for (let y = Math.floor(H*.15); y < Math.floor(H*.6); y++) for (let x = Math.floor(W*.25); x < Math.floor(W*.75); x++){
+    const i = y*W + x; const lap = 4*g[i] - g[i-1] - g[i+1] - g[i-W] - g[i+W]; n++; m += lap; m2 += lap*lap; }
+  const varL = m2/n - (m/n)**2;
+  return {helder: Math.round(sum/(W*H)), uitgebrand: +(hi/(W*H)*100).toFixed(1), zwart: +(lo/(W*H)*100).toFixed(1), scherpte: Math.round(varL)};
+}
+function blobOf(c){ return new Promise(r => c.toBlob(r, "image/jpeg", 0.85)); }
+function chip(list, cls, text){ const li = document.createElement("li"); li.className = cls; li.textContent = text; list.append(li); }
+function localChecks(m, ul){
+  if (m.helder < 85) chip(ul, "bad", "Te donker"); else if (m.helder > 190) chip(ul, "warn", "Erg licht"); else chip(ul, "ok", "Belichting ok");
+  if (m.uitgebrand > 4) chip(ul, "warn", m.uitgebrand + "% uitgebrand");
+  if (m.scherpte < 25) chip(ul, "bad", "Onscherp"); else if (m.scherpte < 60) chip(ul, "warn", "Scherpte matig"); else chip(ul, "ok", "Scherp");
+}
+function sampleErr(e){
+  const c = e && e.code;
+  if (c === "not_granted") return "Je hebt Claude geweigerd voor deze pagina. Sta het toe via het menu van de pagina (Machtigingen).";
+  if (c === "rate_limited") return "Even te veel vragen na elkaar. Wacht een halve minuut en probeer opnieuw.";
+  if (c === "invalid_json") return "Het antwoord kwam niet goed door. Probeer nog eens.";
+  return "Feedback lukte niet (" + (c || "fout") + "). Probeer opnieuw.";
+}
+function context(){
+  if (!opname) return "";
+  return `\nDeze opname: ${opname.titel} (${opname.reel || ""}, online ${opname.postdatum || "?"}).\nDoel en montage: ${opname.context || ""}\n${opname.extra ? "Let extra op: " + opname.extra + "\n" : ""}`;
+}
+const SKILL = `SGM-regels (sgm-content-creator): publiek = zaakvoerders van sportzaken in het Waasland (60% is 35+). Hook in de eerste 1,5 s: beweging of een uitgesproken stelling, geen stilstaand gezicht dat nog moet beginnen. Eén gedachte per clip, elke 1,5-2 s iets nieuws in de montage. Echte, warme, zelfzekere Jari: geen verkoper, wel een vakman die het uitlegt. CTA altijd "Reageer ANALYSE".`;
+function doelTekst(){
+  if (!P().doel) return `Opname: ${P().naam}.` + context();
+  const d = P().doel;
+  return `Opname: ${P().naam}.\nDoelkader (percentages van de beeldhoogte vanaf boven, behalve neus = van links):\n- kruin (bovenkant haar): ${d.kruin[0]}-${d.kruin[1]}%\n- ogen: ${d.ogen[0]}-${d.ogen[1]}%\n- hoofd van kruin tot kin: ${d.hoofd[0]}-${d.hoofd[1]}% van de beeldhoogte\n- neus horizontaal: ${d.neus[0]}-${d.neus[1]}%\n- onderaan: ${P().onderTekst}\n- gebaren en armen blijven binnen 15-85% van de breedte.` + context();
+}
+const STIJL = `Schrijf in het Vlaams, kort en concreet. Spreek Jari aan met "je". Zet nooit een komma vlak voor of na "en". Geen emoji.`;
+
+// ---------- Test shot ----------
+let lastTestSpeech = "";
+document.getElementById("testFile").onchange = async (ev) => {
+  const f = ev.target.files[0]; ev.target.value = ""; if (!f) return;
+  const st = document.getElementById("testStatus"), res = document.getElementById("testResult");
+  res.hidden = true; st.textContent = "Beeld inlezen…";
+  let src;
+  try {
+    if (f.type.startsWith("video")) { const v = await loadVideo(f); await seek(v, Math.min(1.5, v.duration/2)); src = v; }
+    else src = await loadImage(f);
+  } catch(e){ st.textContent = "Dit bestand kon ik niet openen. Probeer een foto (jpg of heic) of een korte clip."; return; }
+  const sw = src.videoWidth || src.naturalWidth, sh = src.videoHeight || src.naturalHeight;
+  const small = toCanvas(src, 270, 480), big = toCanvas(src, 720, 1280);
+  const m = metrics(small);
+  const cv = document.getElementById("testCanvas"); cv.width = small.width; cv.height = small.height; cv.getContext("2d").drawImage(small, 0, 0);
+  const checks = document.getElementById("testChecks"); checks.textContent = "";
+  const staand = sh > sw; if (!staand) chip(checks, "bad", "Liggend beeld: zet de gsm rechtop"); else chip(checks, "ok", "Rechtop");
+  localChecks(m, checks);
+  res.hidden = false;
+  if (!sample) { st.textContent = "Feedback van Claude is hier niet beschikbaar. Vergelijk je beeld zelf met het doelkader."; drawOverlay(cv, null); return; }
+  st.textContent = "Claude bekijkt je beeld… (10-30 s)";
+  document.getElementById("testVerdict").textContent = ""; document.getElementById("testPoints").textContent = "";
+  const prompt = `Je bent een ervaren cameraman en regisseur van verticale video's voor Instagram Reels. Je beoordeelt het testbeeld van Jari (SportGrowth Media) voor hij begint op te nemen. Hij staat of zit al op zijn plek; de gsm staat op een statief.
+${doelTekst()}
+Metingen van de pagina: helderheid ${m.helder}/255, uitgebrand ${m.uitgebrand}%, scherpte (Laplace) ${m.scherpte}, beeld ${staand ? "rechtop" : "liggend"}.
+Meet in het beeld waar zijn kruin, ogen en kin vallen (in % van de beeldhoogte vanaf boven) en waar zijn neus horizontaal staat (in % van links). Vergelijk met het doelkader.
+Vertaal elke afwijking naar een concrete actie met een getal: bijvoorbeeld "zet de gsm 10 cm lager", "schuif 20 cm dichter", "ga 10 cm naar links zitten", "kantel de gsm niet". Een gsm hoger zetten laat de persoon in beeld zakken. Bij een gsm op ±1-1,5 m komt 1% van de beeldhoogte overeen met ongeveer 1,5 cm. Een kleiner hoofd dan het doel betekent: dichterbij komen (nieuwe afstand ≈ huidige afstand × gemeten hoofdhoogte / doelhoogte).
+Kijk ook naar: licht op het gezicht (schaduwen, tegenlicht), rommel of afleiding in de achtergrond, kledij (pluisjes, logo's), micro zichtbaar, gsm scheef (horizon of verticale lijnen), handen of armen afgesneden.
+${STIJL}
+Antwoord met alleen JSON in deze vorm:
+{"oordeel":"goed"|"bijna"|"opnieuw","meting":{"kruin":27,"ogen":39,"kin":52,"neus":50},"punten":["max 4 correcties, belangrijkste eerst, elk met een getal of concrete actie"],"sterk":"één ding dat goed is","voorlezen":"2 tot 4 korte zinnen om luidop voor te lezen: eerst het oordeel, dan de correcties"}
+Als alles binnen het doel valt: oordeel "goed", punten leeg en voorlezen zegt dat hij mag starten.`;
+  try {
+    const r = await sample.json(prompt, {images:[await blobOf(big)], modelTier:"default"});
+    st.textContent = "";
+    showVerdict("test", r);
+    drawOverlay(cv, r.meting);
+    lastTestSpeech = String(r.voorlezen || "");
+    if (lastTestSpeech) say(lastTestSpeech);
+  } catch(e){ st.textContent = sampleErr(e); drawOverlay(cv, null); }
+};
+document.getElementById("testReplay").onclick = () => lastTestSpeech && say(lastTestSpeech);
+function showVerdict(kind, r){
+  const v = document.getElementById(kind + "Verdict"), o = String(r.oordeel || "").toLowerCase();
+  const label = {goed:"Goed, je mag starten", bijna:"Bijna goed", opnieuw:"Nog aanpassen"}[o] || "Feedback";
+  v.className = "verdict " + (o in {goed:1,bijna:1,opnieuw:1} ? o : ""); v.textContent = kind === "take" ? ({goed:"Sterke take", bijna:"Bruikbaar, kan beter", opnieuw:"Doe hem opnieuw"}[o] || "Feedback") : label;
+  const ul = document.getElementById(kind + "Points"); ul.textContent = "";
+  (Array.isArray(r.punten) ? r.punten : []).slice(0, 6).forEach(p => { const li = document.createElement("li"); li.textContent = String(p); ul.append(li); });
+  const g = document.getElementById(kind === "test" ? "testGood" : "takeNext");
+  if (kind === "test") g.textContent = r.sterk ? "Goed: " + r.sterk : "";
+  else g.textContent = r.volgende_take ? "Volgende take: " + r.volgende_take : "";
+}
+function drawOverlay(cv, meting){
+  const ctx = cv.getContext("2d"), W = cv.width, H = cv.height, d = P().doel, acc = cssVar("--guide") || "#5cd3ef";
+  ctx.save();
+  const band = (r) => { ctx.fillStyle = acc; ctx.globalAlpha = .22; ctx.fillRect(0, r[0]/100*H, W, (r[1]-r[0])/100*H); ctx.globalAlpha = 1; };
+  band(d.kruin); band(d.ogen);
+  ctx.strokeStyle = acc; ctx.setLineDash([4,4]); ctx.beginPath(); ctx.moveTo(W/2, 0); ctx.lineTo(W/2, H); ctx.stroke();
+  if (meting){
+    ctx.setLineDash([]); ctx.lineWidth = 2; ctx.font = "600 11px Inter, sans-serif";
+    const line = (p, col, t) => { if (typeof p !== "number") return; const y = p/100*H; ctx.strokeStyle = col; ctx.beginPath(); ctx.moveTo(0, y); ctx.lineTo(W, y); ctx.stroke(); ctx.fillStyle = col; ctx.fillText(t + " " + Math.round(p) + "%", W - 78, y - 4); };
+    const inR = (v, r) => v >= r[0] && v <= r[1];
+    line(meting.kruin, inR(meting.kruin, d.kruin) ? "#2ecc71" : "#ff5a4a", "kruin");
+    line(meting.ogen, inR(meting.ogen, d.ogen) ? "#2ecc71" : "#ff5a4a", "ogen");
+    if (typeof meting.neus === "number"){ const x = meting.neus/100*W; ctx.strokeStyle = inR(meting.neus, d.neus) ? "#2ecc71" : "#ff5a4a"; ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, H); ctx.stroke(); }
+  }
+  ctx.restore();
+}
+
+// ---------- Regie per zin ----------
+let regie = [];
+document.getElementById("makeRegie").onclick = async () => {
+  const txt = document.getElementById("script").value.trim(), st = document.getElementById("regieStatus");
+  if (!txt) { st.textContent = "Plak eerst je tekst."; return; }
+  if (!sample) { st.textContent = "Claude is hier niet beschikbaar. Gebruik deel 3 als leidraad."; return; }
+  st.textContent = "Claude maakt de regie… (10-30 s)";
+  const prompt = `Je bent een regisseur en presentatiecoach voor korte Instagram Reels. Jari (SportGrowth Media, contentmaker voor sportzaken) neemt deze tekst op. ${P().naam}, gsm op statief, hij praat recht in de lens.
+Maak per zin een regieaanwijzing: waar hij kijkt (lens, kort opzij, naar beneden), welk gebaar hij maakt (concreet: open handpalmen, tellen op vingers, wijzen naar onder naar de reacties, handen samen, schouders ophalen …; of "geen gebaar"), en hoe hij het zegt (toon, tempo, nadruk op welk woord, pauze).
+${SKILL}${context()}
+Gebaren blijven tussen borst en kin en binnen de schouders${presetKey === "studio" ? "; hij zit aan tafel met de ellebogen op tafel" : ""}. Niet bij elke zin een gebaar: rust is ook sterk.
+${STIJL}
+Tekst:
+"""${txt.slice(0, 4000)}"""
+Antwoord met alleen een JSON-array, één object per zin, in volgorde:
+[{"zin":"de zin","blik":"…","gebaar":"…","toon":"…","nadruk":"het woord met nadruk","voorlezen":"één korte zin regie om luidop voor te lezen, bv. 'Kijk in de lens, tel op je vingers en leg de nadruk op drie.'"}]`;
+  try {
+    const r = await sample.json(prompt, {modelTier:"default"});
+    regie = Array.isArray(r) ? r : [];
+    renderRegie(); st.textContent = regie.length ? "" : "Geen regie ontvangen. Probeer opnieuw.";
+    document.getElementById("playRegie").disabled = !regie.length;
+  } catch(e){ st.textContent = sampleErr(e); }
+};
+function renderRegie(){
+  const box = document.getElementById("regieList"); box.textContent = "";
+  regie.forEach((z, i) => {
+    const d = document.createElement("div"); d.className = "zin";
+    const q = document.createElement("q"); q.textContent = String(z.zin || "");
+    const dl = document.createElement("dl");
+    [["Blik", z.blik], ["Gebaar", z.gebaar], ["Toon", z.toon], ["Nadruk", z.nadruk]].forEach(([k, v]) => { if (!v) return; const dt = document.createElement("dt"); dt.textContent = k; const dd = document.createElement("dd"); dd.textContent = String(v); dl.append(dt, dd); });
+    d.append(q, dl); d.onclick = () => playRegie(i, true); box.append(d);
+  });
+}
+async function playRegie(start=0, single=false){
+  stopAll(); const my = ++runId; const items = document.querySelectorAll(".regie .zin");
+  for (let i = start; i < regie.length; i++){
+    if (my !== runId) return;
+    items.forEach(x => x.classList.remove("now")); items[i] && items[i].classList.add("now"); items[i] && items[i].scrollIntoView({block:"nearest", behavior:"smooth"});
+    const ok = await say("Zin " + (i+1) + ": " + String(regie[i].zin || "") + ". " + String(regie[i].voorlezen || ""));
+    if (my !== runId || ok === false) return;
+    if (single) break;
+    const p = parseInt(pauseEl.value, 10); await wait((p || 3) * 1000);
+  }
+  if (my === runId) speakBar.hidden = true;
+}
+document.getElementById("playRegie").onclick = () => playRegie(0);
+
+// ---------- Take feedback ----------
+async function audioStats(file){
+  if (file.size > 400e6) return null;
+  try {
+    const AC = window.AudioContext || window.webkitAudioContext; const ac = new AC();
+    const buf = await ac.decodeAudioData(await file.arrayBuffer());
+    const ch = buf.getChannelData(0), sr = buf.sampleRate, win = Math.round(sr*0.05), rms = [];
+    let peak = 0;
+    for (let i = 0; i + win <= ch.length; i += win){ let s = 0; for (let j = i; j < i + win; j++){ const v = ch[j]; s += v*v; const a = Math.abs(v); if (a > peak) peak = a; } rms.push(Math.sqrt(s/win)); }
+    try { ac.close(); } catch(e){}
+    const db = x => 20*Math.log10(Math.max(x, 1e-6));
+    const sorted = [...rms].sort((a,b)=>a-b); const floor = sorted[Math.floor(sorted.length*0.1)] || 0;
+    const thr = Math.max(floor*4, 0.01); const speech = rms.filter(x => x > thr);
+    const speechRms = speech.length ? Math.sqrt(speech.reduce((a,b)=>a+b*b,0)/speech.length) : 0;
+    let first = rms.findIndex(x => x > thr), last = rms.length - 1 - [...rms].reverse().findIndex(x => x > thr);
+    return {piek_dbfs: +db(peak).toFixed(1), spraak_dbfs: +db(speechRms).toFixed(1), ruis_dbfs: +db(floor).toFixed(1),
+            stilte_begin_s: first < 0 ? null : +(first*0.05).toFixed(1), stilte_einde_s: first < 0 ? null : +((rms.length-1-last)*0.05).toFixed(1),
+            spraak_procent: Math.round(speech.length/rms.length*100)};
+  } catch(e){ return null; }
+}
+let lastTakeSpeech = "";
+document.getElementById("takeFile").onchange = async (ev) => {
+  const f = ev.target.files[0]; ev.target.value = ""; if (!f) return;
+  const st = document.getElementById("takeStatus"), res = document.getElementById("takeResult"), checks = document.getElementById("takeChecks");
+  res.hidden = true; st.textContent = "Take inlezen…";
+  let v; try { v = await loadVideo(f); } catch(e){ st.textContent = "Dit bestand kon ik niet openen."; return; }
+  const dur = v.duration || 0, frames = [], ms = [];
+  const hasVideo = (v.videoWidth || 0) > 0 && !!P().doel;
+  if (hasVideo) for (const p of [0.12, 0.35, 0.6, 0.85]){ await seek(v, dur*p); const c = toCanvas(v, 540, 960); frames.push(await blobOf(c)); ms.push(metrics(toCanvas(v, 270, 480))); }
+  st.textContent = "Geluid meten…";
+  const a = await audioStats(f);
+  checks.textContent = "";
+  chip(checks, "ok", dur.toFixed(1) + " s");
+  const w = v.videoWidth, h = v.videoHeight;
+  if (hasVideo){ if (h < w) chip(checks, "bad", "Liggend"); localChecks(ms[1], checks); }
+  if (a){
+    if (a.piek_dbfs > -1) chip(checks, "bad", "Geluid overstuurd");
+    if (a.spraak_dbfs < -32) chip(checks, "warn", "Stem te stil"); else chip(checks, "ok", "Stem " + a.spraak_dbfs + " dB");
+    if (a.ruis_dbfs > -45) chip(checks, "warn", "Achtergrondgeluid");
+    if (a.stilte_begin_s !== null && a.stilte_begin_s < 0.8) chip(checks, "warn", "Te snel gestart");
+    if (a.stilte_einde_s !== null && a.stilte_einde_s < 0.8) chip(checks, "warn", "Te snel gestopt");
+  } else chip(checks, "warn", "Geluid niet gemeten");
+  res.hidden = false;
+  if (!sample) { st.textContent = "Feedback van Claude is hier niet beschikbaar. Bekijk de controles hierboven."; return; }
+  st.textContent = "Claude bekijkt je take… (20-60 s)";
+  document.getElementById("takeVerdict").textContent = ""; document.getElementById("takePoints").textContent = ""; document.getElementById("takeNext").textContent = "";
+  const script = document.getElementById("script").value.trim().slice(0, 1500);
+  const prompt = `Je bent regisseur, cameraman en presentatiecoach voor Instagram Reels. Je geeft Jari (SportGrowth Media) meteen feedback op een take die hij net opnam, zodat de volgende take beter wordt. ${hasVideo ? "Je krijgt 4 beelden uit de take (op 12%, 35%, 60% en 85% van de duur)." : "Dit is een voice-over: je krijgt geen beelden, alleen de geluidsmetingen. Geef feedback op geluid, ruimte, timing (duur tegenover de tekst: ±2,5 woorden per seconde is goed voor een reel) en hoe hij de volgende take inspreekt."}
+${doelTekst()}
+Metingen van de pagina: duur ${dur.toFixed(1)} s${hasVideo ? `, resolutie ${w}x${h}, helderheid per beeld ${ms.map(x=>x.helder).join("/")}, scherpte per beeld ${ms.map(x=>x.scherpte).join("/")}` : ""}.
+Geluid: ${a ? JSON.stringify(a) + " (spraak rond -20 tot -14 dBFS is goed, piek boven -1 is overstuurd, ruis boven -45 is hoorbaar, minstens 1 s stilte aan begin en einde is nodig om te monteren)" : "niet gemeten"}.
+${script ? 'Tekst die hij inspreekt:\n"""' + script + '"""' : ""}
+Beoordeel: kadrering tegenover het doel en of hij verschuift tussen de beelden, blik (in de lens of naar het scherm of weg), houding (rechtop, schouders, leunen), gebaren (zichtbaar, binnen beeld, niet te druk of te stijf), gezichtsexpressie en energie, licht en scherpte, geluid. Je hoort de stem niet: oordeel over het geluid alleen op basis van de metingen.
+${SKILL}
+Wees eerlijk en specifiek, zoals een goede regisseur op de set. Geef de belangrijkste verbetering eerst.
+${STIJL}
+Antwoord met alleen JSON:
+{"oordeel":"goed"|"bijna"|"opnieuw","punten":["max 5 punten, elk concreet: wat zag je en wat moet hij doen"],"volgende_take":"de ene belangrijkste aanwijzing voor de volgende take","voorlezen":"3 tot 5 korte zinnen om luidop voor te lezen: oordeel, wat goed was, wat beter moet"}`;
+  try {
+    const r = await sample.json(prompt, hasVideo ? {images: frames, modelTier:"default"} : {modelTier:"default"});
+    st.textContent = ""; showVerdict("take", r);
+    saveTake(f, dur, a, r);
+    lastTakeSpeech = String(r.voorlezen || ""); if (lastTakeSpeech) say(lastTakeSpeech);
+  } catch(e){ st.textContent = sampleErr(e); }
+};
+document.getElementById("takeReplay").onclick = () => lastTakeSpeech && say(lastTakeSpeech);
+
+// ---------- Koppeling met het contentplan (db) ----------
+let db = null, opnames = [], takesUnsub = null;
+const sel = document.getElementById("opnameSel");
+if (window.claude && claude.use) {
+  claude.use("db").then(d => {
+    if (!d) return; db = d;
+    d.collection("opnames").onSnapshot(snap => {
+      opnames = snap.docs.map(x => Object.assign({id: x.id}, x.data())).filter(o => o.actief !== false)
+        .sort((a, b) => (a.volgorde || 0) - (b.volgorde || 0));
+      const keep = sel.value; sel.length = 1;
+      opnames.forEach(o => { const op = document.createElement("option"); op.value = o.id; op.textContent = (o.postdatum ? o.postdatum + " · " : "") + o.titel; sel.append(op); });
+      if (keep && opnames.some(o => o.id === keep)) sel.value = keep;
+      else { let saved = null; try { saved = localStorage.getItem("coach-opname"); } catch(e){} if (saved && opnames.some(o => o.id === saved)) { sel.value = saved; pickOpname(); } }
+    }, () => {});
+  }).catch(() => {});
+}
+sel.onchange = () => { try { localStorage.setItem("coach-opname", sel.value); } catch(e){} pickOpname(); };
+function pickOpname(){
+  stopAll();
+  opname = opnames.find(o => o.id === sel.value) || null;
+  const info = document.getElementById("opnameInfo"); info.textContent = "";
+  if (opname){
+    if (PRESETS[opname.preset]) presetKey = opname.preset;
+    const b = document.createElement("b"); b.textContent = opname.titel;
+    const m = document.createElement("span"); m.textContent = [opname.reel, opname.postdatum ? "online " + opname.postdatum : ""].filter(Boolean).join(" · ");
+    const c = document.createElement("span"); c.textContent = opname.context || "";
+    info.append(b, m, c);
+    if (opname.extra){ const e = document.createElement("span"); e.textContent = "Let op: " + opname.extra; e.style.fontWeight = "600"; info.append(e); }
+    info.hidden = false;
+    const z = Array.isArray(opname.zinnen) ? opname.zinnen : [];
+    document.getElementById("script").value = z.map(x => x.zin).join("\n");
+    regie = z; renderRegie(); document.getElementById("playRegie").disabled = !regie.length;
+  } else { info.hidden = true; regie = []; renderRegie(); document.getElementById("playRegie").disabled = true; }
+  applyPreset(); watchTakes();
+}
+function watchTakes(){
+  if (takesUnsub) { takesUnsub(); takesUnsub = null; }
+  const box = document.getElementById("takesBox"), ul = document.getElementById("takesList");
+  if (!db || !opname) { box.hidden = true; return; }
+  takesUnsub = db.collection("takes").where("opname", "==", opname.id).onSnapshot(snap => {
+    const list = snap.docs.map(x => x.data()).sort((a, b) => String(a.ts || "").localeCompare(String(b.ts || "")));
+    ul.textContent = "";
+    list.forEach((t, i) => {
+      const li = document.createElement("li");
+      const o = {goed:"✅ goed", bijna:"🟡 bijna", opnieuw:"❌ opnieuw"}[t.oordeel] || String(t.oordeel || "");
+      li.textContent = "Take " + (i + 1) + " · " + o + " · " + (t.duur || "?") + " s" + (t.bestand ? " · " + t.bestand : "") + (t.volgende ? " → " + t.volgende : "");
+      ul.append(li);
+    });
+    box.hidden = !list.length;
+  }, () => { box.hidden = true; });
+}
+async function saveTake(f, dur, a, r){
+  if (!db) return;
+  try {
+    await db.collection("takes").add({
+      opname: opname ? opname.id : "vrij", titel: opname ? opname.titel : "Vrije opname", preset: presetKey,
+      bestand: String(f.name || "").slice(0, 80), duur: +dur.toFixed(1), audio: a || null,
+      oordeel: String(r.oordeel || ""), punten: (Array.isArray(r.punten) ? r.punten : []).map(String).slice(0, 6),
+      volgende: String(r.volgende_take || ""), ts: new Date().toISOString()
+    });
+  } catch(e){}
+}
+</script>

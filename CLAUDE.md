@@ -45,6 +45,14 @@ Checklist om af te vinken: https://claude.ai/artifact/DBgE35gbafou2zHS5PPqcV
 - Lees beide met `ArtifactData` vóór je de to-do opstelt; schrijf nieuwe taken met een `batch`.
 - Elke ochtend om ±7u30 start een routine in dit gesprek die dit automatisch doet.
 
+Opname-coach: https://claude.ai/artifact/MPBBtPndJUaUWU1B5edrXn (bron `instagram/opname-coach/opname-coach.html`)
+- Leest opstelling, houding en regie per zin luidop voor; feedback op testbeeld en takes (Claude via de pagina).
+- Collectie `opnames` (doc_id = korte naam): `titel`, `reel`, `postdatum`, `preset` (studio/staand/voice), `volgorde`, `actief`,
+  `context`, `extra`, optioneel `doel` (bv. `{"neus":[30,40]}`), `zinnen` [{zin, blik, gebaar, toon, nadruk, voorlezen}].
+  Elke nieuwe opname (opnamesessie, voice-over, shoot met Jari in beeld) zet Claude hier klaar met regie volgens sgm-content-creator.
+  Afgewerkte opnames: `actief: false`.
+- Collectie `takes`: feedback per take (opname, bestand, oordeel, punten). Lees die vóór het monteren om de beste take te kiezen.
+
 Reelscripts (overzicht voor de gsm): https://claude.ai/artifact/9u3C2nXGsL4CgptVc3yWPk
 - Bron: `instagram/reels/reelscripts.html`. Nieuwe of aangepaste scripts: daar bijwerken en opnieuw publiceren.
 
