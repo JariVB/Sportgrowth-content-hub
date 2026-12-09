@@ -31,7 +31,7 @@ Status: leeg = nog niets · 👍 account al goed (compliment of overslaan) · �
 | # | Zaak | Waar | Wat | Website | Instagram | Status |
 |---|---|---|---|---|---|---|
 | 9 | AKTIV GYM | Sint-Niklaas (Vlyminckshoek 6) | Personal training studio sinds 2012, max. 10 per sessie, vanaf €275/maand | aktivgym.be | | 📩 ma 30/11 DM (mooie foto's, amper video) |
-| 10 | Fierce Studios | Sint-Niklaas (Heihoekstraat 264) + Lokeren | Reformer pilates, nieuwe studio in Lokeren | fiercestudios.be | | |
+| 10 | Fierce Studios | Sint-Niklaas (Heihoekstraat 264) + Lokeren | Reformer pilates, nieuwe studio in Lokeren | fiercestudios.be | | 📩 DM 7/12 · 🚶 wo 9/12 binnengelopen Lokeren: niemand aanwezig → DM-opvolging do 10/12 |
 | 11 | Pure Life Studio | Sint-Niklaas (2 locaties) | Pilates, yoga, aerial yoga, barre | purelifestudio.be | | 📩 ma 30/11 mail naar Sofie (geen DM mogelijk) |
 | 12 | CrossFit Lokeren | Lokeren | CrossFit-box (eigenaar Stijn) | crossfit.com | | |
 
