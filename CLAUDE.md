@@ -86,6 +86,16 @@ Regels voor de planning:
 Schrijf in het Nederlands (Vlaams), kort en concreet.
 Geen komma vlak voor of na "en" (dus niet "wat, waar, en hoe" of "en, als je wil, …"). Herschrijf de zin als er een tussenzin nodig lijkt.
 
+## Klantrapporten (statistieken)
+
+Stuurt Jari screenshots van statistieken van een klant (bv. Michelle), dan doet Claude meteen, zonder te vragen:
+1. Cijfers aflezen (welke post, welk meetmoment: 24 u, 7 d, 30 d of account 30 dagen) en invullen in `klanten/<klant>/rapport/metingen.json`.
+2. Pdf opnieuw maken: `node klanten/<klant>/rapport/rapport.js` → `rapport-<klant>.pdf`.
+3. De bijhorende "Meten: …"-taak in de checklist afvinken, committen en pushen.
+4. De pdf naar Jari sturen met 2-3 zinnen: wat opvalt (stijging, beste post, % niet-volgers).
+Onduidelijk welke post of welk moment? Kies het meest logische volgens het meetschema en zeg het erbij.
+Collab-posts: cijfers zijn SGM + klant samen; zo vermelden.
+
 ## Kosten en belastingen
 
 Jari wil alle beroepskosten maximaal inbrengen (eenmanszaak bijberoep, btw-vrijstelling). Overzicht en kalender: `administratie/kostenplan.md`, register: `administratie/kostenregister-2026.md` + Google Sheet "Kostenregister 2026 SGM".
