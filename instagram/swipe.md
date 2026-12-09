@@ -151,3 +151,10 @@ Voor SGM (vorm, niet het aanbod):
 3. Witte titelbalk bovenaan elke reel vanaf frame 0 als vaste huisstijl.
 4. Vastgezette reel: FLAXX-resultaat ("Racketmerk: 2x bereik met één reel").
 Niet overnemen: geldbeloftes (100k/mo), "DM 100k"-CTA, coachingaanbod.
+
+## 9/12 · @hidde_berg · carrousel "9 gewoontes om van editen je fulltime baan te maken" (12 slides)
+- Cover: getal + gewenst resultaat + lachend gezicht. "Swipe voor de gewoontes →".
+- Vast stramien per slide: teller (1/9) · blokletters + één woord in schuinschrift (goud) · 2 regels uitleg · 3 labels · herkenbaar UI-kaartje (streakkalender, DM, portfolio, prijstabel) · handgeschreven pijl · cliffhanger onderaan ("Maar waar richt je je op? →") · "bewaar voor later" op elke slide.
+- Slide 11: checklist "Sla deze op" (bewaren = sterkste signaal). Slide 12: "Comment start" voor een uitlegvideo (= ons ANALYSE).
+- Minpunt: AI-beelden in het portfolio-kaartje.
+- SGM-versie voorgesteld: "7 gewoontes die nieuwe leden binnenhalen" (ma 28/12), eigen beelden, CTA ANALYSE.
