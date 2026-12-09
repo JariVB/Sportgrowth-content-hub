@@ -92,7 +92,11 @@ textarea{width:100%;min-height:120px;font:15px/1.45 Inter,sans-serif;border:1px 
     </div>
     <div class="row">
       <label class="small">Tempo stem <input id="rate" type="range" min="0.8" max="1.3" step="0.05" value="1"></label>
-      <label class="small">Pauze tussen stappen <select id="pause"><option value="3">3 s</option><option value="5" selected>5 s</option><option value="8">8 s</option><option value="0">wacht op Volgende</option></select></label>
+      <label class="small">Voorlezen <select id="mode"><option value="alles">alles na elkaar</option><option value="stap">stap per stap (tik Volgende)</option></select></label>
+    </div>
+    <div class="row">
+      <button class="ghost" id="testSound">🔊 Test geluid</button>
+      <span class="small note" id="engine"></span>
     </div>
   </section>
 
@@ -267,52 +271,92 @@ try { const p = localStorage.getItem("coach-preset"); if (PRESETS[p]) presetKey 
 const P = () => { const b = PRESETS[presetKey]; return (opname && opname.doel && b.doel) ? Object.assign({}, b, {doel: Object.assign({}, b.doel, opname.doel)}) : b; };
 
 // ---------- Speech ----------
-let tts = null, ttsTried = false;
+let tts = null, lineHandler = null;
+const hasWS = "speechSynthesis" in window && typeof SpeechSynthesisUtterance !== "undefined";
+const engineEl = document.getElementById("engine");
+function updateEngine(){
+  engineEl.textContent = tts ? "Stem: Claude" : hasWS ? "Stem: de stem van je toestel" : "Deze app kan niet voorlezen";
+}
+updateEngine();
 if (window.claude && claude.use) {
-  claude.use("tts").then(t => { tts = t; }).catch(() => {});
+  claude.use("tts").then(t => {
+    if (!t) return; tts = t; updateEngine();
+    try { t.onLine(({id}) => { lineHandler && lineHandler(id); }); } catch(e){}
+  }).catch(() => {});
 }
 let sample = null;
 if (window.claude && claude.use) {
   claude.use("sample").then(s => { sample = s; }).catch(() => {});
 }
+// iPhone: de stem van het toestel moet één keer met een tik "ontgrendeld" worden.
+let unlocked = false;
+document.addEventListener("pointerdown", () => {
+  if (unlocked || !hasWS || tts) return; unlocked = true;
+  try { const u = new SpeechSynthesisUtterance(" "); u.volume = 0; speechSynthesis.speak(u); } catch(e){}
+}, {capture: true});
+if (hasWS) { try { speechSynthesis.getVoices(); speechSynthesis.onvoiceschanged = () => speechSynthesis.getVoices(); } catch(e){} }
+
 let rate = 1;
 try { rate = parseFloat(localStorage.getItem("coach-rate")) || 1; } catch(e){}
 const rateEl = document.getElementById("rate"); rateEl.value = rate;
 rateEl.oninput = () => { rate = parseFloat(rateEl.value); try{localStorage.setItem("coach-rate", rate)}catch(e){} };
-const pauseEl = document.getElementById("pause");
+const modeEl = document.getElementById("mode");
+try { const m = localStorage.getItem("coach-mode"); if (m) modeEl.value = m; } catch(e){}
+modeEl.onchange = () => { try{localStorage.setItem("coach-mode", modeEl.value)}catch(e){} };
 
 let runId = 0;
 const speakBar = document.getElementById("speakBar"), speakText = document.getElementById("speakText");
-function stopAll(){ runId++; try{ tts && tts.stop(); }catch(e){} try{ speechSynthesis.cancel(); }catch(e){} speakBar.hidden = true; }
+function stopAll(){
+  runId++; lineHandler = null;
+  try{ tts && tts.stop(); }catch(e){}
+  try{ if (hasWS && (speechSynthesis.speaking || speechSynthesis.pending)) speechSynthesis.cancel(); }catch(e){}
+  speakBar.hidden = true;
+}
 document.getElementById("stopSpeak").onclick = stopAll;
+function note(t){ speakBar.hidden = false; speakText.textContent = t; }
 
 function nlVoice(){
-  try { const v = speechSynthesis.getVoices(); return v.find(x=>/nl-BE/i.test(x.lang)) || v.find(x=>/^nl/i.test(x.lang)) || null; } catch(e){ return null; }
+  try { const v = speechSynthesis.getVoices(); return v.find(x=>/nl[-_]BE/i.test(x.lang)) || v.find(x=>/^nl/i.test(x.lang)) || null; } catch(e){ return null; }
 }
-async function say(text){
-  speakBar.hidden = false; speakText.textContent = text;
-  if (tts) {
-    try { await tts.speak(text, {language:"nl", rate}); return true; }
-    catch(e){
-      if (e && (e.code === "not_granted" || e.code === "unavailable")) { tts = null; }
-      else if (e && (e.code === "stopped" || e.code === "viewer_stopped" || e.code === "replaced")) return false;
-      else if (e && e.code === "busy") return false;
-    }
-  }
-  if ("speechSynthesis" in window) {
-    return new Promise(res => {
-      const u = new SpeechSynthesisUtterance(text);
-      u.lang = "nl-BE"; const v = nlVoice(); if (v) u.voice = v; u.rate = rate;
-      u.onend = () => res(true); u.onerror = () => res(false);
-      speechSynthesis.cancel(); speechSynthesis.speak(u);
+// Leest een reeks zinnen in één keer voor (één tik = de hele reeks). onLine(i) bij elke nieuwe zin.
+function speakLines(lines, onLine){
+  lines = lines.filter(l => l && String(l.text || "").trim());
+  if (!lines.length) return Promise.resolve(false);
+  speakBar.hidden = false; speakText.textContent = lines[0].text;
+  if (tts){
+    lineHandler = id => { const i = parseInt(String(id).slice(1), 10); if (lines[i]) { speakText.textContent = lines[i].text; onLine && onLine(i); } };
+    return tts.speak(lines.map((l, i) => ({text: String(l.text).slice(0, 1900), id: "L" + i, language: "nl"})), {rate}).then(() => true, e => {
+      const c = e && e.code;
+      if (c === "stopped") return false;
+      if (c === "no_gesture") note("Tik nog eens op de knop om voor te lezen.");
+      else if (c === "not_granted") note("Voorlezen staat uit voor deze pagina. Zet het aan via het menu van de pagina (Machtigingen).");
+      else if (c === "busy") note("De microfoon van Claude is bezig. Probeer zo opnieuw.");
+      else if (c === "rate_limited") note("Even te veel voorgelezen. Probeer zo opnieuw.");
+      else { tts = null; updateEngine(); note("De Claude-stem lukte niet. Tik nog eens: dan leest je toestel voor."); }
+      return false;
     });
   }
-  return true;
+  if (hasWS){
+    return new Promise(res => {
+      try { if (speechSynthesis.speaking || speechSynthesis.pending) speechSynthesis.cancel(); } catch(e){}
+      const v = nlVoice();
+      lines.forEach((l, i) => {
+        const u = new SpeechSynthesisUtterance(String(l.text));
+        u.lang = (v && v.lang) || "nl-BE"; if (v) u.voice = v; u.rate = rate; u.volume = 1;
+        u.onstart = () => { speakText.textContent = l.text; onLine && onLine(i); };
+        if (i === lines.length - 1) u.onend = () => res(true);
+        u.onerror = ev => { if (ev && ev.error === "not-allowed") note("Je toestel blokkeert het voorlezen. Tik nog eens op de knop."); res(false); };
+        speechSynthesis.speak(u);
+      });
+      try { speechSynthesis.resume(); } catch(e){}
+    });
+  }
+  note("Deze app kan niet voorlezen. Open de pagina in Chrome of Safari, of lees de tekst hieronder.");
+  return Promise.resolve(false);
 }
-const wait = ms => new Promise(r => setTimeout(r, ms));
+function say(text){ return speakLines([{text}]); }
 
 // ---------- Step lists ----------
-let nextResolver = null;
 function renderSteps(id, list){
   const ol = document.getElementById(id); ol.textContent = "";
   list.forEach(([k, t], i) => {
@@ -329,24 +373,17 @@ function mark(id, i){
   const li = document.getElementById(id).children[i];
   if (li){ li.classList.add("now"); li.scrollIntoView({block:"nearest", behavior:"smooth"}); }
 }
-async function playList(id, list, start=0, single=false){
+function playList(id, list, start=0, single=false){
   stopAll(); const my = ++runId;
-  for (let i = start; i < list.length; i++){
-    if (my !== runId) return;
-    cur = {id, i}; mark(id, i);
-    const ok = await say(list[i][1]);
-    if (my !== runId || ok === false) return;
-    if (single) break;
-    const p = parseInt(pauseEl.value, 10);
-    if (p === 0) { await new Promise(r => nextResolver = r); nextResolver = null; }
-    else await wait(p*1000);
-  }
-  if (my === runId) speakBar.hidden = true;
+  const items = (single || modeEl.value === "stap") ? [list[start]] : list.slice(start);
+  cur = {id, i:start}; mark(id, start);
+  speakLines(items.map(x => ({text: x[0] + ". " + x[1]})), j => { if (my !== runId) return; cur = {id, i:start + j}; mark(id, start + j); })
+    .then(ok => { if (my === runId && ok) speakBar.hidden = true; });
 }
 document.getElementById("playSetup").onclick = () => playList("setupSteps", P().setup, 0);
 document.getElementById("playSpel").onclick = () => playList("spelSteps", P().spel, 0);
+document.getElementById("testSound").onclick = () => say("Hallo Jari. Als je dit hoort, werkt het voorlezen.");
 document.getElementById("nextStep").onclick = () => {
-  if (nextResolver) { nextResolver(); return; }
   const list = cur.id === "spelSteps" ? P().spel : P().setup;
   const id = cur.id || "setupSteps";
   const i = cur.id ? Math.min(cur.i + 1, list.length - 1) : 0;
@@ -551,17 +588,13 @@ function renderRegie(){
     d.append(q, dl); d.onclick = () => playRegie(i, true); box.append(d);
   });
 }
-async function playRegie(start=0, single=false){
+function playRegie(start=0, single=false){
   stopAll(); const my = ++runId; const items = document.querySelectorAll(".regie .zin");
-  for (let i = start; i < regie.length; i++){
-    if (my !== runId) return;
-    items.forEach(x => x.classList.remove("now")); items[i] && items[i].classList.add("now"); items[i] && items[i].scrollIntoView({block:"nearest", behavior:"smooth"});
-    const ok = await say("Zin " + (i+1) + ": " + String(regie[i].zin || "") + ". " + String(regie[i].voorlezen || ""));
-    if (my !== runId || ok === false) return;
-    if (single) break;
-    const p = parseInt(pauseEl.value, 10); await wait((p || 3) * 1000);
-  }
-  if (my === runId) speakBar.hidden = true;
+  const hl = i => { items.forEach(x => x.classList.remove("now")); if (items[i]) { items[i].classList.add("now"); items[i].scrollIntoView({block:"nearest", behavior:"smooth"}); } };
+  const idx = (single || modeEl.value === "stap") ? [start] : regie.map((_, i) => i).slice(start);
+  hl(start);
+  speakLines(idx.map(i => ({text: "Zin " + (i+1) + ": " + String(regie[i].zin || "") + ". " + String(regie[i].voorlezen || "")})), j => { if (my === runId) hl(idx[j]); })
+    .then(ok => { if (my === runId && ok) speakBar.hidden = true; });
 }
 document.getElementById("playRegie").onclick = () => playRegie(0);
 
