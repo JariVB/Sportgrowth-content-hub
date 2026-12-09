@@ -60,6 +60,7 @@ const html=`<style>@font-face{font-family:Rj;src:url(${f64(F+'/rajdhani-700.woff
  <div id="feed"><div class="post"><div class="img" style="background:#dfe3ea"></div><div class="meta">♥ 4</div></div>
  <div class="post"><div class="img" id="aff"><small>SPORTCLUB</small><b>GROOT<br>TORNOOI</b><span class="d">ZA 14U</span><small>Inschrijven aan de bar</small></div><div class="meta">♥ 7</div></div></div>
  <div id="heart" class="a">♥ 7</div>
+ <div id="ring" class="a" style="left:4px;top:906px;width:96px;height:72px;border:6px solid #ff3b5c;border-radius:40px;z-index:9;box-shadow:0 0 20px rgba(255,59,92,.6)"></div>
  <div id="empty"><div class="st"><div><b>0</b>berichten</div><div><b>212</b>volgers</div><div><b>180</b>volgend</div></div><div class="g"><div></div><div></div><div></div><div></div><div></div><div></div></div><div class="n">Nog geen berichten</div></div>
 </div></div>
 <div id="hk" class="a"><h1>Waarom een<br><span>padeltrainer</span><br>een contentbureau<br>begon</h1></div>
@@ -83,7 +84,7 @@ window.render=function(t){
   $('feed').style.transform='translateY('+(-680*eo(p(lt,0.9,2.1)))+'px)';
   const hrt=lt>=2.3&&lt<3.2;show('heart',hrt);if(hrt)$('heart').style.transform='scale('+eb(p(lt,2.3,2.55))+')';
   show('empty',lt>=3.2,'flex');
-  if(REAL){show('heart',false);$('ra').style.transform='scale('+(1+0.12*eo(p(lt,1.6,2.6)))+')';$('ra').style.transformOrigin='50% 45%';$('rl').style.display=lt>=3.2?'block':'none';}}
+  if(REAL){show('heart',false);const rg=lt>=2.3&&lt<3.2;show('ring',rg);if(rg)$('ring').style.transform='scale('+eb(p(lt,2.3,2.55))+')';$('rl').style.display=lt>=3.2?'block':'none';}}
  // logo
  const lp=t>=LG+0.96&&t<LG+2.3;show('lgp',lp,'flex');if(lp)$('lgp').style.transform='scale('+(0.6+0.4*eb(p(t,LG+0.96,LG+1.3)))+')';
  show('lg',t>=LG+2.3&&t<END);
