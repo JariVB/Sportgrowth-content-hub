@@ -32,7 +32,7 @@ Gebruik nooit cijfers of namen die niet in deze tabel of in de repo staan.
 
 ## Aanbod
 - **Bron van de prijzen: sportgrowthmedia.be** (website wint bij twijfel).
-- **Instap: Kickstart €297 eenmalig** (introductieprijs €197 tot 31/12 voor de eerste 3 zaken, in ruil voor een korte getuigenis): één keer filmen (max. 1 uur) → 3 reels + 1 carrousel + storysjablonen, klaar binnen 10 dagen, rapport na 30 dagen. Eerste reel niet goed = niets betalen. Binnen 30 dagen verder met een maandpakket = €100 korting op de eerste maand.
+- **Instap: Kickstart €297 eenmalig** (introductieprijs €197 tot 31/1 voor de eerste 3 zaken, in ruil voor een korte getuigenis): één keer filmen (max. 1 uur) → 3 reels + 1 carrousel + storysjablonen, klaar binnen 10 dagen, rapport na 30 dagen. Eerste reel niet goed = niets betalen. Binnen 30 dagen verder met een maandpakket = €100 korting op de eerste maand.
 - Maandpakketten (maandelijks opzegbaar, Pro min. 3 maanden):
   - **Basis €199/maand**: 4 posts waarvan 2 reels, klant levert beeld aan (gsm), SGM zegt wat te filmen.
   - **Groei €399/maand**: 8 posts waarvan 4 reels, 1x per maand komen filmen, maandrapport, WhatsApp.

@@ -13,7 +13,7 @@ Dit systeem herhaalt zich elke 4 weken. Alleen de onderwerpen veranderen, de vor
 
 - **Waarom:** een lid brengt €50-150/maand op, 1 nieuw lid betaalt de Kickstart terug. Januari = piek nieuwe leden. Bewijs: Michelle (fitness).
 - **Boodschap:** "Meer leden voor je sportzaak, met video's van je echte leden."
-- **Aanbod:** Kickstart €297 (introductieprijs €197 tot 31/12 voor de eerste 3 zaken; 3 reels + 1 carrousel) als instap; pakketten zoals op de website: Basis €199, Groei €399, Pro €649 → na 30 dagen cijfers → maandpakket.
+- **Aanbod:** Kickstart €297 (introductieprijs €197 tot 31/1 voor de eerste 3 zaken; 3 reels + 1 carrousel) als instap; pakketten zoals op de website: Basis €199, Groei €399, Pro €649 → na 30 dagen cijfers → maandpakket.
 - **Content:** spreekt zaakvoerders aan ("Heb jij een fitness of studio?"), niet "clubbestuur". Clubvoorbeelden mogen als bewijs van "mensen delen mensen".
 - **Verkoop:** ±60% van Jari's SGM-tijd (warm netwerk, binnenlopen, opvolgen, doorverwijzingen), ±40% content (Claude monteert, schrijft, plant).
 - **Doel:** 3 betalende Kickstart-klanten tegen 31/1. Lukt het: dit is de niche. Lukt het niet: samen kijken naar aanbod, prijs of aanpak.
