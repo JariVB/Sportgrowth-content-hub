@@ -6,6 +6,9 @@ const OUT=process.argv[2];fs.mkdirSync(OUT,{recursive:true});
 const f64=p=>'data:font/woff2;base64,'+fs.readFileSync(p).toString('base64');
 const logo='data:image/png;base64,'+fs.readFileSync(R+'/instagram/beeldbank/logo-sgm-1080.png').toString('base64');
 const FPS=30;
+// echte screenshots (namen geblurd): scherm-affiche.png en scherm-leeg.png in deze map; anders de nagemaakte versie
+const img=f=>fs.existsSync(__dirname+'/'+f)?'data:image/png;base64,'+fs.readFileSync(__dirname+'/'+f).toString('base64'):null;
+const SA=img('scherm-affiche.png'),SL=img('scherm-leeg.png');
 const S=JSON.parse(fs.readFileSync(__dirname+'/shots.json'));
 let acc=0;const T=S.map(s=>{const a=acc;acc+=s[3];return a;});const DUR=acc;
 const at=lab=>T[S.findIndex(s=>s[4]===lab)];
@@ -53,7 +56,7 @@ const html=`<style>@font-face{font-family:Rj;src:url(${f64(F+'/rajdhani-700.woff
 #end p{margin:0;font:700 50px/1.3 In;color:#c9d6f2}#end p b{color:#fff}
 #arr{font:700 120px/1 In;color:#3fe0ff}
 </style><div id="c">
-<div id="ph" class="a"><div id="scr"><div id="bar"><div class="av"></div>jouwsportclub</div>
+<div id="ph" class="a"><div id="scr">${SA?`<div id="ra" style="position:absolute;inset:0;background:#fff url(${SA}) center top/cover;z-index:5"></div>`:""}${SL?`<div id="rl" style="position:absolute;inset:0;background:#fff url(${SL}) center top/cover;z-index:6;display:none"></div>`:""}<div id="bar"><div class="av"></div>jouwsportclub</div>
  <div id="feed"><div class="post"><div class="img" style="background:#dfe3ea"></div><div class="meta">♥ 4</div></div>
  <div class="post"><div class="img" id="aff"><small>SPORTCLUB</small><b>GROOT<br>TORNOOI</b><span class="d">ZA 14U</span><small>Inschrijven aan de bar</small></div><div class="meta">♥ 7</div></div></div>
  <div id="heart" class="a">♥ 7</div>
@@ -69,7 +72,7 @@ const html=`<style>@font-face{font-family:Rj;src:url(${f64(F+'/rajdhani-700.woff
 const $=id=>document.getElementById(id),cl=x=>Math.max(0,Math.min(1,x)),p=(t,a,b)=>cl((t-a)/(b-a)),eo=x=>1-Math.pow(1-cl(x),3);
 const eb=x=>{x=cl(x);const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
 const show=(id,on,d)=>{$(id).style.display=on?(d||'block'):'none'};
-const SUB=${JSON.stringify(SUB)},PH=${PH},LG=${LG},END=${END};
+const REAL=${!!(SA&&SL)},SUB=${JSON.stringify(SUB)},PH=${PH},LG=${LG},END=${END};
 const esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'})[c]);
 window.render=function(t){
  // hook
@@ -79,7 +82,8 @@ window.render=function(t){
  if(ph){const lt=t-PH;$('ph').style.transform='translateY('+(1-eo(p(lt,0,0.35)))*1400+'px)';
   $('feed').style.transform='translateY('+(-680*eo(p(lt,0.9,2.1)))+'px)';
   const hrt=lt>=2.3&&lt<3.2;show('heart',hrt);if(hrt)$('heart').style.transform='scale('+eb(p(lt,2.3,2.55))+')';
-  show('empty',lt>=3.2,'flex');}
+  show('empty',lt>=3.2,'flex');
+  if(REAL){show('heart',false);$('ra').style.transform='scale('+(1+0.12*eo(p(lt,1.6,2.6)))+')';$('ra').style.transformOrigin='50% 45%';$('rl').style.display=lt>=3.2?'block':'none';}}
  // logo
  const lp=t>=LG+0.96&&t<LG+2.3;show('lgp',lp,'flex');if(lp)$('lgp').style.transform='scale('+(0.6+0.4*eb(p(t,LG+0.96,LG+1.3)))+')';
  show('lg',t>=LG+2.3&&t<END);
