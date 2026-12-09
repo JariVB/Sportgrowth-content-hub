@@ -1,0 +1,30 @@
+{
+  "klant": "Michelle De Tobel",
+  "zaak": "Voedingsconsulente Michelle · fitness in Lokeren",
+  "account": "@detobelmichelle",
+  "datum_rapport": "januari 2027",
+  "periode_voor": "2/11 – 1/12/2026",
+  "periode_na": "2/12/2026 – 1/1/2027",
+  "account_cijfers": [
+    {"wat": "Weergaven (alles)", "voor": 10365, "na": null},
+    {"wat": "Bereikte accounts", "voor": 353, "na": null},
+    {"wat": "Weergaven op reels", "voor": 3, "na": null},
+    {"wat": "Interacties op reels", "voor": 1, "na": null},
+    {"wat": "Profielbezoeken", "voor": null, "na": null},
+    {"wat": "Volgers (netto erbij)", "voor": -1, "na": null}
+  ],
+  "posts": [
+    {"naam": "Reel 3 · Cindy en Eva", "datum": "9/12", "collab": true,  "w24": null, "w7": null, "w30": null, "niet_volgers": null, "gedeeld": null, "bewaard": null, "start": null, "noot": "na 1 uur: 574 weergaven, 16 interacties (IG + FB)"},
+    {"naam": "Reel 2 · eerste les",   "datum": "16/12", "collab": false, "w24": null, "w7": null, "w30": null, "niet_volgers": null, "gedeeld": null, "bewaard": null, "start": null, "noot": ""},
+    {"naam": "Carrousel · starten in januari", "datum": "23/12", "collab": false, "w24": null, "w7": null, "w30": null, "niet_volgers": null, "gedeeld": null, "bewaard": null, "start": null, "noot": ""},
+    {"naam": "Reel 1 · nieuw toestel", "datum": "30/12", "collab": true, "w24": null, "w7": null, "w30": null, "niet_volgers": null, "gedeeld": null, "bewaard": null, "start": null, "noot": ""}
+  ],
+  "resultaat": {"start_reacties": null, "berichten": null, "nieuwe_leden": null, "hoe_gevonden": ""},
+  "lessen": ["", "", ""],
+  "citaat": "",
+  "volgende_stap": {
+    "pakket": "Basis",
+    "wat": "4 posts per maand waarvan 2 reels. Jij filmt met je gsm, ik zeg wat en monteer alles.",
+    "prijs": "€199 per maand · eerste maand €99 (Kickstart-voordeel) · maandelijks opzegbaar"
+  }
+}
