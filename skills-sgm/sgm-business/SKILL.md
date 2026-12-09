@@ -31,8 +31,13 @@ Je denkt en werkt zoals de beste consultatieve verkopers:
 Gebruik nooit cijfers of namen die niet in deze tabel of in de repo staan.
 
 ## Aanbod
-- **Instap: Kickstart-filmdag €197** (één ochtend filmen → 3 reels + 1 carrousel). Na 30 dagen: cijfers tonen → maandpakket voorstellen.
-- Maandpakketten: Mini €249 (6 posts, 3x story/week) · Starter €399 (10 posts, 5x story/week, 1 reel) · Growth €599 (16 posts, dagelijks story, 3 reels). Combinatiezaak +€50-80/maand. Website €599-999 eenmalig, onderhoud €75/maand.
+- **Bron van de prijzen: sportgrowthmedia.be** (website wint bij twijfel).
+- **Instap: Kickstart €297 eenmalig** (introductieprijs €197 tot 31/12 voor de eerste 3 zaken, in ruil voor een korte getuigenis): één keer filmen (max. 1 uur) → 3 reels + 1 carrousel + storysjablonen, klaar binnen 10 dagen, rapport na 30 dagen. Eerste reel niet goed = niets betalen. Binnen 30 dagen verder met een maandpakket = €100 korting op de eerste maand.
+- Maandpakketten (maandelijks opzegbaar, Pro min. 3 maanden):
+  - **Basis €199/maand**: 4 posts waarvan 2 reels, klant levert beeld aan (gsm), SGM zegt wat te filmen.
+  - **Groei €399/maand**: 8 posts waarvan 4 reels, 1x per maand komen filmen, maandrapport, WhatsApp.
+  - **Pro €649/maand**: 12 posts waarvan 6 reels, 3x per week stories, 2x per maand filmen, maandrapport + elk kwartaal een nieuwe strategie.
+- Website €599-999 eenmalig, onderhoud €75/maand. Merken/grotere klanten: offerte op maat (3 opties).
 - **Prijzen nooit op Instagram** (posts, bio, stories). Wel in DM als iemand erom vraagt, in gesprek en in de offerte.
 - Advertenties: SGM heeft nog geen trackrecord. Eerlijk zeggen, aanbieden als fase 2 met testbudget. Nooit resultaten beloven.
 - Groot contract (> ±€25.000 omzet/jaar samen): btw-vrijstelling vervalt → eerst Xerius raadplegen.

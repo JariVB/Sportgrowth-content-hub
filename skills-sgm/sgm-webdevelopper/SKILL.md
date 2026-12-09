@@ -20,7 +20,7 @@ Een website die niet converteert, is een dure foto.
 ## sportgrowthmedia.be
 - Doel: van bezoeker naar een gesprek (ANALYSE aanvragen, Kickstart-filmdag).
 - Doelgroep: zaakvoerders van sportzaken met eigen locatie in het Waasland.
-- Secties: hero (video van een filmdag) · voor wie · hoe het werkt (3 stappen) · cases (Michelle, FLAXX, Jan Stilten) · aanbod (Kickstart €197, pakketten) · over Jari (trainer op het veld) · contact.
+- Secties: hero (video van een filmdag) · voor wie · hoe het werkt (3 stappen) · cases (Michelle, FLAXX, Jan Stilten) · aanbod (Kickstart €297, intro €197 tot 31/12; Basis €199, Groei €399, Pro €649) · over Jari (trainer op het veld) · contact.
 - Contact: jari@sportgrowthmedia.be · +32 479 25 31 13. Bio-link: sportgrowthmedia.be/links.
 
 ## Klantwebsites (sportzaak)
