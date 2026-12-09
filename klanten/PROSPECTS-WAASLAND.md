@@ -2,17 +2,19 @@
 
 Opgemaakt zo 18/10 via online zoeken. Instagram-accounts kon Claude niet openen: Jari vult de kolom
 "Instagram" in (volgers en laatste post). Niet op de lijst: Boba Racketsports (partner) en
-The Padel Point (eerst checken of Jan Stilten daar lesgeeft; zo ja via Jan).
+The Padel Point: geen prospect (5/12, Jari: niet mee samenwerken).
 
 Status: leeg = nog niets · 👍 account al goed (compliment of overslaan) · 📩 eerste bericht (datum) · 🎥 analyse gestuurd · 📞 gesprek · ✅ klant · ✖ geen interesse
+
+**Uur verkoop ma 30/11:** 7 contacten (Hangar, TC De Vallei, Padel9000 met filmpje; AKTIV, Fighters, Eclips DM; Pure Life mail). Opvolgen do 3/12 en ma 7/12. Za 5/12: nog niemand van de 7 gereageerd → opvolging naar 6 gestuurd (Pure Life: mail ma 7/12). Laatste bericht aan de 6: ma 7/12 (alleen wie dan nog niet antwoordde). Fighters Academy Lokeren → binnenlopen wo 9/12. Ma 7/12: laatste bericht aan de 6 gestuurd; dossier afgesloten (Pure Life: mail nog open).
 
 ## Verhuur per uur
 
 | # | Zaak | Waar | Wat | Website | Instagram (volgers · laatste post) | Status |
 |---|---|---|---|---|---|---|
 | 1 | Botz Padel | Lokeren, Sinaai, Sint-Niklaas (De Jasmijn) | 11 velden, 1 abonnement voor 3 locaties, 6 indoor in Sint-Niklaas | botzpadel.be | | ✖ voorlopig: gesprek gehad + 2 reminders, geen reactie (10/11). Niet meer opvolgen; reageren ze zelf, dan graag |
-| 2 | Hangar Padel Club | Beveren (Vesten 43) | Indoor + outdoor, ±9 velden, cafetaria, shop | hangarpadel.be | | |
-| 3 | LAGO Club Padel | Beveren (Pastoor Steenssensstraat 108a) | 3 velden (2 overdekt) | via Playtomic | | |
+| 2 | Hangar Padel Club | Beveren (Vesten 43) | Indoor + outdoor, ±9 velden, cafetaria, shop | hangarpadel.be | | 📩 ma 30/11 DM + voorbeeldfilmpje (jeugdwerking) |
+| 3 | LAGO Club Padel | Beveren (Pastoor Steenssensstraat 108a) | 3 velden (2 overdekt) | via Playtomic | | ✖ Jari kent hen (30/11): niet koud benaderen |
 | 4 | Pelgrim Padel | Lokeren | Padel | - | | |
 
 ## Scholen en academies (lessen)
@@ -20,17 +22,17 @@ Status: leeg = nog niets · 👍 account al goed (compliment of overslaan) · �
 | # | Zaak | Waar | Wat | Website | Instagram | Status |
 |---|---|---|---|---|---|---|
 | 5 | Clapaja | Sint-Niklaas (Breedstraat 97) | Dansschool sinds 1971, kinderen vanaf 4 jaar | clapaja.be | | |
-| 6 | Eclips Dance-Studio | Beveren, Sint-Niklaas, Temse, Sint-Gillis-Waas | Dansstudio met 4 locaties | eclips-dancestudio.com | | |
+| 6 | Eclips Dance-Studio | Beveren, Sint-Niklaas, Temse, Sint-Gillis-Waas | Dansstudio met 4 locaties | eclips-dancestudio.com | | 📩 ma 30/11 DM (@eclipsdancestudio, 798 volgers, veel reels, weinig bereik) |
 | 7 | Dansschool D.I.O.P. | Lokeren (sporthal Sterrenhof) | Dans van kleuters tot volwassenen, gratis proefles | dansschooldiop.be | | |
-| 8 | The Fighters Academy | Lokeren (Kazernestraat 95) + Sint-Niklaas | Kickboksen, muay thai, jiujitsu, MMA, kids en volwassenen | thefightersacademy.com | | |
+| 8 | The Fighters Academy | Lokeren (Kazernestraat 95) + Sint-Niklaas | Kickboksen, muay thai, jiujitsu, MMA, kids en volwassenen | thefightersacademy.com | | 📩 ma 30/11 DM (feed = alleen gevechten, niets voor beginners) |
 
 ## Abonnementen (fitness, pilates, crossfit)
 
 | # | Zaak | Waar | Wat | Website | Instagram | Status |
 |---|---|---|---|---|---|---|
-| 9 | AKTIV GYM | Sint-Niklaas (Vlyminckshoek 6) | Personal training studio sinds 2012, max. 10 per sessie, vanaf €275/maand | aktivgym.be | | |
+| 9 | AKTIV GYM | Sint-Niklaas (Vlyminckshoek 6) | Personal training studio sinds 2012, max. 10 per sessie, vanaf €275/maand | aktivgym.be | | 📩 ma 30/11 DM (mooie foto's, amper video) |
 | 10 | Fierce Studios | Sint-Niklaas (Heihoekstraat 264) + Lokeren | Reformer pilates, nieuwe studio in Lokeren | fiercestudios.be | | |
-| 11 | Pure Life Studio | Sint-Niklaas (2 locaties) | Pilates, yoga, aerial yoga, barre | purelifestudio.be | | |
+| 11 | Pure Life Studio | Sint-Niklaas (2 locaties) | Pilates, yoga, aerial yoga, barre | purelifestudio.be | | 📩 ma 30/11 mail naar Sofie (geen DM mogelijk) |
 | 12 | CrossFit Lokeren | Lokeren | CrossFit-box (eigenaar Stijn) | crossfit.com | | |
 
 ## Kampen en privélessen
@@ -65,13 +67,13 @@ Ketens (Basic-Fit, JIMS, Snap Fitness) overgeslagen: marketing zit centraal.
 
 | # | Zaak | Waar | Wat | Bron | Instagram (volgers · laatste post · reels?) | Status |
 |---|---|---|---|---|---|---|
-| 16 | SGW Padel | Sint-Gillis-Waas (Reepstraat 208a) + Stekene (Brugstraat 33a) | 5 indoor + 1 outdoor, 2 panoramic in Stekene, cafetaria | Playtomic | | |
+| 16 | SGW Padel | Sint-Gillis-Waas (Reepstraat 208a) + Stekene (Brugstraat 33a) | 5 indoor + 1 outdoor, 2 panoramic in Stekene, cafetaria | Playtomic | | ✖ Jari kent hen (30/11): niet koud benaderen |
 | 17 | Boel Padel | Temse | Padel | Playtomic | | |
-| 18 | Padel Waasland | Temse | Padel | Playtomic | | |
+| 18 | Padel Waasland | Temse | Padel | Playtomic | | 📩 ma 30/11 DM @tcdevallei + filmpje (account stil sinds 2023) |
 | 19 | Padel Company Zele | Zele (Huivelde 74) | Padel (vzw, sinds 2019) | KBO | | |
 | 20 | KAVD Padel | Dendermonde | Padelafdeling atletiekclub | KBO | | |
-| 21 | Fitness & Friends | Zele | Fitness | openingsuren.vlaanderen | | |
-| 22 | Tom's Gym | Zele | Fitness | openingsuren.vlaanderen | | |
+| 21 | Fitness & Friends | Zele | Fitness | openingsuren.vlaanderen | geen Instagram gevonden (30/11) | ✖ overslaan |
+| 22 | Tom's Gym | Zele | Fitness | openingsuren.vlaanderen | geen Instagram gevonden (30/11) | ✖ overslaan |
 | 23 | Easy Fit | Hamme | Fitness | openingsuren.vlaanderen | | |
 | 24 | Fitnessclub Streamline | Hamme | Fitness | openingsuren.vlaanderen | | |
 | 25 | Cross-World | Hamme | Crossfit/functional | openingsuren.vlaanderen | | |
@@ -107,15 +109,15 @@ Overgeslagen: Hammer Padel (Spaans merk), Cross Training Gym Lokeren (stil sinds
 | Prio | Score | Zaak · @account | Gemeente | Volgers | Laatste post | Opvallend (haakje) | Status |
 |---|---|---|---|---|---|---|---|
 | 1 | 4 | Padel 4U2 · @padel4u2 | Gentbrugge | 2.517 | 21/10/2026 | 9 terreinen, beachvolley, Fit4U2-groepslessen, Halloween-tornooi. Jari volgt al | 📩 do 19/11 |
-| 2 | 5 | Padel9000 · @padel9000.gent | Sint-Amandsberg | 225 | 06/03/2026 | 2 jaar bestaan, testdag met Volt, enkel tekstaffiches | 📩 do 19/11 |
+| 2 | 5 | Padel9000 · @padel9000.gent | Sint-Amandsberg | 225 | 06/03/2026 | 2 jaar bestaan, testdag met Volt, enkel tekstaffiches | 📩 do 19/11 · 📩 ma 30/11 voorbeeldfilmpje |
 | 3 | 3 | Aurora Dans en Gym · @aurora_lokeren | Lokeren | 1.638 | 10/11/2026 | Showcase 15/12 in De Wiek (Zele) | ✖ vr 20/11: focus op foto's, fotograaf ligt vast, "wie weet tot een volgende keer". Tip gegeven (reel/carrousel met foto's). Later: Basis |
 | 4 | 4 | body&soul club · @bodysoulgent | Gent | 8.186 | 18/07/2026 | Vrouwencommunity, coach @anna_like_sport, 4 maanden stil, geen link | 📩 do 19/11 |
 | 5 | 3 | Arena Football & Padel · @arena_gent | Gent (Dok-Noord) | 423 | 13/10/2026 | Bubble football, business league, sportsbar, teambuildings | 📩 do 19/11 |
 | 6 | 4 | SportQube · @sportqube_lokeren | Lokeren | 140 | 27/12/2025 | Bootcamp/BBB via app, account op naam Leen Groothaert. Jari volgt al | 📩 do 19/11 |
 | 7 | 3 | Elite Gym · @elitegymlokeren | Lokeren | 114 | 13/09/2026 | Thai/kickboks, coach Ali Elouachikhi, fight nights | later |
-| 8 | 2 | GymMAX Dendermonde · @gymmax_dendermonde | Dendermonde | 1.201 | 31/10/2026 | Bio-link wijst nog naar zomerkamp | later |
+| 8 | 2 | GymMAX Dendermonde · @gymmax_dendermonde | Dendermonde | 1.205 | nov 2026 | Turnvereniging (vzw), zoekt dringend trainers, sponsor Onslow doet visuele communicatie. Geen DM mogelijk | ✖ 30/11: club, geen commerciële zaak (5s) |
 | 9 | 3 | Happy Gym Gent · @happygymgent | Gent | 627 | 25/09/2026 | Ritmische gym, GoFundMe (club) | later |
-| - | 2 | MVP Padel · @mvp.padel | Evergem | 2.524 | 16/11/2026 | 14 terreinen, Mexicano Cup | actief |
+| - | 2 | MVP Padel · @mvp.padel | Evergem | 2.538 | nov 2026 | 14 terreinen, drone-reels, P1000, MVP Masters vanaf 11/12. Sterk, wellicht fotograaf/bureau | warm contact 7/12 (reageerde op DM over reel 17; Buenas-samenwerking gestopt; Jari was op hun event in Knokke). 8/12 (Messenger): "Wij zullen er een paar lanceren" in 2027 → zacht aanbod gedaan (event filmen). Januari: opvolgen welke events |
 | - | 2 | Triatlon & Duatlon Wetteren | Wetteren | 573 | 08/11/2026 | Crossduatlon met LEGO | club |
 | - | 2 | Handbalclub Dendermonde · @hbcdendermonde | Dendermonde | 871 | 19/11/2026 | Matchday-affiches | club, actief |
 | - | 2 | Athletic Club Sint-Niklaas · @ac_sintniklaas | Sint-Niklaas | 207 | 17/11/2026 | Uitslag-graphics | club |

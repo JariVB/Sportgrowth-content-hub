@@ -16,6 +16,8 @@ De `ig-*` skills in `.claude/skills/` komen uit
 - Uitleg voor het team: `instagram/HANDLEIDING.md`.
 - Officieel logo: S / G in een blauwe cirkel (`instagram/beeldbank/logo-sgm-origineel.png`, scherpe versie `logo-sgm-1080.png`). Gebruik dit op eindkaarten en covers.
 - **Contentsysteem** (reeksen, weekritme, opbouw, afsluiter, gratis-analysetraject (DM)): `instagram/CONTENTSYSTEEM.md`. Elke nieuwe post volgt dit systeem.
+- **SGM-skills** (sgm-business, sgm-content-creator, sgm-designer, sgm-strateeg, sgm-webdevelopper): gebruik ze bij elke taak die erbij past (verkoop, posts, beelden, plannen, website). De bijgewerkte versie staat in `skills-sgm/` (herschreven 9/12); lees die als de geladen skill ervan afwijkt. Bij tegenspraak wint `instagram/CONTENTSYSTEEM.md` (recentste beslissingen). Geen bliksemschicht in de huisstijl.
+- Zakelijk e-mailadres: jari@sportgrowthmedia.be.
 
 ## Dagelijkse to-do
 
@@ -67,7 +69,7 @@ Regels voor de planning:
 - **Werkdagen:** hou de lijst rond een uur, tenzij Jari meer tijd meldt. Wil hij een dag niets doen,
   zet dan alleen wat op de gsm kan en die dag moet.
 - **Verkoop (vanaf 30/11, zie `instagram/CONTENTSYSTEEM.md` deel 4):** ma 20u-21u uur verkoop: 10 nieuwe zaken uit `klanten/PROSPECTS-WAASLAND.md`, waarvan 3 met een gratis voorbeeldfilmpje dat Claude de dinsdag ervoor klaarzet. Opvolgen na 3 en 7 dagen. Wo 10u30-12u 2-3 zaken in de buurt binnenlopen, wo-middag analyses en gesprekken. Na elke klant een doorverwijzing vragen. Doel per week: 10 contacten, 3 gesprekken, 1 voorstel. Status bijhouden in de prospectlijst.
-- **Vaste opnamesessie (vanaf 11/11):** elke woensdag 20 min in de studio-opstelling (gsm ±1,5 m, licht van voren, zwarte t-shirt, 4K 30 fps). Jari spreekt 3-4 teksten na elkaar in (elk 3 keer) voor de reels van de volgende week. Claude zet de teksten de dinsdag ervoor in de checklist en monteert alles in de grote studio (`instagram/studio/v2/studio-groot-sgm.png`). Eén studio voor alle reels.
+- **Vaste opnamesessie (vanaf 11/11):** elke woensdag 20 min in de studio-opstelling (gsm ±1,5 m, licht van voren, zwarte t-shirt, 4K 30 fps). Jari spreekt 3-4 teksten na elkaar in (elk 3 keer) voor de reels van de volgende week. Claude zet de teksten de dinsdag ervoor in de checklist en monteert alles in de grote studio (`instagram/studio/v2/studio-groot-sgm-leeg.png`, bureau zonder laptop). Eén studio voor alle reels. Monteer altijd vanuit het 4K-origineel (niet de 720p Beeble-uitvoer), anders oogt het wazig.
 - **Opnames:** voor elke post met eigen beeld komt een shoot-taak (titel begint met "Shoot:") minstens
   2 dagen vóór de postdatum, monteren minstens 1 dag ervoor, en de post de dag ervoor ingepland.
   Groepeer shoots per locatie volgens de shotlist. Lukt die buffer niet, zeg het en stel voor de post
@@ -75,3 +77,11 @@ Regels voor de planning:
 
 Schrijf in het Nederlands (Vlaams), kort en concreet.
 Geen komma vlak voor of na "en" (dus niet "wat, waar, en hoe" of "en, als je wil, …"). Herschrijf de zin als er een tussenzin nodig lijkt.
+
+## Kosten en belastingen
+
+Jari wil alle beroepskosten maximaal inbrengen (eenmanszaak bijberoep, btw-vrijstelling). Overzicht en kalender: `administratie/kostenplan.md`, register: `administratie/kostenregister-2026.md` + Google Sheet "Kostenregister 2026 SGM".
+- Zet in de ochtend-to-do een kostentaak wanneer de kalender in `kostenplan.md` iets vraagt (factuur opzoeken, rittenlijst, jaarafsluiting) en de 1e maandag van elke maand: "facturen vorige maand in Drive + kostenregister + rittenlijst".
+- Meldt Jari een aankoop of wil hij iets kopen: zeg hoe het aftrekbaar is (%), wat hij moet bewaren, en of het nu of volgend jaar beter valt. Vraag nooit om te kopen enkel voor belastingvoordeel.
+- Elke nieuwe factuur: in Drive (2. Kosten) + kostenregister (md én Sheet).
+- Rittenlijst (`administratie/rittenlijst-2026.md` + tab "Rittenlijst" in het Sheet): elke dinsdag automatisch een rit The Padel Point (Gentse Baan 96, Sint-Niklaas), 18,4 km heen en terug, plus elke geplande shoot of klantbezoek (km door Jari).

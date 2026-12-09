@@ -1,7 +1,24 @@
 # Contentsysteem SportGrowth Media
 
-Doel van elke post: een sportclub voelt zich aangesproken, ziet wat SGM voor haar doet, en stuurt een DM.
+Doel van elke post: een sportzaak (zaakvoerder) voelt zich aangesproken, ziet wat SGM voor haar doet, en stuurt een DM.
 Dit systeem herhaalt zich elke 4 weken. Alleen de onderwerpen veranderen, de vorm blijft.
+
+---
+
+## 0. Focus tot 31/1/2027 (test, beslist met Jari 7/12)
+**Sportzaken die leven van leden of boekingen, in het Waasland** (Lokeren, Sint-Niklaas, Beveren, Temse, Zele):
+1. **Eerst:** fitness en personal training, pilates/yoga/dans, vechtsport (boksen, BJJ, kickboks), zwemscholen.
+2. **Daarna:** padelhallen (Jari = trainer, geloofwaardig; grote hallen hebben vaak al iemand).
+**Criterium (Jari 7/12): eigen locatie** (geen les in een schoolsportzaal of gehuurde zaal). Clubs (vzw) worden niet meer actief gezocht; een club met budget (bv. via sponsor) helpen we wel.
+
+- **Waarom:** een lid brengt €50-150/maand op, 1 nieuw lid betaalt de Kickstart terug. Januari = piek nieuwe leden. Bewijs: Michelle (fitness).
+- **Boodschap:** "Meer leden voor je sportzaak, met video's van je echte leden."
+- **Aanbod:** Kickstart €297 (introductieprijs €197 tot 31/1 voor de eerste 3 zaken; 3 reels + 1 carrousel) als instap; pakketten zoals op de website: Basis €199, Groei €399, Pro €649 → na 30 dagen cijfers → maandpakket.
+- **Content:** spreekt zaakvoerders aan ("Heb jij een fitness of studio?"), niet "clubbestuur". Clubvoorbeelden mogen als bewijs van "mensen delen mensen".
+- **Verkoop:** ±60% van Jari's SGM-tijd (warm netwerk, binnenlopen, opvolgen, doorverwijzingen), ±40% content (Claude monteert, schrijft, plant).
+- **Doel:** 3 betalende Kickstart-klanten tegen 31/1. Lukt het: dit is de niche. Lukt het niet: samen kijken naar aanbod, prijs of aanpak.
+- **Geen prijzen op Instagram** (posts, bio, stories): wel waarde en resultaat. Prijs pas in DM/gesprek of op de website. Vastgezette carrousel "Een maand Instagram" (vanaf €399) losgemaakt op 7/12; plaats 1 bij profielupdate 17/12 = case Michelle.
+- Naam, huisstijl, logo, CTA ANALYSE en pakketten blijven. Naamveld profiel ("voor sportclubs" → "voor sportzaken"): beslist Jari.
 
 ---
 
@@ -15,7 +32,7 @@ Dit systeem herhaalt zich elke 4 weken. Alleen de onderwerpen veranderen, de vor
 
 VZW-clubs zijn niet langer de doelgroep van de verkoop (geen budget voor een abonnement). Een algemene clubtip mag nog, maar elke week minstens 2 van de 3 posts spreken uitbaters, academies of kampen aan.
 
-**Vaste regel per week:** 1 post voor zaken met verhuur of abonnement, 1 voor scholen/academies/trainers/kampen, 1 bewijs of aanbod (resultaat, voor/na-coaching, prijs). **De sport wisselt elke week** (padel, fitness, voetbalacademie, zwemschool, dans, vechtsport, klimzaal...); titels in algemene sporttaal waar het kan ("je sportcentrum", "je lessen", "je studio"). Titels in hun taal: geboekte uren, lesreeksen, inschrijvingen, niet "volgers".
+**Vaste regel per week:** 1 post voor zaken met verhuur of abonnement, 1 voor scholen/academies/trainers/kampen, 1 bewijs of aanbod (resultaat, voor/na-coaching; **geen prijzen op Instagram**, prijs in DM, gesprek of op de website, afspraak 7/12). **De sport wisselt elke week** (padel, fitness, voetbalacademie, zwemschool, dans, vechtsport, klimzaal...); titels in algemene sporttaal waar het kan ("je sportcentrum", "je lessen", "je studio"). Titels in hun taal: geboekte uren, lesreeksen, inschrijvingen, niet "volgers".
 Jari's beeld: **padel** (geeft elke dinsdag training, coacht hoorbaar: voor/na-coaching, zie `beeldbank/training-13-10.md`), **tennis**, **voetbal**.
 
 Twee soorten clubs, met een andere pijn:
@@ -131,7 +148,7 @@ Bron: `statistieken.md`. Overslaan bepaalt het bereik: 44% → 3.061 weergaven, 
 - Hookbank: "Je kamp is nog niet vol?" · "Eén keer geproefd. Nooit teruggezien." · "Terrein 3 staat weer leeg." · "Weer een lid dat stopt." · "23u. Jij post nog voor de club." · "Laatste post: de BBQ van juni." · "Niemand weet hoe goed je trainers zijn."
 
 **Groei in bereik en volgers (naast het weekritme):**
-- **Proefreels (Trial Reels):** elke reel met een tweede opening (ander actiebeeld of andere tekst) als proefreel posten. Instagram toont die alleen aan niet-volgers; de beste opening gaat daarna naar de volgers.
+- **Proefreels (Trial Reels):** elke reel met een tweede opening (ander actiebeeld of andere tekst) als proefreel posten. Instagram toont die alleen aan niet-volgers; de beste opening gaat daarna naar de volgers. **Nog niet beschikbaar voor @sportgrowth_media (te weinig volgers, Jari 7/12).** Tot dan: elke dag 1-3 stories + een sterke reel na 3-4 weken opnieuw posten met een nieuwe hook en opening.
 - **Collabs:** een collab-post haalde 2,5x het gemiddelde. Minstens 1 per 2 weken: een club, trainer, merk of sportzaak die mee post.
 - **Laten delen:** elke getagde partner krijgt een kant-en-klaar storybericht om te delen (stories = 20% van de weergaven van de collab).
 - **Volgers oogsten:** op de eindkaart klein in beeld: "Volg voor wekelijkse clubtips". De caption houdt één oproep (DM).
@@ -359,3 +376,6 @@ Na elk trendonderzoek bepaalt Claude per post het soort video, de beelden en het
 - **Kickstart:** Claude levert bestanden + captions, de klant post zelf en nodigt SGM uit als bijdrager. Jari aanvaardt.
 - **Maandpakket:** toegang via Meta Business Suite (geen wachtwoorden), Jari plant de posts in vanaf het account van de klant.
 - Na elke collab: highlight van die klant aanvullen.
+
+## 5u. Vaste CTA met belofte (30/11)
+"Reageer ANALYSE (of stuur het in een DM) en je krijgt binnen 48 uur 3 verbeterpunten voor jullie club." Altijd de concrete belofte erbij. Schaarste in stories/aanbod: "Nog X plaatsen voor een start in januari".

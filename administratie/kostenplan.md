@@ -1,0 +1,59 @@
+# Kostenplan SGM · wat inbrengen en wanneer kopen
+
+Eenmanszaak in bijberoep (start 26/11/2026), btw-vrijstelling kleine ondernemingen, boekhouding zelf.
+Claude houdt dit bij en meldt kosten in de ochtend-to-do (zie CLAUDE.md, "Kosten en belastingen").
+Geen fiscaal advies van een erkend boekhouder: twijfelgevallen (auto, verlies verrekenen, VAPZ) één keer laten bevestigen door Xerius.
+
+## Hoe het werkt (in het kort)
+
+- Je betaalt belasting op **winst = inkomsten − beroepskosten**. Elke kost die echt voor SGM is én met een factuur bewezen is, verlaagt die winst.
+- Door de btw-vrijstelling recupereer je geen btw: de kost is het bedrag **inclusief btw**.
+- Een **verlies** in je bijberoep (meer kosten dan inkomsten) mag je in principe aftrekken van je andere beroepsinkomen (je loon) van hetzelfde jaar. Dat geeft dan een kleinere belasting of een terugbetaling. → laten bevestigen door Xerius.
+- **Niet kopen om belasting te sparen.** €100 kost spaart ongeveer €40 à €50 belasting (je marginaal tarief), je bent de andere €50 à €60 kwijt. Kopen als SGM het nodig heeft, en dan alles correct inbrengen.
+- Wat telt voor een jaar: de **factuurdatum** (en betaling) in dat jaar. Kost op 31/12/2026 = 2026, op 2/1/2027 = 2027.
+
+## Wat je kan inbrengen (zo volledig mogelijk)
+
+| Kost | Aftrekbaar | Hoe | Status |
+|---|---|---|---|
+| Sociale bijdragen zelfstandige (Xerius) | 100% | betaalbewijzen bewaren | vanaf 1e kwartaal |
+| Abonnementen: Claude, Canva, Beeble, CapCut, domein, website | 100% | factuur + bankdetail | ✅ lopend |
+| Materiaal (gimbal, micro, statief, zuignap, lampen, lenzen) | 100% (onder ±€1.000 meteen, duurder: afschrijven op 3-5 jaar) | factuur | ✅ gimbal/micro (iOttie = cadeau, geen kost) |
+| Laptop, gsm (gemengd gebruik) | beroepsdeel (bv. 50%), afschrijven op 3 jaar | factuur + % noteren | nog niet |
+| Gsm-abonnement + internet thuis | beroepsdeel (voorstel 50% gsm, 30% internet) | facturen | vanaf 26/11 |
+| Bureau thuis | 7% van elektriciteit, onroerende voorheffing, woningverzekering, intresten woonlening | jaarafrekeningen | vanaf 26/11 (zie bureau-thuis.md) |
+| Bureau-inrichting (stoel, lamp, scherm, decor studio) | 100% | factuur | nog niet |
+| Verplaatsingen met de auto (shoots, klanten, binnenlopen) | beroepsdeel volgens rittenlijst; % aftrek hangt af van de auto (CO₂) | **rittenlijst** (rittenlijst-2026.md + tab in Sheet) + tank-/onderhoudsfacturen | ✅ gestart 3/12 |
+| Visitekaartjes, drukwerk, flyers | 100% | factuur | ⏳ Vistaprint-factuur |
+| Kledij **met SGM-logo** (merch Anthem) | 100% | factuur | gepland |
+| Gewone kledij | 0% | – | – |
+| Opleiding, boeken, cursussen (marketing, video) | 100% | factuur | – |
+| Advertenties (Meta, Google) | 100% | factuur Meta | later |
+| Bankkosten zakelijke rekening | 100% | rekeninguittreksel | na opening |
+| Verzekering BA beroep | 100% | polis | na eerste klanten |
+| VAPZ (pensioen zelfstandige) | 100% als beroepskost, max. 8,17% van je inkomen | contract | pas zinvol bij hogere winst |
+| Restaurant met klant/prospect | 69% | factuur + met wie | – |
+| Relatiegeschenk (bv. aan klant) | 50% (max. €50 per stuk) | factuur | – |
+| Parking, tol, openbaar vervoer naar klant | 100% (parking/tol met auto: volgt %-regel auto) | ticket | – |
+
+## Kalender
+
+- **December 2026**
+  - Vistaprint-factuur (visitekaartjes) zodra ze er is (5/12: nog geen factuur) → kostenregister.
+  - Rittenlijst starten vanaf 26/11 (shoot Michelle 2/12, Lokeren, Michelle 3/12).
+  - Merch met logo (Anthem AM201 + AM015): als je ze toch in december bestelt, telt het voor 2026.
+  - 11/12: Beeble opzeggen of bewust verlengen.
+  - Gsm- en internetfactuur van december bewaren (beroepsdeel vanaf 26/11).
+  - 28/12: jaarafsluiting 2026: alle facturen in Drive, totaal kosten vs. inkomsten.
+- **Januari 2027**
+  - Elektriciteit/onroerende voorheffing/woonverzekering: jaarbedrag × 7% (deel vanaf 26/11 voor 2026).
+  - Vraag aan Xerius: verlies 2026 verrekenen met loon? Auto-aftrek %? VAPZ zinvol?
+- **Elke maand** (1e maandag): facturen van de vorige maand in Drive + kostenregister, rittenlijst aanvullen.
+- **Vóór grote aankoop** (> €250): Claude checkt of het nu of volgend jaar beter is en hoe je het inbrengt.
+
+## Ideeën voor kosten die SGM echt vooruit helpen (bij nood, niet om belasting)
+
+- Videolamp of softbox voor de studio-opnames (beter beeld zonder Beeble).
+- Tweede microfoon of draadloze set voor interviews met leden.
+- Merch met logo (herkenbaarheid bij shoots).
+- Later: Meta-advertenties voor de gratis analyse, zodra er een klant-case is.

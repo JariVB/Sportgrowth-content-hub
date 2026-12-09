@@ -1,0 +1,166 @@
+{
+ "naam": "michelle-reel2-eerste-les",
+ "dur": 28.5,
+ "segs": [
+  [
+   "IMG_3917",
+   0.8,
+   3.5,
+   1
+  ],
+  [
+   "gevel",
+   0.0,
+   1.2,
+   0.0
+  ],
+  [
+   "IMG_3865",
+   9.3,
+   1.8,
+   0.0
+  ],
+  [
+   "IMG_3872",
+   2.0,
+   1.5,
+   0.0
+  ],
+  [
+   "IMG_3874",
+   4.0,
+   2.0,
+   0.0
+  ],
+  [
+   "IMG_3876",
+   16.0,
+   2.0,
+   0.0
+  ],
+  [
+   "IMG_3891",
+   4.0,
+   2.0,
+   0.0
+  ],
+  [
+   "IMG_3860",
+   8.0,
+   2.0,
+   0.0
+  ],
+  [
+   "DJI_20261202_105511_010_video",
+   18.0,
+   1.0,
+   0.0
+  ],
+  [
+   "DJI_20261202_105539_703_video",
+   15.3,
+   1.0,
+   0.0
+  ],
+  [
+   "IMG_3900",
+   10.0,
+   2.0,
+   0.0
+  ],
+  [
+   "IMG_3861",
+   2.0,
+   2.0,
+   0.0
+  ],
+  [
+   "IMG_3892",
+   8.0,
+   2.0,
+   0.0
+  ],
+  [
+   "IMG_3926",
+   0.9,
+   4.5,
+   1
+  ]
+ ],
+ "title": [
+  0,
+  3.5,
+  "JANUARI",
+  "Je eerste<br>les"
+ ],
+ "chips": [
+  [
+   3.6,
+   8.0,
+   "📍 <i>Welkom bij Michelle</i>"
+  ],
+  [
+   8.0,
+   10.0,
+   "1 · <i>Omkleden</i>"
+  ],
+  [
+   10.0,
+   12.0,
+   "2 · <i>Klaarzetten met Michelle</i>"
+  ],
+  [
+   12.0,
+   14.0,
+   "3 · Jouw training: <i>E-FIT</i>"
+  ],
+  [
+   14.0,
+   16.0,
+   "3 · Jouw training: <i>I Ventri</i>"
+  ],
+  [
+   16.0,
+   18.0,
+   "3 · Jouw training: <i>Wrap</i>"
+  ],
+  [
+   18.0,
+   20.0,
+   "3 · Jouw training: <i>kracht</i>"
+  ],
+  [
+   20.0,
+   24.0,
+   "3 · Jouw training: <i>cardio</i>"
+  ]
+ ],
+ "subs": [
+  [
+   0.2,
+   1.6,
+   "Nieuw in januari?"
+  ],
+  [
+   1.8,
+   3.4,
+   "Zo verloopt je eerste les"
+  ],
+  [
+   24.25,
+   26.2,
+   "Wie neem jij mee in januari?"
+  ],
+  [
+   26.55,
+   28.5,
+   "Tag de persoon hieronder 👇"
+  ]
+ ],
+ "end": {
+  "t": 99,
+  "k": "VANAF JANUARI",
+  "h": "Je eerste<br>les",
+  "dm": "Stuur TEST in een bericht 📩"
+ }
+}

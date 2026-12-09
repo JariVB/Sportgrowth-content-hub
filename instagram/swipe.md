@@ -18,7 +18,30 @@ Werkwijze (vanaf 9/11):
 | @collabclub___ | clubsocials AU, 383 | meest vergelijkbaar met SGM: amateurclubs, reviews-highlight, los eventpakket |
 | @therealbrianmark | social media coach VS, 778K · vaste leermeester (Jari 24/11) | confronterende stelling in de camera, reactiewoord, split-screen-carrousel (2 beelden per slide, zin loopt van boven naar onder: 3.572x gedeeld) |
 | @kallawaymarketing | short-form strateeg (Kallaway), auteur van "Short-Form Storytelling Principles" (basis van onze scriptcheck 5p) · Jari 26/11 | hooks, opbouw van een verhaal in 30-60 s, visuele afwisseling |
+| @socialclips.nl | short-form bureau MKB, NL, 884 | case met cijfer vooraan (4x), klantnamen in bio, highlights Reviews/Virals, teamhumor |
 | @padelmyvibe | padel lifestyle | persoonlijk verhaal, "If I had to build a community for a padel club" |
+
+## Lessen 7/12 (PDF "SGM trendonderzoek 2026-12-07", ±27 profielen)
+1. **Emotionele, herkenbare split-screen-carrousel wint van verkoop:** Brian "My wife told me:" 3.500 likes (5-20x zijn verkoop-carrousels). Zelfde beeld boven en onder, één zin bovenaan. Verkoop-carrousels met reactiewoord halen wel de meeste reacties (361).
+2. **Cijfer als bewijs in frame 0:** Tyler 109K (2,9x) "Why Your Reels Stop at 200 Views" met weergavestickers (520K, 763K) naast een kloon van zichzelf ("High views" vs "Low views"). 2 van zijn 3 toppers = dat vaste twee-personagesformat.
+3. **Eigen benoemde methode:** Kallaway "The Story Diamond" (50,6K, 434x gedeeld): één grafisch model, 4 onderdelen één per één, om de ±2 s een nieuwe scène.
+4. **Rauwe selfievideo met een reeks** (Brian 82,2K, 816x gedeeld) en **seizoensreeks met een lokaal goed doel** ("12 Days of Christmas", 214 reacties, tag-CTA).
+5. **Clubs (Tabel B):** 3 van 7 uitschieters zijn collabs met een lokale partner (Padel Club Melle x Leus Bouwmaterialen 2,9x, TC Duinbergen x Lakeside 2,1x, Merelbeke x Cornet 1,9x) · verhaal met een einde (Kadijk SK "titel in de slotminuut" 2,9x, LSVV penaltyreeks 2,4x) · vrijwilligers en kinderen met naam (VC Leest 2,5x) · één dronebeeld (Padel Club Melle 3,5x).
+6. **Belgische agency @mysueno_sport** (672 volgers) post klantcampagnes gewoon in de eigen feed (126-138K, wellicht betaald) en heeft workshops als aparte highlight.
+**Vergelijking met ons (statistieken.md):** pijn van de club trekt beslissers (56% 35+ bij "3 fouten") → stellingen naar bestuurders blijven de kern. Carrousels bereiken vooral volgers (les 10) → de split-screen is om te overtuigen, de reels om te groeien.
+**Niet overnemen:** nieuwe reactiewoorden (CLUB, CLUBHUIS, GROW), checklist als lokker, lidmaatschap/masterclass, workshops als product (pas na beslissing over het aanbod). Wel: de vorm. CTA blijft "Reageer ANALYSE, binnen 48 uur 3 verbeterpunten".
+**Klantformats:** "12 dagen van de club" (decemberreeks vrijwilligers/trainers/sponsors met naam, collab) · partner-event als collab · jeugd aan het woord + verhaal met een einde.
+
+## Lessen 30/11 (Drive "SGM trendonderzoek 2026-11-30")
+1. **Reactiewoord met een tastbare belofte** wint: Kallaway "AUDIT" 3.151 reacties, Brian "HOOKS" 702, house.of.ag "event" 575 (template). Voor SGM: "Reageer ANALYSE en je krijgt binnen 48 uur 3 verbeterpunten voor jullie club." (geen freebie/template, wel een concrete belofte).
+2. **Case met een cijfer in de eerste zin**: @socialclips.nl (NL) 4x met "Dit is hoe we 1 miljoen views behaalden voor Auto Ventura". Klantnamen in bio + highlight Reviews. → SGM: case Jan Stilten / FLAXX / straks Michelle met het cijfer vooraan.
+3. **Schaarste + seizoensmoment**: "limited spots", "70% uitverkocht". → "Nog 2 plaatsen voor een start in januari".
+4. **Elke klantreel als collab** (Kallaway 186K, Sporting Social Club 26x, 4/6 clubtoppers). Bevestigt 5t.
+5. **Rauw en persoonlijk**: Brian 4,5x met praatvideo uit de auto ("Love the new content style"). SocialClips scoort met teamuitje en weddenschap.
+6. **Beeld (Tyler/Kallaway)**: beweging via een fysiek object in frame 0 (deur gaat open, Tyler stapt naar buiten: 109K, 7,6x). Kallaway: elke ±1 s iets nieuws (cut, tekst, label). Praatvideo opent nooit met een stilstaand gezicht.
+**Clubs:** jeugddebuut HO Kalken 37,5K (26x) · penaltysave Merelbeke 114K via collab met @eersteafdeling_vv · MVP Padel event 306K (43x, collab, "70% uitverkocht") · Padel 4U2 x Garrincha raadwedstrijd 36,9K (13x) · KFC Vrasene coachcitaat-humor 3,3x.
+**Klantformats:** mijlpaal-reel binnen 48u (debuut, 100e match) · partnercollab met actie (raden, tag, deel) · humor met coachcitaat op wedstrijdbeeld.
+Niet overnemen: templates/guides/giveaways als lokker, Black Friday-korting, academy/coaching.
 
 ## Lessen 23/11 · agencies (Drive "SGM trendonderzoek 2026-11-23", 10 agencies + 6 clubs)
 Wij: 101 volgers, mediaan ±580. Ter vergelijking: kleine sportagencies (600-2.000 volgers) zitten op een mediaan van 1.700-7.000.
@@ -58,6 +81,13 @@ Niet overnemen: weggevertjes/templates (Savvy), coaching (Brian, Tyler), eigen a
 ## Gevonden reels (nieuwste bovenaan)
 | Datum | Account | Weergaven (x gemiddelde) | Hook / opening | Formaat | Idee voor SGM |
 |---|---|---|---|---|---|
+| 7/12 | @tylertometich | 109K (2,9x) | "Why Your Reels Stop at 200 Views" | kloon-dialoog + weergavestickers frame 0, ±30 s | "Affiche vs. verhaal" met 2 Jari's |
+| 7/12 | @therealbrianmark | 3.500 likes (carrousel) | "My wife told me:" | split-screen-carrousel, zelfde beeld boven/onder | "Een clubbestuur zei me:" |
+| 7/12 | @therealbrianmark | 82,2K (2,2x), 816x gedeeld | "I'm f**king obsessed with GROK BOT" | rauwe selfie, reeks | vorm voor oprichtersreeks |
+| 7/12 | @kallawaymarketing | 50,6K (1,4x), 434x gedeeld | "The Story Diamond" | grafisch model, 4 onderdelen, elke 2 s nieuwe scène, ±60 s | "Het Clubhuis-model" (4 dingen) |
+| 7/12 | @kadijk_sk | 17,9K (2,9x) | "Kadijk SK B neemt de titel in de slotminuut" | tekstkaart + juichende dug-out, 76 s | klantformat: verhaal met einde |
+| 7/12 | @padelclub_melle | 3.574 (3,5x) | "Indoor action!" | dronebeeld over de banen, trending audio, 23 s | klantformat padel |
+| 7/12 | @vcleest | 5.181 (2,5x) | "Week van de vrijwilliger" | portretten vrijwilligers, 14 s | "12 dagen van de club" |
 | 23/11 | @wvhedw14_1 (voetbal NL, mediaan 2,8K) | 115K (40x) | "Wat een team 🔥 Welk rugnummer heb jij?" | jeugdspelers stellen zich voor (rugnummer-trend), 70 s | CLUBTIP-reel "3 reels met je spelers die altijd werken" + Kickstart-shots |
 | 23/11 | @wvhedw14_1 | 27,5K (10x) | "Florian en Tom testen hun voetbalkennis" | quiz 2 spelers, namen in beeld, 39 s | idem: quiz als vast format voor klanten |
 | 23/11 | @kvv_zelzate (BE, mediaan 19,5K) | 166K (8x) | "Voor Ibo 🙏🤍" | supporters, eerbetoon, 121 s | niet kopiëren (eenmalig emotioneel moment) |
