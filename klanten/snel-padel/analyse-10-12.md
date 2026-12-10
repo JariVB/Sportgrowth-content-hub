@@ -18,3 +18,9 @@ Lead: reageerde ANALYSE via DM op de oprichtersreel (do 10/12 18u36). Deadline 3
 
 ## Volgende stap
 Aanbieden: de volgende editie komen filmen (aftermovie + 2-3 reels) of een gratis voorbeeldreel van hun bestaande beelden. Vragen: "Mag ik jullie analyse anoniem of met naam tonen?"
+
+## Update 10/12 18u50 (screenshots posts)
+- Aftermovie (3 u oud): 34 likes, 3 reposts. Start met donkere, onscherpe feestbeelden, geen tekst in frame 0, padel niet eerst, Engelse caption, geen tags/CTA.
+- Dankjewel-carrousel met echte foto's (NL caption): 65 likes, 4 reacties, 5 reposts, 4 gedeeld = beste post.
+- Teaser-reel speler: 27 likes, 7 gedeeld.
+- Punten aangepast: 1) hoogtepunt eerst in aftermovie, 2) spelers taggen + "Volgende editie? Reageer IK", 3) inschrijven makkelijk (link i.p.v. QR, NL bio met datum).
