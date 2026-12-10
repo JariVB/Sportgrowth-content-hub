@@ -24,3 +24,9 @@ Aanbieden: de volgende editie komen filmen (aftermovie + 2-3 reels) of een grati
 - Dankjewel-carrousel met echte foto's (NL caption): 65 likes, 4 reacties, 5 reposts, 4 gedeeld = beste post.
 - Teaser-reel speler: 27 likes, 7 gedeeld.
 - Punten aangepast: 1) hoogtepunt eerst in aftermovie, 2) spelers taggen + "Volgende editie? Reageer IK", 3) inschrijven makkelijk (link i.p.v. QR, NL bio met datum).
+
+## Update 10/12 19u (schermopname feed + aftermovie, WeTransfer)
+- Aftermovie ±24 s: titel "SNEL Afterwork PADEL" 5 s op stilstaand publiek · rally's van ver (spelers klein) · feest/DJ · drinken · eindkaart Engels "Follow @snelpadel and stay tuned for our next event". Cuts na de intro ±1-2 s (goed).
+- Feed-cijfers: reel speler die drinkt op het veld 64 likes, 52 x gedeeld (meest gedeeld, humor/persoon) · dankjewel-carrousel 65 likes · aftermovie 34 (3 u) · teaser 27/7 gedeeld · affiches 14-28 likes.
+- Conclusie: mensen en humor > affiches (2-4x). Punt 1 wordt: korter intro, hoogtepunt van dichtbij eerst (beste punt + juichen), tekst wat het is, eindkaart NL met wachtlijst-CTA.
+- Voorbeeldreel kan van hun originele beelden (vragen na ja), niet van de schermopname (UI, lagere kwaliteit).
