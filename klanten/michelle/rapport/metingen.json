@@ -224,6 +224,34 @@
         "weergaven_niet_volgers": 2191,
         "bron": "Business Suite, screenshot do 10/12 18u09"
       }
+    },
+    "instagram_account": {
+      "voor_nov_30d": {
+        "periode": "±1/11-30/11 (Business Suite)",
+        "weergaven": 8400,
+        "weergaven_volgers": 8310,
+        "weergaven_niet_volgers": 100,
+        "bereik": 367,
+        "bereik_volgers": 350,
+        "bereik_niet_volgers": 18,
+        "interacties": 44,
+        "stories": 43,
+        "berichten": 7,
+        "top": "foto veld 358, Black Friday 318/316, agenda 275"
+      },
+      "tussenstand_10_12": {
+        "periode": "±1/12-10/12",
+        "weergaven": 4400,
+        "weergaven_volgers": 3216,
+        "weergaven_niet_volgers": 1220,
+        "bereik": 1200,
+        "bereik_volgers": 355,
+        "bereik_niet_volgers": 828,
+        "interacties": 64,
+        "stories": 9,
+        "berichten": 5,
+        "top": "reel 3 (bereik 864)"
+      }
     }
   }
 }
