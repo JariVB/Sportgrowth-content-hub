@@ -76,8 +76,8 @@ files = {
     'embleem-zwart.svg': emblem_svg({k: '#0D1B3E' for k in KLEUR}),
 }
 
-# ---- Rugwoordmerk 200 mm: SPORTGROWTH (wit) + MEDIA (cyaan), beide Rajdhani ----
-W = 200.0
+# ---- Rugwoordmerk 300 mm: SPORTGROWTH (wit) + MEDIA (cyaan), beide Rajdhani ----
+W = 300.0
 top_d, top_w = word_paths('SPORTGROWTH', 0, 0, 30, tracking=1.6)
 scale = W / top_w
 top_d, top_w = word_paths('SPORTGROWTH', 0, 30 * scale, 30 * scale, tracking=1.6 * scale)
