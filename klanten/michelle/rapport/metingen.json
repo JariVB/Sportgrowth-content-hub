@@ -6,25 +6,170 @@
   "periode_voor": "2/11 – 1/12/2026",
   "periode_na": "2/12/2026 – 1/1/2027",
   "account_cijfers": [
-    {"wat": "Weergaven (alles)", "voor": 10365, "na": null},
-    {"wat": "Bereikte accounts", "voor": 353, "na": null},
-    {"wat": "Weergaven op reels", "voor": 3, "na": null},
-    {"wat": "Interacties op reels", "voor": 1, "na": null},
-    {"wat": "Profielbezoeken", "voor": null, "na": null},
-    {"wat": "Volgers (netto erbij)", "voor": -1, "na": null}
+    {
+      "wat": "Weergaven (alles)",
+      "voor": 10365,
+      "na": null
+    },
+    {
+      "wat": "Bereikte accounts",
+      "voor": 353,
+      "na": null
+    },
+    {
+      "wat": "Weergaven op reels",
+      "voor": 3,
+      "na": null
+    },
+    {
+      "wat": "Interacties op reels",
+      "voor": 1,
+      "na": null
+    },
+    {
+      "wat": "Profielbezoeken",
+      "voor": null,
+      "na": null
+    },
+    {
+      "wat": "Volgers (netto erbij)",
+      "voor": -1,
+      "na": null
+    }
   ],
   "posts": [
-    {"naam": "Reel 3 · Cindy en Eva", "datum": "9/12", "collab": true,  "w24": null, "w7": null, "w30": null, "niet_volgers": null, "gedeeld": null, "bewaard": null, "start": null, "noot": "na 1 uur: 574 weergaven, 16 interacties (IG + FB)"},
-    {"naam": "Reel 2 · eerste les",   "datum": "16/12", "collab": false, "w24": null, "w7": null, "w30": null, "niet_volgers": null, "gedeeld": null, "bewaard": null, "start": null, "noot": ""},
-    {"naam": "Carrousel · starten in januari", "datum": "23/12", "collab": false, "w24": null, "w7": null, "w30": null, "niet_volgers": null, "gedeeld": null, "bewaard": null, "start": null, "noot": ""},
-    {"naam": "Reel 1 · nieuw toestel", "datum": "30/12", "collab": true, "w24": null, "w7": null, "w30": null, "niet_volgers": null, "gedeeld": null, "bewaard": null, "start": null, "noot": ""}
+    {
+      "naam": "Reel 3 · Cindy en Eva",
+      "datum": "9/12",
+      "collab": true,
+      "w24": 3751,
+      "w7": null,
+      "w30": null,
+      "niet_volgers": 74,
+      "gedeeld": 7,
+      "bewaard": 1,
+      "start": null,
+      "noot": "24 u: IG 1.310 + FB 2.460 · waarvan ±500 via advertentie (boost €7,42) · organisch 3.186 · 47 reacties · 5 nieuwe volgers (FB) · kijktijd gem. 10 s van 21 s"
+    },
+    {
+      "naam": "Reel 2 · eerste les",
+      "datum": "16/12",
+      "collab": false,
+      "w24": null,
+      "w7": null,
+      "w30": null,
+      "niet_volgers": null,
+      "gedeeld": null,
+      "bewaard": null,
+      "start": null,
+      "noot": ""
+    },
+    {
+      "naam": "Carrousel · starten in januari",
+      "datum": "23/12",
+      "collab": false,
+      "w24": null,
+      "w7": null,
+      "w30": null,
+      "niet_volgers": null,
+      "gedeeld": null,
+      "bewaard": null,
+      "start": null,
+      "noot": ""
+    },
+    {
+      "naam": "Reel 1 · nieuw toestel",
+      "datum": "30/12",
+      "collab": true,
+      "w24": null,
+      "w7": null,
+      "w30": null,
+      "niet_volgers": null,
+      "gedeeld": null,
+      "bewaard": null,
+      "start": null,
+      "noot": ""
+    }
   ],
-  "resultaat": {"start_reacties": null, "berichten": null, "nieuwe_leden": null, "hoe_gevonden": ""},
-  "lessen": ["", "", ""],
+  "resultaat": {
+    "start_reacties": null,
+    "berichten": null,
+    "nieuwe_leden": null,
+    "hoe_gevonden": ""
+  },
+  "lessen": [
+    "",
+    "",
+    ""
+  ],
   "citaat": "",
   "volgende_stap": {
     "pakket": "Basis",
     "wat": "4 posts per maand waarvan 2 reels. Jij filmt met je gsm, ik zeg wat en monteer alles.",
     "prijs": "€199 per maand · eerste maand €99 (Kickstart-voordeel) · maandelijks opzegbaar"
+  },
+  "metingen_detail": {
+    "reel3_24u": {
+      "tijd": "do 10/12 17u51",
+      "totaal": {
+        "weergaven": 3751,
+        "organisch": 3186,
+        "advertentie": 498,
+        "interacties": 57,
+        "reacties": 47,
+        "opmerkingen": 1,
+        "gedeeld": 7,
+        "opgeslagen": 1,
+        "nieuwe_volgers": 5,
+        "volgers": 957,
+        "niet_volgers": 2725
+      },
+      "instagram": {
+        "weergaven": 1310,
+        "bereik": 864,
+        "interacties": 33,
+        "likes": 29,
+        "gedeeld": 3,
+        "opgeslagen": 0,
+        "hookratio": 36.0,
+        "behoud": 60.4,
+        "gem_kijktijd_s": 10,
+        "lengte_s": 21,
+        "volgers": 534,
+        "niet_volgers": 760,
+        "vrouwen": 66.8,
+        "leeftijd": {
+          "18-24": 6.6,
+          "25-34": 38.4,
+          "35-44": 29.9,
+          "45-54": 14.6,
+          "55-64": 8.8,
+          "65+": 1.7
+        }
+      },
+      "facebook": {
+        "weergaven": 2460,
+        "organisch": 1892,
+        "advertentie": 506,
+        "interacties": 24,
+        "reacties": 18,
+        "opmerkingen": 1,
+        "gedeeld": 4,
+        "opgeslagen": 1,
+        "hookratio": 40.2,
+        "behoud": 35.9,
+        "gem_kijktijd_s": 10,
+        "volgers": 423,
+        "niet_volgers": 1975,
+        "nieuwe_volgers": 5,
+        "linkklikken": 9
+      },
+      "advertentie": {
+        "status": "actief, doorlopend (geen einddatum)",
+        "weergaven": 746,
+        "uitgegeven_eur": 7.42,
+        "gestart_door": "Michelle (niet door SGM)"
+      }
+    }
   }
 }
