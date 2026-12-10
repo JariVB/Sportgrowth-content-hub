@@ -30,3 +30,7 @@ Aanbieden: de volgende editie komen filmen (aftermovie + 2-3 reels) of een grati
 - Feed-cijfers: reel speler die drinkt op het veld 64 likes, 52 x gedeeld (meest gedeeld, humor/persoon) · dankjewel-carrousel 65 likes · aftermovie 34 (3 u) · teaser 27/7 gedeeld · affiches 14-28 likes.
 - Conclusie: mensen en humor > affiches (2-4x). Punt 1 wordt: korter intro, hoogtepunt van dichtbij eerst (beste punt + juichen), tekst wat het is, eindkaart NL met wachtlijst-CTA.
 - Voorbeeldreel kan van hun originele beelden (vragen na ja), niet van de schermopname (UI, lagere kwaliteit).
+
+## Doel (antwoord 10/12 18u56)
+"Vooral een veel groter bereik krijgen waardoor we meer spelers en volk kunnen aantrekken voor volgende events en op die manier stelselmatig kunnen groeien."
+→ Punten herschreven op bereik: 1) hoogtepunt eerst (kijktijd), 2) taggen + collab met TC De Vallei en DJ, 3) ook tussen events posten + wachtlijst + link in bio. Versturen vr 11/12 avond + spraakbericht.
