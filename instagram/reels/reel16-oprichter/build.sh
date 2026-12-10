@@ -9,6 +9,8 @@ python3 -c "import json;[print(s[0],s[1],s[2],s[3]) for s in json.load(open('sho
  case $k in
   end) ffmpeg -nostdin -loglevel error -y -f lavfi -i color=c=0x0d1b3e:s=1080x1920:r=30:d=$d -vf format=yuv420p -an -c:v libx264 -crf 16 -preset fast $o;;
   p) ffmpeg -nostdin -loglevel error -y -loop 1 -i $B/$c -vf "scale=2160:3840,zoompan=z='1+0.08*on/$n':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=$n:s=1080x1920:fps=30,setsar=1,format=yuv420p" -frames:v $n -an -c:v libx264 -crf 16 -preset fast $o;;
+  phone2) M=/home/user/Sportgrowth-content-hub/klanten/michelle/reel3-leden/michelle-reel3-leden-schoon.mp4
+   ffmpeg -nostdin -loglevel error -y -ss $ss -i $F/$c.mov -i $M -filter_complex "[0:v]$V,trim=0:$d,setpts=PTS-STARTPTS,gblur=sigma=28,eq=brightness=-0.18:saturation=0.8[bg];[1:v]trim=0:$d,setpts=PTS-STARTPTS,fps=30,scale=-2:1106,crop=556:1106,setsar=1[m];[bg][m]overlay=262:272,format=yuv420p" -t $d -an -c:v libx264 -crf 16 -preset fast $o;;
   blur) ffmpeg -nostdin -loglevel error -y -ss $ss -i $F/$c.mov -t $d -vf "$V,gblur=sigma=28,eq=brightness=-0.18:saturation=0.8" -an -c:v libx264 -crf 16 -preset fast $o;;
   *) ffmpeg -nostdin -loglevel error -y -ss $ss -i $F/$c.mov -t $d -vf "$V" -an -c:v libx264 -crf 16 -preset fast $o;;
  esac

@@ -12,7 +12,7 @@ const SA=img('scherm-affiche.png'),SL=img('scherm-leeg.png');
 const S=JSON.parse(fs.readFileSync(__dirname+'/shots.json'));
 let acc=0;const T=S.map(s=>{const a=acc;acc+=s[3];return a;});const DUR=acc;
 const at=lab=>T[S.findIndex(s=>s[4]===lab)];
-const PH=at('phone'),LG=at('logo'),END=at('eind');
+const PH=at('phone'),LG=at('logo'),END=at('eind'),RS=at('res');
 // ondertitels: [start, einde, tekst met *kernwoord*]  (tijden = stem IMG_4110 min 0,90 s)
 const SUB=[[0.22,1.96,'Ik geef al jaren *padelles*'],[1.96,3.12,'en elke week'],[3.12,4.36,'zie ik *hetzelfde*'],
 [4.46,5.33,'*Volle* velden'],[5.36,6.10,'*lachende* leden'],[6.10,7.70,'en *spannende* tornooien'],
@@ -65,6 +65,8 @@ const html=`<style>@font-face{font-family:Rj;src:url(${f64(F+'/rajdhani-700.woff
 </div></div>
 <div id="hk" class="a"><h1>Waarom een<br><span>padeltrainer</span><br>een contentbureau<br>begon</h1></div>
 <div id="lgp" class="a"><img src="${logo}"><h2>Sport<span>Growth</span><br>Media</h2></div>
+<div id="ph2" class="a" style="left:240px;top:250px;width:600px;height:1150px;border-radius:64px;border:22px solid #0b0b0f;box-shadow:0 30px 90px rgba(0,0,0,.6),0 0 0 4px #2a2f3a"></div>
+<div id="rsl" class="a" style="left:0;right:0;top:1372px;text-align:center;z-index:3"><span style="display:inline-block;background:#00d4ff;color:#0a1226;font:800 34px In;padding:10px 24px;border-radius:12px">RESULTAAT · FITNESS IN LOKEREN</span></div>
 <img id="lg" class="a" src="${logo}">
 <div id="sub" class="a"><span id="st"></span></div>
 <div id="end" class="a"><img src="${logo}"><h1>Benieuwd wat dit<br>voor <span>jouw club</span> kan doen</h1>
@@ -73,7 +75,7 @@ const html=`<style>@font-face{font-family:Rj;src:url(${f64(F+'/rajdhani-700.woff
 const $=id=>document.getElementById(id),cl=x=>Math.max(0,Math.min(1,x)),p=(t,a,b)=>cl((t-a)/(b-a)),eo=x=>1-Math.pow(1-cl(x),3);
 const eb=x=>{x=cl(x);const c1=1.70158,c3=c1+1;return 1+c3*Math.pow(x-1,3)+c1*Math.pow(x-1,2)};
 const show=(id,on,d)=>{$(id).style.display=on?(d||'block'):'none'};
-const REAL=${!!(SA&&SL)},SUB=${JSON.stringify(SUB)},PH=${PH},LG=${LG},END=${END};
+const RS=${RS},REAL=${!!(SA&&SL)},SUB=${JSON.stringify(SUB)},PH=${PH},LG=${LG},END=${END};
 const esc=s=>s.replace(/[&<>]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'})[c]);
 window.render=function(t){
  // hook
@@ -87,10 +89,11 @@ window.render=function(t){
   if(REAL){show('heart',false);const rg=lt>=2.3&&lt<3.2;show('ring',rg);if(rg)$('ring').style.transform='scale('+eb(p(lt,2.3,2.55))+')';$('rl').style.display=lt>=3.2?'block':'none';}}
  // logo
  const lp=t>=LG+0.96&&t<LG+2.3;show('lgp',lp,'flex');if(lp)$('lgp').style.transform='scale('+(0.6+0.4*eb(p(t,LG+0.96,LG+1.3)))+')';
- show('lg',t>=LG+2.3&&t<END);
+ const p2s=t>=RS&&t<END;show('ph2',p2s);show('rsl',p2s);
+ show('lg',t>=LG+2.3&&t<END&&!p2s);
  // ondertitels
  const s=SUB.find(x=>t>=x[0]&&t<x[1]);show('sub',!!s&&t<END);
- if(s){$('st').innerHTML=esc(s[2]).replace(/\\*(.+?)\\*/g,'<i>$1</i>');$('sub').style.top=(ph?1500:1380)+'px';
+ if(s){$('st').innerHTML=esc(s[2]).replace(/\\*(.+?)\\*/g,'<i>$1</i>');const p2=t>=RS&&t<END;$('sub').style.top=(ph||p2?1500:1380)+'px';
   $('sub').style.transform='scale('+(0.92+0.08*eo(p(t,s[0],s[0]+0.12)))+')';}
  // eindkaart
  show('end',t>=END,'flex');
