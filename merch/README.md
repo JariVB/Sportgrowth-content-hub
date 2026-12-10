@@ -1,4 +1,6 @@
 # Merch SportGrowth Media
+
+**Nieuw 10/12:** zuivere vectorbestanden (Rajdhani in contouren, zoals het officiële logo) in `drukklaar/` en `SGM-logo-drukklaar.zip`. Gebruik deze, niet de oude map (die had Arial-letters).
 Overzicht: merch-ontwerp.png (node mockup.js). Opties achterkant: tshirt-achterkant-opties.png.
 
 Bestanden voor de drukker/borduurder:
