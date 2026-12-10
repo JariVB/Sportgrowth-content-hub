@@ -98,9 +98,9 @@
     "hoe_gevonden": ""
   },
   "lessen": [
-    "",
-    "",
-    ""
+    "Echte leden aan het woord scoren: van 3 weergaven op reels in 30 dagen naar ruim 3.000 in één dag, 3 op 4 kijkers volgden je nog niet.",
+    "Delen werkt: 43% van de Instagram-kijkers kwam via stories (jij, SGM, Cindy en Eva). Elke nieuwe video dus meteen in je story.",
+    "Het begin kan sterker: 64% scrolt in de eerste seconden door. Volgende video's starten met beweging of de sterkste zin, niet met iemand die stilstaat."
   ],
   "citaat": "",
   "volgende_stap": {
@@ -169,6 +169,37 @@
         "weergaven": 746,
         "uitgegeven_eur": 7.42,
         "gestart_door": "Michelle (niet door SGM)"
+      },
+      "instagram_app": {
+        "tijd": "do 10/12 17u55",
+        "weergaven_totaal": 3779,
+        "ig": 1312,
+        "fb": 2467,
+        "kijkers_ig": 855,
+        "gem_kijktijd_s": 10,
+        "bronnen": {
+          "verhalen": 42.9,
+          "overzicht": 40.9,
+          "tabblad_reels": 11.1,
+          "profiel": 2.5,
+          "ontdekken": 0.5
+        },
+        "overslaan": 64.0,
+        "delen": 0.3,
+        "vind_ik_leuk": 3.2,
+        "opslaan": 0.0,
+        "opnieuw_plaatsen": 0.1,
+        "opmerkingen": 0.0,
+        "likes_moment": "vooral op het einde (0:21)",
+        "leeftijd": {
+          "13-17": 1.5,
+          "18-24": 6.9,
+          "25-34": 35.9,
+          "35-44": 29.3,
+          "45-54": 15.3,
+          "55-64": 9.4,
+          "65+": 1.8
+        }
       }
     }
   }

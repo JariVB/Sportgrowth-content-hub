@@ -158,3 +158,8 @@ Niet overnemen: geldbeloftes (100k/mo), "DM 100k"-CTA, coachingaanbod.
 - Slide 11: checklist "Sla deze op" (bewaren = sterkste signaal). Slide 12: "Comment start" voor een uitlegvideo (= ons ANALYSE).
 - Minpunt: AI-beelden in het portfolio-kaartje.
 - SGM-versie voorgesteld: "7 gewoontes die nieuwe leden binnenhalen" (ma 28/12), eigen beelden, CTA ANALYSE.
+
+## 10/12 · Les uit reel 3 Michelle (24 u, 3.779 weergaven)
+- 43% van de IG-kijkers via stories, 41% via feed, maar 11% via het tabblad Reels → het algoritme duwde weinig naar niet-volgers op IG.
+- Overslaan 64%: eerste frame = Cindy die stilstaat. Bevestigt de regel "beweging in de eerste seconde". Klantreels voortaan starten met actie of de sterkste zin (bv. "Dankzij haar heb ik de 10 Miles gelopen" als eerste woorden).
+- Likes vooral op het einde → mensen die blijven, vinden het goed. Probleem zit in de eerste 2 s.
