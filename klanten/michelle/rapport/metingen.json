@@ -201,6 +201,29 @@
           "65+": 1.8
         }
       }
+    },
+    "facebook_pagina": {
+      "voor_2_11_tot_1_12": {
+        "weergaven": 62,
+        "interacties": 0,
+        "nieuwe_volgers": 0,
+        "linkklikken": 5,
+        "bron": "Business Suite, screenshot do 10/12 18u08"
+      },
+      "tussenstand_10_12": {
+        "periode": "±1/12-10/12 (te bevestigen)",
+        "weergaven": 2900,
+        "waarvan_advertentie": "±500",
+        "kijkers": 1800,
+        "interacties": 101,
+        "nieuwe_volgers": 4,
+        "linkklikken": 13,
+        "weergaven_3s": 952,
+        "kijktijd": "5 u 11 min",
+        "weergaven_volgers": 663,
+        "weergaven_niet_volgers": 2191,
+        "bron": "Business Suite, screenshot do 10/12 18u09"
+      }
     }
   }
 }
