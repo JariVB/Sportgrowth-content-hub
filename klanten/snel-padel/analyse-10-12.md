@@ -34,3 +34,6 @@ Aanbieden: de volgende editie komen filmen (aftermovie + 2-3 reels) of een grati
 ## Doel (antwoord 10/12 18u56)
 "Vooral een veel groter bereik krijgen waardoor we meer spelers en volk kunnen aantrekken voor volgende events en op die manier stelselmatig kunnen groeien."
 → Punten herschreven op bereik: 1) hoogtepunt eerst (kijktijd), 2) taggen + collab met TC De Vallei en DJ, 3) ook tussen events posten + wachtlijst + link in bio. Versturen vr 11/12 avond + spraakbericht.
+
+## Verstuurd vr 11/12
+✅ Tekstbericht met 3 punten (bereik) + video-analyse (schermopname met stem, ±80 s). Aanbod: gratis voorbeeldreel van hun aftermoviebeelden. Opvolgen: ma 14/12 (1 zin) als geen antwoord; ja → originele video's via WeTransfer vragen.
