@@ -30,7 +30,7 @@ const html=`<style>@font-face{font-family:Rj;src:url(${f64(F+'/rajdhani-700.woff
 #sub i{font-style:normal;color:#3fe0ff}
 #ph{left:240px;top:250px;width:600px;height:1150px;border-radius:64px;background:#0b0b0f;padding:22px;box-shadow:0 30px 90px rgba(0,0,0,.6),0 0 0 4px #2a2f3a}
 #scr{position:relative;width:100%;height:100%;border-radius:46px;overflow:hidden;background:#fff;color:#111;font-family:In}
-#bar{height:96px;display:flex;align-items:center;padding:0 28px;font:800 34px In;border-bottom:1px solid #eee;gap:14px}
+#bar{position:relative;z-index:4;background:#fff;height:96px;display:flex;align-items:center;padding:0 28px;font:800 34px In;border-bottom:1px solid #eee;gap:14px}
 #bar .av{width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,#f58529,#dd2a7b,#8134af)}
 #feed{position:absolute;left:0;right:0;top:96px}
 .post{height:680px;border-bottom:1px solid #eee;position:relative}
@@ -57,9 +57,9 @@ const html=`<style>@font-face{font-family:Rj;src:url(${f64(F+'/rajdhani-700.woff
 #arr{font:700 120px/1 In;color:#3fe0ff}
 </style><div id="c">
 <div id="ph" class="a"><div id="scr">${SA?`<div id="ra" style="position:absolute;inset:0;background:#fff url(${SA}) center top/cover;z-index:5"></div>`:""}${SL?`<div id="rl" style="position:absolute;inset:0;background:#fff url(${SL}) center top/cover;z-index:6;display:none"></div>`:""}<div id="bar"><div class="av"></div>jouwsportclub</div>
- <div id="feed"><div class="post"><div class="img" style="background:#dfe3ea"></div><div class="meta">♥ 4</div></div>
- <div class="post"><div class="img" id="aff"><small>SPORTCLUB</small><b>GROOT<br>TORNOOI</b><span class="d">ZA 14U</span><small>Inschrijven aan de bar</small></div><div class="meta">♥ 7</div></div></div>
- <div id="heart" class="a">♥ 7</div>
+ <div id="feed"><div class="post"><div class="img" style="background:#1f3a2e;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#f4d35e;font-family:Rj;text-align:center"><small style="font:600 30px In;color:#cfe3d6">JOUW SPORTCLUB</small><b style="font:700 96px/0.9 Rj">LEDEN<br>FEEST</b><span style="font:700 40px Rj;background:#f4d35e;color:#1f3a2e;padding:8px 18px;border-radius:8px">ZA 20U</span></div><div class="meta">♥ 4</div></div>
+ <div class="post"><div class="img" id="aff"><small>SPORTCLUB</small><b>GROOT<br>TORNOOI</b><span class="d">ZA 14U</span><small>Inschrijven aan de bar</small></div><div class="meta">♥ 6</div></div></div>
+ <div id="heart" class="a">♥ 6</div>
  <div id="ring" class="a" style="left:4px;top:906px;width:96px;height:72px;border:6px solid #ff3b5c;border-radius:40px;z-index:9;box-shadow:0 0 20px rgba(255,59,92,.6)"></div>
  <div id="empty"><div class="st"><div><b>0</b>berichten</div><div><b>212</b>volgers</div><div><b>180</b>volgend</div></div><div class="g"><div></div><div></div><div></div><div></div><div></div><div></div></div><div class="n">Nog geen berichten</div></div>
 </div></div>
