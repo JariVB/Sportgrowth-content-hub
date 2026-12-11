@@ -70,7 +70,7 @@ Elke post hoort bij één reeks. Vaste namen, zodat volgers ze herkennen. De naa
 
 Plus **CLUBTIP**: korte tip (wat en waarom, nooit het volledige recept), altijd eindigend met "Geen tijd? Wij doen het voor jullie." Hooguit 1 per 2 weken.
 
-**Clubcheck en toestemming:** toon nooit een echte club als slecht voorbeeld zonder hun akkoord. Vraag het bij de gratis analyse ("Mag ik jullie analyse anoniem of met naam tonen?"). Geen akkoord: maak het anoniem (verzonnen naam, logo weg) of gebruik een fictieve club.
+**Clubcheck en toestemming (aangescherpt 11/12, na klacht Hangar Padel):** gebruik nooit beeld, affiches, screenshots of profielen van een echte club of zaak als slecht voorbeeld, ook niet geblurd of "anoniem": hun foto en ontwerp blijven herkenbaar en zijn van hen. Slecht voorbeeld = altijd zelf nagemaakt voor een verzonnen club. Een echte club tonen kan enkel met schriftelijk akkoord (bv. na een gratis analyse: "Mag ik jullie voor/na tonen?"), en dan positief. Goede voorbeelden van andere accounts: vooraf akkoord vragen via DM, @bron in beeld.
 
 ## 4. Het vaste weekritme (vanaf 30/11, vervangt de oude reeksenrotatie)
 Content geeft vertrouwen, verkoop brengt klanten. 3 posts per week (zie 5q), alles vooraf ingepland om 18u00.

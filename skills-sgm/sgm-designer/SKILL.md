@@ -38,6 +38,7 @@ Een merk is herkenbaar in één seconde, of het is niets.
 
 ## Regels
 - **Echte foto's** van de zaak of van Jari, nooit stock of AI-mensen.
+- **Nooit materiaal van andere accounts** (affiches, foto's, screenshots, profielen) in SGM-beelden, ook niet geblurd. Een "slecht voorbeeld" maak je zelf na voor een verzonnen club (bv. "jouwsportclub"). Goede voorbeelden van anderen enkel met hun akkoord en @bron.
 - Foto onder tekst: donkere verloop-overlay (40-60%) op de plek van de tekst, niet over het hele beeld. Schaduw op witte tekst bij lichte achtergronden.
 - Witruimte is luxe. Max. 3-4 elementen per beeld.
 - Contrast maakt hiërarchie: één ding groot, de rest klein.
