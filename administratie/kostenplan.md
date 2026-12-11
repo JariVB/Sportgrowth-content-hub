@@ -42,7 +42,7 @@ Geen fiscaal advies van een erkend boekhouder: twijfelgevallen (auto, verlies ve
   - Vistaprint-factuur (visitekaartjes) zodra ze er is (5/12: nog geen factuur) → kostenregister.
   - Rittenlijst starten vanaf 26/11 (shoot Michelle 2/12, Lokeren, Michelle 3/12).
   - Merch met logo (Anthem AM201 + AM015): als je ze toch in december bestelt, telt het voor 2026.
-  - 11/12: Beeble opzeggen of bewust verlengen.
+  - 11/12: ✅ Beeble opgezegd (uitknippen gebeurt nu zelf met RVM).
   - Gsm- en internetfactuur van december bewaren (beroepsdeel vanaf 26/11).
   - 28/12: jaarafsluiting 2026: alle facturen in Drive, totaal kosten vs. inkomsten.
 - **Januari 2027**

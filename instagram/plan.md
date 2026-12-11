@@ -347,3 +347,4 @@ Bijgestuurd:
 **Vr 11/12 9u19:** ⚠️ Hangar Padel klaagt: hun affiche (geblurd) in de oprichtersreel = zonder toestemming, negatief daglicht. Terecht (onze fout, regel CONTENTSYSTEEM). Actie: reel + stories + hoogtepunt verwijderen, excuses sturen. Nieuwe versie met volledig verzonnen affiche en profiel → opnieuw posten zo 13/12 18u. Hangar: niet meer benaderen. Regel toegevoegd in CLAUDE.md.
 **Vr 11/12 (later):** ✅ reel verwijderd, ✅ excuses naar Hangar (bedoeling niet negatief, geblurd, foto/ontwerp van hen, video verwijderd). Wacht op eventuele reactie; niet verder opvolgen.
 **Vr 11/12 avond:** ✅ Snel Padel: analyse (3 punten) + video-analyse gestuurd, aanbod gratis voorbeeldreel. ✅ FLAXX: bericht kerstmarkt Oostende (tip + gratis reel van hun clips). Rit Padel Point 18,4 km (les gefilmd, IMG_4203).
+**Vr 11/12:** ✅ Beeble opgezegd.
