@@ -9,16 +9,16 @@ const P={
 'banner-profiel-1584x396.png':[1584,396,`<div class="c" style="width:1584px;height:396px;position:relative;overflow:hidden;background:linear-gradient(120deg,#0d1b3e 0%,#13285a 60%,#0d1b3e 100%)">
  <div style="position:absolute;right:0;top:0;width:620px;height:396px;background:url(${foto}) center 40%/cover"></div>
  <div style="position:absolute;right:0;top:0;width:620px;height:396px;background:linear-gradient(90deg,#0d1b3e 0%,#0d1b3e00 45%)"></div>
- <div style="position:absolute;left:440px;top:78px;width:700px">
+ <div style="position:absolute;left:380px;top:78px;width:760px">
   <div style="display:inline-block;background:#00d4ff;color:#0a1226;font:800 18px In;letter-spacing:1px;padding:7px 14px;border-radius:8px">SPORTGROWTH MEDIA</div>
-  <div style="margin-top:14px;font:700 50px/1.02 Rj;color:#fff;text-transform:uppercase;white-space:nowrap">Video's met <span style="color:#3fe0ff">echte mensen</span><br>voor sportzaken en clubs</div>
+  <div style="margin-top:14px;font:700 46px/1.04 Rj;color:#fff;text-transform:uppercase;white-space:nowrap">Video's met <span style="color:#3fe0ff">echte mensen</span><br>voor sportzaken, clubs &amp; merken</div>
   <div style="margin-top:16px;font:600 20px In;color:#b8c8e8">Filmen · monteren · inplannen &nbsp;|&nbsp; sportgrowthmedia.be</div>
  </div>
 </div>`],
 'banner-pagina-1128x191.png':[1128,191,`<div class="c" style="width:1128px;height:191px;position:relative;overflow:hidden;background:linear-gradient(120deg,#0d1b3e,#13285a)">
  <div style="position:absolute;right:0;top:0;width:420px;height:191px;background:url(${foto}) center 40%/cover"></div>
  <div style="position:absolute;right:0;top:0;width:420px;height:191px;background:linear-gradient(90deg,#0d1b3e 0%,#0d1b3e00 50%)"></div>
- <div style="position:absolute;left:260px;top:42px;font:700 40px/1 Rj;color:#fff;text-transform:uppercase">Video's met <span style="color:#3fe0ff">echte mensen</span><br>voor sportzaken en clubs</div>
+ <div style="position:absolute;left:260px;top:44px;font:700 36px/1.02 Rj;color:#fff;text-transform:uppercase">Video's met <span style="color:#3fe0ff">echte mensen</span><br>voor sportzaken, clubs &amp; merken</div>
  <div style="position:absolute;left:260px;top:134px;font:600 16px In;color:#b8c8e8">Lokeren · Waasland · sportgrowthmedia.be</div></div>`],
 'logo-pagina-400.png':[400,400,`<div class="c" style="width:400px;height:400px;background:#0d1b3e;display:flex;align-items:center;justify-content:center"><div style="width:330px;height:330px">${emb}</div></div>`]};
 (async()=>{const b=await chromium.launch();const p=await b.newPage();

@@ -18,7 +18,7 @@ Tik op het potloodje van de achtergrond → `banner-profiel-1584x396.png`.
 Profiel → potloodje naast je naam → Kopregel:
 
 ```
-Video's met echte mensen voor sportzaken en clubs · Oprichter SportGrowth Media · Padeltrainer
+Video's met echte mensen voor sportzaken, clubs & sportmerken · Oprichter SportGrowth Media · Padeltrainer
 ```
 
 Locatie: Lokeren, Oost-Vlaanderen, België.
@@ -32,14 +32,17 @@ Als padeltrainer zie ik het elke week: volle velden, lachende leden, spannende t
 
 Dat vond ik zonde. Daarom begon ik SportGrowth Media.
 
-Ik film wat er écht gebeurt in sportzaken en clubs: echte leden, echte trainers, echte sfeer. Ik monteer er korte video's van en plan ze in. Zo zien mensen hoe het voelt om erbij te horen. Dan krijgen ze zin om zelf te komen.
+Ik film wat er écht gebeurt in sportzaken, clubs en bij sportmerken: echte leden, echte sporters, echte sfeer. Ik monteer er korte video's van en plan ze in. Zo zien mensen hoe het voelt om erbij te horen. Dan krijgen ze zin om zelf te komen.
 
-Resultaat bij een fitness in Lokeren: na één ochtend filmen haalde de eerste video op één dag ruim 3.700 weergaven. De reels de maand ervoor: samen 3.
+Resultaten:
+• Fitness in Lokeren: na één ochtend filmen haalde de eerste video op één dag ruim 3.700 weergaven. De reels de maand ervoor: samen 3.
+• Padelmerk FLAXX: lanceringsvideo op beurs Sports NEXT + collab-reel met spelers, 994 weergaven in 3 dagen en meer vragen via Instagram, ook over sponsoring.
 
 Voor wie:
 • fitness, personal training, pilates en yoga
 • padelhallen, vechtsport, dansscholen, zwemscholen
-• sportmerken en clubs met een verhaal
+• sportmerken die hun product willen tonen bij echte sporters: lanceringen, beurzen, samenwerkingen met clubs en ambassadeurs
+• clubs met een verhaal
 
 Benieuwd wat dit voor jouw zaak kan doen? Stuur me een bericht of kijk op sportgrowthmedia.be.
 
@@ -55,7 +58,7 @@ Ervaring toevoegen (2x):
 - Begin: november 2026 · Locatie: Lokeren
 - Omschrijving:
 ```
-Video's met echte mensen voor sportzaken en clubs: filmen, monteren en inplannen. Kickstart-filmdag en maandpakketten.
+Video's met echte mensen voor sportzaken, clubs en sportmerken: filmen, monteren en inplannen. Kickstart-filmdag, maandpakketten en projecten op maat voor merken (lancering, beurs, collab).
 Werk o.a. voor een fitness in Lokeren en padelmerk FLAXX (lanceringsvideo + collab-reel).
 ```
 
@@ -92,15 +95,15 @@ Op je profiel: **Voor bedrijven** (rechtsboven, desktop) of zoek "Pagina maken" 
 | Grootte | 0-1 werknemers |
 | Type | Eenmanszaak |
 | Logo | `logo-pagina-400.png` |
-| Slogan | Video's met echte mensen voor sportzaken en clubs |
+| Slogan | Video's met echte mensen voor sportzaken, clubs en sportmerken |
 
 Na het aanmaken: **Pagina bewerken** →
 - Omslagfoto: `banner-pagina-1128x191.png`
 - Info / Overzicht:
 ```
-SportGrowth Media maakt video's met echte mensen voor sportzaken en clubs. Geen affiches, wel de sfeer, de trainers en de leden die jouw zaak uniek maken.
+SportGrowth Media maakt video's met echte mensen voor sportzaken, clubs en sportmerken. Geen affiches of productfoto's, wel de sfeer, de sporters en de mensen die jouw zaak of merk uniek maken.
 
-We filmen ter plaatse, monteren korte reels en plannen ze in voor Instagram en Facebook. Zo zien nieuwe mensen hoe het voelt om erbij te horen.
+We filmen ter plaatse (in je zaak, op je club, op een beurs of lancering), monteren korte reels en plannen ze in voor Instagram en Facebook. Voor merken brengen we je product in beeld bij echte sporters, ook samen met clubs en ambassadeurs.
 
 Uit Lokeren, actief in het Waasland en daarbuiten.
 Ondernemingsnummer BE 0787.731.753
