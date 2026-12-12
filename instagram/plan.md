@@ -348,3 +348,5 @@ Bijgestuurd:
 **Vr 11/12 (later):** ✅ reel verwijderd, ✅ excuses naar Hangar (bedoeling niet negatief, geblurd, foto/ontwerp van hen, video verwijderd). Wacht op eventuele reactie; niet verder opvolgen.
 **Vr 11/12 avond:** ✅ Snel Padel: analyse (3 punten) + video-analyse gestuurd, aanbod gratis voorbeeldreel. ✅ FLAXX: bericht kerstmarkt Oostende (tip + gratis reel van hun clips). Rit Padel Point 18,4 km (les gefilmd, IMG_4203).
 **Vr 11/12:** ✅ Beeble opgezegd. ✅ Nieuwe oprichtersreel (verzonnen affiche) ingepland zo 13/12 18u.
+
+**Status za 12/12 (ochtend):** vr: ✅ Snel Padel analyse + video-analyse, ✅ Beeble opgezegd, ✅ FLAXX kerstmarkt-bericht, ✅ oprichtersreel (verzonnen affiche) ingepland zo 13/12 18u, rit Padel Point 18,4 km. Za vroeg: ✅ antwoord Koen (case Michelle + vraag doorverwijzing), ✅ opvolging op maat Fierce, FitFabriek, City Lizard (laatste za 19/12). Open vraag: LinkedIn (persoonlijk profiel + SGM-pagina, teksten + banner door Claude?). Claude: carrousel ma 14/12 + reel di 15/12 maken → Jari plant in op zo 13/12.
