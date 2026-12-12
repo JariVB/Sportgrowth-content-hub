@@ -38,3 +38,8 @@ Aanbieden: de volgende editie komen filmen (aftermovie + 2-3 reels) of een grati
 ## Verstuurd vr 11/12
 ✅ Tekstbericht met 3 punten (bereik) + video-analyse (schermopname met stem, ±80 s). Aanbod: gratis voorbeeldreel van hun aftermoviebeelden. Opvolgen: ma 14/12 (1 zin) als geen antwoord; ja → originele video's via WeTransfer vragen.
 - Video-analyse gestuurd 11/12: 2 min 13 s, transcript gecontroleerd (feedback: korter, sneller een post openen, 'tag'). Bestand niet in git (424 MB).
+
+## Za 12/12 · antwoord
+"Danku voor de tips! We gaan er mee aan de slag!" + ❤️ op het aanbod voorbeeldreel (geen ja of nee).
+Antwoord Jari: bedankt + aanbod blijft open (originele aftermoviebeelden via WeTransfer → gratis reel).
+Opvolgen: wanneer de volgende editie aangekondigd wordt, kijken of ze de tips gebruiken → compliment in DM of reactie. Ten laatste check ma 11/1.
