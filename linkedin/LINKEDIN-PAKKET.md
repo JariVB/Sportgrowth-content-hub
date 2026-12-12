@@ -64,7 +64,7 @@ Werk o.a. voor een fitness in Lokeren en padelmerk FLAXX (lanceringsvideo + coll
 - Begin: [jouw startjaar]
 - Omschrijving:
 ```
-Ik geef al jaren padel- en tennisles aan jeugd en volwassenen. Daar zie ik elke week wat sport met mensen doet, en dat breng ik nu in beeld.
+Ik geef al jaren padel- en tennisles aan jeugd en volwassenen. Daar zie ik elke week wat sport met mensen doet. Dat breng ik nu in beeld.
 ```
 
 ### Stap 5: Uitgelicht (Featured)
