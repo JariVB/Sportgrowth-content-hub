@@ -350,3 +350,5 @@ Bijgestuurd:
 **Vr 11/12:** ✅ Beeble opgezegd. ✅ Nieuwe oprichtersreel (verzonnen affiche) ingepland zo 13/12 18u.
 
 **Status za 12/12 (ochtend):** vr: ✅ Snel Padel analyse + video-analyse, ✅ Beeble opgezegd, ✅ FLAXX kerstmarkt-bericht, ✅ oprichtersreel (verzonnen affiche) ingepland zo 13/12 18u, rit Padel Point 18,4 km. Za vroeg: ✅ antwoord Koen (case Michelle + vraag doorverwijzing), ✅ opvolging op maat Fierce, FitFabriek, City Lizard (laatste za 19/12). Open vraag: LinkedIn (persoonlijk profiel + SGM-pagina, teksten + banner door Claude?). Claude: carrousel ma 14/12 + reel di 15/12 maken → Jari plant in op zo 13/12.
+
+**Za 12/12 (avond):** ✅ LinkedIn-pakket klaar (ook sportmerken). Ma 14/12 is Jari de hele dag vrij: 9u LinkedIn, 10u-12u binnenlopen Lokeren (Radar, P-Padel, Pelgrim, NRG Fitness, Fighters; verschoven van wo 16/12), 13u30-14u30 uur verkoop (5 DM's Zele/Hamme/Sinaai, klanten/uur-verkoop-14-12.md), na 16u Clapaja bellen. Wo 16/12 voormiddag komt vrij.

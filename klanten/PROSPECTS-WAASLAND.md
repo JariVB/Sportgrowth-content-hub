@@ -6,6 +6,8 @@ The Padel Point: geen prospect (5/12, Jari: niet mee samenwerken).
 
 Status: leeg = nog niets · 👍 account al goed (compliment of overslaan) · 📩 eerste bericht (datum) · 🎥 analyse gestuurd · 📞 gesprek · ✅ klant · ✖ geen interesse
 
+**Ma 14/12 overdag:** binnenlopen Lokeren + 5 DM's, zie `klanten/uur-verkoop-14-12.md`.
+
 **Uur verkoop ma 30/11:** 7 contacten (Hangar, TC De Vallei, Padel9000 met filmpje; AKTIV, Fighters, Eclips DM; Pure Life mail). Opvolgen do 3/12 en ma 7/12. Za 5/12: nog niemand van de 7 gereageerd → opvolging naar 6 gestuurd (Pure Life: mail ma 7/12). Laatste bericht aan de 6: ma 7/12 (alleen wie dan nog niet antwoordde). Fighters Academy Lokeren → binnenlopen wo 9/12. Ma 7/12: laatste bericht aan de 6 gestuurd; dossier afgesloten (Pure Life: mail nog open).
 
 ## Verhuur per uur
