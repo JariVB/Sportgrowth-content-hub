@@ -356,3 +356,5 @@ Bijgestuurd:
 **Za 12/12 (avond):** ✅ LinkedIn-pakket klaar (ook sportmerken). Ma 14/12 is Jari de hele dag vrij: 9u LinkedIn, 10u-12u binnenlopen Lokeren (Radar, P-Padel, Pelgrim, NRG Fitness, Fighters; verschoven van wo 16/12), 13u30-14u30 uur verkoop (5 DM's Zele/Hamme/Sinaai, klanten/uur-verkoop-14-12.md), na 16u Clapaja bellen. Wo 16/12 voormiddag komt vrij.
 
 **Status zo 13/12 (ochtend):** za: ✅ opvolgingen, ✅ LinkedIn-pakket (ook sportmerken), ✅ Snel Padel antwoordde ("we gaan er mee aan de slag"). Claude: ✅ carrousel ma 14/12 "Een studio-eigenaar zei me:" (instagram/carrousel-fotograaf, 7 slides, beelden IMG_3552) en ✅ reel di 15/12 "Van 63 clips naar 3 reels" (instagram/reels/reel19-63-clips, 19,5 s, muziek in de app). Vandaag: 18u oprichtersreel online → vastzetten + story + Over mij, carrousel en reel inplannen (18u). Ma 14/12 (hele dag vrij): LinkedIn, binnenlopen, uur verkoop overdag, Clapaja.
+
+**Zo 13/12 avond:** ✅ oprichtersreel online (18u) + stories SGM (3 schermen: reel, padeltrainer, vraagsticker ANALYSE) en privé. Te bevestigen: vastgezet + Over mij, carrousel ma 14/12 en reel di 15/12 ingepland.
