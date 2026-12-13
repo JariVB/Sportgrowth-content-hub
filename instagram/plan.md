@@ -357,4 +357,4 @@ Bijgestuurd:
 
 **Status zo 13/12 (ochtend):** za: ✅ opvolgingen, ✅ LinkedIn-pakket (ook sportmerken), ✅ Snel Padel antwoordde ("we gaan er mee aan de slag"). Claude: ✅ carrousel ma 14/12 "Een studio-eigenaar zei me:" (instagram/carrousel-fotograaf, 7 slides, beelden IMG_3552) en ✅ reel di 15/12 "Van 63 clips naar 3 reels" (instagram/reels/reel19-63-clips, 19,5 s, muziek in de app). Vandaag: 18u oprichtersreel online → vastzetten + story + Over mij, carrousel en reel inplannen (18u). Ma 14/12 (hele dag vrij): LinkedIn, binnenlopen, uur verkoop overdag, Clapaja.
 
-**Zo 13/12 avond:** ✅ oprichtersreel online (18u) + stories SGM (3 schermen: reel, padeltrainer, vraagsticker ANALYSE) en privé. Te bevestigen: vastgezet + Over mij, carrousel ma 14/12 en reel di 15/12 ingepland.
+**Zo 13/12 avond:** ✅ oprichtersreel online (18u) + stories SGM (3 schermen) en privé, ✅ vastgezet + Over mij. Carrousel en reel nog niet ingepland → ma 14/12 8u30.
