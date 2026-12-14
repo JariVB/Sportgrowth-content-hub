@@ -23,7 +23,7 @@ Geen fiscaal advies van een erkend boekhouder: twijfelgevallen (auto, verlies ve
 | Gsm-abonnement + internet thuis | beroepsdeel (voorstel 50% gsm, 30% internet) | facturen | vanaf 26/11 |
 | Bureau thuis | 7% van elektriciteit, onroerende voorheffing, woningverzekering, intresten woonlening | jaarafrekeningen | vanaf 26/11 (zie bureau-thuis.md) |
 | Bureau-inrichting (stoel, lamp, scherm, decor studio) | 100% | factuur | nog niet |
-| Verplaatsingen met de auto (shoots, klanten, binnenlopen) | beroepsdeel volgens rittenlijst; % aftrek hangt af van de auto: plug-in hybride benzine (bouwjaar 2021). Gekocht vóór 1/7/2023 → CO₂-formule 120% − 0,5% × g CO₂/km, min. 50%; brandstof mogelijk apart (te bevestigen door Xerius 17/12) | **rittenlijst** (rittenlijst-2026.md + tab in Sheet) + tank-/onderhoudsfacturen | ✅ gestart 3/12 |
+| Verplaatsingen met de auto (shoots, klanten, binnenlopen) | beroepsdeel volgens rittenlijst; % aftrek hangt af van de auto: plug-in hybride benzine (bouwjaar 2021, **gekocht in 2026**). Wagen + laadkosten: CO₂ ≤ 50 g/km → 120% − 0,5% × CO₂ (max. 100%), 51-75 g/km → max. 75%. **Benzine mogelijk niet aftrekbaar** (te bevestigen door Xerius 17/12). Laadfacturen/thuisladen apart bijhouden | **rittenlijst** (rittenlijst-2026.md + tab in Sheet) + tank-/onderhoudsfacturen | ✅ gestart 3/12 |
 | Visitekaartjes, drukwerk, flyers | 100% | factuur | ⏳ Vistaprint-factuur |
 | Kledij **met SGM-logo** (merch Anthem) | 100% | factuur | gepland |
 | Gewone kledij | 0% | – | – |
