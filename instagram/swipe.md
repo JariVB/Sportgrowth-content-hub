@@ -19,7 +19,21 @@ Werkwijze (vanaf 9/11):
 | @therealbrianmark | social media coach VS, 778K · vaste leermeester (Jari 24/11) | confronterende stelling in de camera, reactiewoord, split-screen-carrousel (2 beelden per slide, zin loopt van boven naar onder: 3.572x gedeeld) |
 | @kallawaymarketing | short-form strateeg (Kallaway), auteur van "Short-Form Storytelling Principles" (basis van onze scriptcheck 5p) · Jari 26/11 | hooks, opbouw van een verhaal in 30-60 s, visuele afwisseling |
 | @socialclips.nl | short-form bureau MKB, NL, 884 | case met cijfer vooraan (4x), klantnamen in bio, highlights Reviews/Virals, teamhumor |
+| @mysueno_sport | Belgisch sportmarketingbureau, 670 | klantcampagnes als collab (139K = 8,5x) |
+| @kiniclub.padel | sportcontent Ibiza, 1.625 | padel lifestyle-tour als collab (87,5K = 14,8x), highlights OUR WORK/COLLABS/BTS |
+| @allstarmedia.uk | agency cheerleading, 1.281 | content óp events als collab met de organisator (21x), "the leading agency for…" in bio |
 | @padelmyvibe | padel lifestyle | persoonlijk verhaal, "If I had to build a community for a padel club" |
+
+## Lessen 14/12 (trendonderzoek 2026-12-14, 31 profielen, geplakt in het gesprek)
+1. **Split-screen-carrousel blijft de bereikmachine:** Brian 8/12 emotioneel vader-zoonverhaal 75.000 likes, 3.066 reposts (niet-volgers). Zijn reels met reactiewoord halen de leads (GAME 94,9K = 4,1x, 983 verstuurd). → Onze split-carrousel (14/12) zit goed; volgende stap: een **persoonlijk/emotioneel verhaal** in die vorm, niet enkel tips.
+2. **Hook alignment (Kallaway, 57,5K, 952 reacties):** tekst in beeld + gesproken eerste zin + beeld zeggen exact hetzelfde. Nieuwe grafiek/b-roll elke 1,5-2 s (±25-30 wissels in 57 s), split en volledig beeld afwisselend. → Opgenomen in de postkaart (STRATEGIE 13, punt 4).
+3. **Kloon "High views vs Low views" (Tyler 112K = 2,1x):** viewbadges ploppen op ±1,7 s tussen de twee figuren. → Exact ons "Affiche vs. verhaal" (ma 21/12): badges 7 likes vs 3.700 op ±1,5 s.
+4. **Kleine sportagencies groeien via collabs met het resultaat:** MySueño (BE) 139K = 8,5x, Kini Club 87,5K = 14,8x, Allstar 40K = 21x, CollabClub 12K = 5,8x, allemaal collab met klant of event. Allstar: "comment if you want your team featured". → Elke klantpost als collab + **resultaat in de caption**; case Michelle do 17/12 als collab.
+5. **Mening tegen een herkenbare fout van de doelgroep** blijft de sterkste vorm in onze markt: Rene "Nederland heeft een tennisprobleem" 21,6K = 5,6x, "stop met ChatGPT-posters" 4,5x. → "Jullie Instagram is geen prikbord" wordt de mening van ma 28/12.
+6. **Bewijs op het profiel:** niche + hard cijfer in de bio (Allstar, Rene, Brian, Tyler) en een "Client Wins/Reviews"-highlight. → Profielupdate do 17/12: bio met het cijfer van Michelle + highlight "Resultaten".
+**Vergelijking met ons (statistieken.md):** filmdag-reel 62,6% overslaan, oprichtersreel 66,1%, ⅔ via stories, <2% Ontdekken. De toppers winnen het in de eerste 2 s (kloon, badges, beweging). Onze titels op een stilstaand beeld doen dat niet.
+**Niet overnemen:** nieuwe reactiewoorden (GAME, GROW, HOOK, GUIDE), Canva/CapCut (Claude maakt het), lidmaatschap/Clubhouse, playbooks als lokker. CTA blijft ANALYSE, maar **in de eerste regel van de caption én in beeld**.
+**Klantformats (nieuw):** humor-POV met lid/medewerker + seizoenshaakje (Padelclub Rotterdam oliebollen 3,4x, 18 s) · portretreeks "de mensen van de club/zaak" (VC Leest 2,5x) · collab-aankondiging met partner, geopend met bovenaanzicht (Melle 2,7x, Duinbergen 2,2x).
 
 ## Lessen 7/12 (PDF "SGM trendonderzoek 2026-12-07", ±27 profielen)
 1. **Emotionele, herkenbare split-screen-carrousel wint van verkoop:** Brian "My wife told me:" 3.500 likes (5-20x zijn verkoop-carrousels). Zelfde beeld boven en onder, één zin bovenaan. Verkoop-carrousels met reactiewoord halen wel de meeste reacties (361).

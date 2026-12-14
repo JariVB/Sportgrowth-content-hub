@@ -45,7 +45,7 @@ Bewijs: een fitness in Lokeren ging van 3 naar 5.000+ weergaven met 1 voormiddag
 |---|---|---|---|
 | **Ma** | MENING | herkenning: "dat zegt mijn bestuur/zaak ook" | split-carrousel of studio-reel (opnamesessie) |
 | **Di** | ACHTER DE SCHERMEN of AANBOD | "zo werkt het, het vraagt weinig van mij" | filmdag, montage, analyse · 1 keer per maand aanbod |
-| **Do** | BEWIJS | "het werkt echt" | klantreel als collab, cijfers, getuigenis |
+| **Do** | BEWIJS | "het werkt echt" | klantreel als collab met het resultaat in de caption, cijfers, getuigenis |
 
 - **De hoek wisselt elke week:** fitness → padel → dans/pilates → vechtsport → zwemschool.
 - **Studio:** elke post een ander standpunt (A centraal, B bureauhoek, C zetelhoek, D dichtbij).
@@ -53,7 +53,7 @@ Bewijs: een fitness in Lokeren ging van 3 naar 5.000+ weergaven met 1 voormiddag
 - **De toets vóór elke post:** "Zou een zaakvoerder hierna denken: die wil ik inhuren?"
 
 ### Caption-formule (altijd)
-1. **Eerste regel** (vóór "meer", max. 125 tekens): de stelling of het cijfer.
+1. **Eerste regel** (vóór "meer", max. 125 tekens): de stelling of het cijfer. Het woord ANALYSE staat ook al in de eerste regels én in beeld (trend 14/12).
 2. **3 à 6 korte regels:** het probleem, de draai en het bewijs met een echt cijfer.
 3. **Eén zin die doorsturen uitlokt:** "Ken je een zaakvoerder die dit moet lezen? Stuur het door 📩"
 4. **CTA:** "👉 Reageer ANALYSE en je krijgt binnen 48 uur 3 verbeterpunten voor jouw zaak."
@@ -67,8 +67,8 @@ Ma: de post delen met een poll · Di: verkoopstory (plaatsen, DM-sticker) · Wo:
 |---|---|---|---|---|
 | 14-20/12 | carrousel "We hebben al een fotograaf" ✅ | reel "63 clips → 3 reels" | case Michelle "3 → 5.000+" (collab) | fitness |
 | 21-27/12 | reel "Affiche vs. verhaal" (twee Jari's) | **AANBOD** carrousel "Zo werkt een start met SGM" | reel "2026 in 20 seconden" | alle sporten |
-| 28/12-3/1 | reel "Een AI-bot monteert, maar filmt niet" | reel "Wat ik in 2027 anders doe" | (wo 30/12) reel 1 Michelle als collab | fitness |
-| 4-10/1 | reel "Januari = nieuwe leden. Wat zien ze op je Instagram?" | padeltraining met 2 gsm's | **AANBOD** "Nog 2 plaatsen voor januari" | padel |
+| 28/12-3/1 | reel "Jullie Instagram is geen prikbord" (mening tegen een fout, vorm Rene Berends 4,5-5,6x) | reel "Wat ik in 2027 anders doe" | (wo 30/12) reel 1 Michelle als collab | fitness |
+| 4-10/1 | reel "Januari = nieuwe leden. Wat zien ze op je Instagram?" (+ extra post: "Een AI-bot monteert, maar filmt niet") | padeltraining met 2 gsm's | **AANBOD** "Nog 2 plaatsen voor januari" | padel |
 | 11-17/1 | split "Mijn leden willen niet in beeld" | live-analyse van een verzonnen sportzaak | getuigenis Michelle (10 s) | dans/pilates |
 | 18-24/1 | reel "Een proefles is geen lid" | filmdag bij nieuwe klant (of studio-alternatief) | 30-dagen-cijfers Michelle | vechtsport |
 | 25-31/1 | split "Wat kost een lege zaal?" | achter de schermen nieuwe klant | **AANBOD** laatste kans Kickstart (deadline 31/1) | zwemschool |
@@ -164,7 +164,7 @@ Jari: **zondag 30 min alles inplannen** via Meta Business Suite (Instagram + Fac
 1. **Rol:** bereik of klanten (en welke soort: mening, achter de schermen, aanbod, bewijs).
 2. **Voor wie:** welke zaakvoerder of welke kijker, welke sport.
 3. **Hoek:** welke gedachte van de kijker (sectie 2) of welk herkenbaar moment.
-4. **Hook in beeld vanaf frame 0** (Kallaway: context + scrollstop + tegendraadse draai), iets nieuws elke 1,5 à 2 s.
+4. **Hook in beeld vanaf frame 0** (Kallaway: context + scrollstop + tegendraadse draai), iets nieuws elke 1,5 à 2 s. **Hook alignment:** tekst in beeld, gesproken eerste zin en beeld zeggen hetzelfde. Geen titel op een stilstaand beeld als opening.
 5. **Bewijs:** een echt cijfer, een echt beeld of een echte klant. Nooit verzonnen resultaten, nooit andermans content.
 6. **Eén boodschap**, geen drie.
 7. **Afsluiter + CTA** (ANALYSE met belofte, of bij bereik: volgen voor meer).

@@ -27,7 +27,7 @@ Rechtencheck: alleen eigen beelden en klanten met akkoord (Michelle ✅, FLAXX/K
 
 ## Opnamesessie wo 23/12 (20 min, studio)
 Teksten voor de week van 28/12 (Claude zet ze di 22/12 in de checklist en de opname-coach):
-1. MENING: "Een AI-bot kan je video monteren. Maar hij staat niet op je club om te filmen." (uit swipe 14/12, Brian Mark)
+1. MENING: "Jullie Instagram is geen prikbord." (vorm Rene Berends, trend 14/12) · reserve: "Een AI-bot kan je video monteren, maar hij staat niet op je club om te filmen."
 2. MENING/AANBOD: "Januari is de maand van de nieuwe leden. Wat zien ze als ze je Instagram openen?"
 3. ACHTER DE SCHERMEN: "Wat ik in 2027 anders doe" (oprichter, kort)
 
