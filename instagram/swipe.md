@@ -163,3 +163,9 @@ Niet overnemen: geldbeloftes (100k/mo), "DM 100k"-CTA, coachingaanbod.
 - 43% van de IG-kijkers via stories, 41% via feed, maar 11% via het tabblad Reels → het algoritme duwde weinig naar niet-volgers op IG.
 - Overslaan 64%: eerste frame = Cindy die stilstaat. Bevestigt de regel "beweging in de eerste seconde". Klantreels voortaan starten met actie of de sterkste zin (bv. "Dankzij haar heb ik de 10 Miles gelopen" als eerste woorden).
 - Likes vooral op het einde → mensen die blijven, vinden het goed. Probleem zit in de eerste 2 s.
+
+## 14/12 · @therealbrianmark · "I built my wife a team of Grok bots in 24 hours" (carrousel 11 slides)
+- 208 likes, 131 reacties (trefwoord "100K"), 46 keer gedeeld na 10 u. Vorm: 2 stills uit een podcastopname per slide, ondertitel onderaan, verhaal in 11 stappen (= onze split-carrousel, zie carrousel-tijdsprobleem).
+- Inhoud: "AI-bots" verpakken eigen ideeën in virale formats en monteren. Claim 500K weergaven in 24 u (niet te controleren, lead magnet).
+- Voor SGM: Jari heeft dit systeem al (Claude: ideeën → format → montage → caption). Geen extra tool nodig.
+- Idee (MENING, split-carrousel met Jari): "Een AI-bot kan je video monteren. Maar hij staat niet op je club om te filmen." → positionering: echte beelden + AI voor de montage. CTA blijft ANALYSE.
