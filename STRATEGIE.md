@@ -107,7 +107,7 @@ Claude vraagt enkel iets als een keuze echt van Jari is (geld, een klant, iets d
 - Een gemiddelde SGM-reel haalt ±500 weergaven na 7 dagen. De beste haalde 3.061, met 44% overslaan in de eerste seconde.
 - Bij 71% overslaan zakt het bereik naar ±700, bij 84% naar ±200.
 - Michelle: van 3 naar 5.182 weergaven met echte leden.
-- Les: **de eerste seconde bepaalt alles**, en wat gedeeld wordt via stories verspreidt zich.
+- Les: **de eerste seconde bepaalt alles**. Wat gedeeld wordt via stories, verspreidt zich verder.
 
 **Accounts die we volgen en ontleden** (`instagram/swipe.md`, wekelijks trendonderzoek):
 - **@therealbrianmark** (777K): split-carrousels, een verhaal over iemand anders, trefwoord in de reacties.
