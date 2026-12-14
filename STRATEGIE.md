@@ -172,3 +172,11 @@ Jari: **zondag 30 min alles inplannen** via Meta Business Suite (Instagram + Fac
 9. **Rechtencheck** (wie staat in beeld, akkoord?).
 10. **Toets:** "Wil ik die inhuren?" of "Wil ik dit delen/bewaren?" Twijfel = niet posten, dan liever 6 sterke posts die week.
 Wat Claude meet: overslaan in de eerste 3 s (doel < 50%), kijktijd, gedeeld, bewaard, profielbezoeken, ANALYSE-aanvragen. Een soort post die 2 keer onder het eigen gemiddelde zit, wordt herwerkt of valt weg.
+
+## 14. Privé-accounts (beslist 14/12)
+Niet meer alles delen op privé. Privé = Jari als persoon; SGM komt er enkel bij mijlpalen.
+- **Max. 1 keer per week** iets van SGM op privé (Instagram-story of Facebook), en enkel: een nieuwe klant, een sterk resultaat (bv. Michelle 5.000+), een mijlpaal (eerste filmdag in een nieuwe sport, 1.000 volgers), de vastgezette oprichtersreel.
+- **Altijd persoonlijk verwoord** ("Trots op…", "Vandaag mocht ik…"), nooit de SGM-caption of ANALYSE-oproep.
+- **Geen TikTok privé** voor SGM.
+- Privé blijft belangrijk als **warm netwerk** (Hormozi): 1 keer per maand een persoonlijke update met de vraag "Ken jij een zaakvoerder die…?" levert doorverwijzingen op.
+- Claude zet in de checklist enkel nog een privé-deeltaak bij zo'n mijlpaal, met een persoonlijke tekst.
