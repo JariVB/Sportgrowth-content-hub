@@ -3,7 +3,7 @@ import sys, cv2, numpy as np
 ST, OUT = sys.argv[1], sys.argv[2]
 bg = cv2.imread('/home/user/Sportgrowth-content-hub/instagram/studio/v2/studio-groot-sgm-leeg.png').astype(np.float32)
 bg = cv2.resize(bg, (1260, 2240))[400:400+675, 90:90+1080]
-order = ['1.0','20.5','4.5','7.0','9.0','25.0','10.0','19.5','13.5','24.0','14.0','3.5','7.5','4.0']
+order = ['1.0','20.5','4.5','7.0','9.0','25.0','10.0','19.5','13.5','24.0','16.0','3.5','7.5','4.0']
 S, Y = 0.62, -195
 for i, t in enumerate(order):
     fg = cv2.imread(f'{ST}/a{t}.png', cv2.IMREAD_UNCHANGED).astype(np.float32)
