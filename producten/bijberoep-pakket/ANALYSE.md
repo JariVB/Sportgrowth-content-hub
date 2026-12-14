@@ -48,7 +48,7 @@ Een Nederlandse versie = een nieuw product met andere wetgeving, een andere boek
 
 ## 5. Bijberoep of ook hoofdberoep?
 **Versie 1: enkel bijberoep.**
-- Duidelijkere doelgroep ("naast je job"), herkenbare boodschap, en jij bent er zelf het levende voorbeeld van.
+- Duidelijkere doelgroep ("naast je job"), herkenbare boodschap. Jij bent er zelf het levende voorbeeld van.
 - Bijberoepers nemen vaker geen boekhouder (te duur voor hun bijverdienste) → hebben het pakket het meest nodig.
 - Hoofdberoepers hebben bijna altijd een boekhouder en complexere situaties (vennootschap, personeel, voorafbetalingen): meer risico.
 **Later (versie 2):** module "overstappen van bijberoep naar hoofdberoep" als upsell.
@@ -68,7 +68,7 @@ Een Nederlandse versie = een nieuw product met andere wetgeving, een andere boek
 ### Positionering
 **"Bijberoep, zonder stress: het systeem van een bijberoeper, nagelezen door een erkend boekhouder."**
 - Niet: "ik ben expert/boekhouder" (mag niet en is niet geloofwaardig).
-- Wel: "ik doe het zelf, ik laat het nakijken, en ik geef je exact mijn systeem."
+- Wel: "ik doe het zelf en laat het nakijken. Jij krijgt exact mijn systeem."
 
 ### Aanbod (waardeladder, Hormozi)
 | Niveau | Wat | Prijs | Doel |
@@ -89,7 +89,7 @@ Een Nederlandse versie = een nieuw product met andere wetgeving, een andere boek
 - **Bewijs:** "nagelezen door [erkend boekhouder]", testers met naam en foto, eigen cijfers ("zo hield ik mijn eerste jaar bij").
 
 ### Sales
-- Verkooppagina met: probleem (angst voor fouten), wat je krijgt (screenshots tools), wie het maakte (Jari, bijberoeper), wie het nakeek, prijs, **geld-terug-garantie 14 dagen** (verlaagt de drempel), FAQ ("vervangt dit een boekhouder?": nee, en dat zeggen we eerlijk).
+- Verkooppagina met: probleem (angst voor fouten), wat je krijgt (screenshots tools), wie het maakte (Jari, bijberoeper), wie het nakeek, prijs, **geld-terug-garantie 14 dagen** (verlaagt de drempel), FAQ ("vervangt dit een boekhouder?": nee, dat zeggen we eerlijk).
 - Betalen via een eenvoudige winkel met automatische levering (bv. Gumroad, Lemon Squeezy of Payhip; kosten en btw-regels voor digitale verkoop nakijken: zie 8).
 
 ## 8. Wettelijke punten voor JOUW verkoop (geen fouten)
