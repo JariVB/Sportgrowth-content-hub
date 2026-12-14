@@ -12,20 +12,23 @@ Geen fiscaal advies van een erkend boekhouder: twijfelgevallen (auto, verlies ve
 - **Niet kopen om belasting te sparen.** €100 kost spaart ongeveer €40 à €50 belasting (je marginaal tarief), je bent de andere €50 à €60 kwijt. Kopen als SGM het nodig heeft, en dan alles correct inbrengen.
 - Wat telt voor een jaar: de **factuurdatum** (en betaling) in dat jaar. Kost op 31/12/2026 = 2026, op 2/1/2027 = 2027.
 
+## Eerst: forfait of werkelijke kosten?
+Forfait = 30% van de brutowinst (max. €6.070 voor 2026), zonder verlies. Werkelijke kosten = alles bewijzen, verlies mogelijk (aftrekbaar van je loon). Voor SGM 2026-2027 (opstart, materiaal, verlies verwacht): **werkelijke kosten**. Bevestigen bij Xerius 17/12. Volledige gids: `producten/bijberoep-pakket/KOSTENGIDS.md`.
+
 ## Wat je kan inbrengen (zo volledig mogelijk)
 
 | Kost | Aftrekbaar | Hoe | Status |
 |---|---|---|---|
 | Sociale bijdragen zelfstandige (Xerius) | 100% | betaalbewijzen bewaren | vanaf 1e kwartaal |
 | Abonnementen: Claude, Canva, Beeble, CapCut, domein, website | 100% | factuur + bankdetail | ✅ lopend |
-| Materiaal (gimbal, micro, statief, zuignap, lampen, lenzen) | 100% (onder ±€1.000 meteen, duurder: afschrijven op 3-5 jaar) | factuur | ✅ gimbal/micro (iOttie = cadeau, geen kost) |
+| Materiaal (gimbal, micro, statief, zuignap, lampen, lenzen) | 100% (duurzaam materiaal afschrijven op 3-5 jaar; grens 'meteen of afschrijven' ⚠️ navragen bij Xerius) | factuur | ✅ gimbal/micro (iOttie = cadeau, geen kost) |
 | Laptop, gsm (gemengd gebruik) | beroepsdeel (bv. 50%), afschrijven op 3 jaar | factuur + % noteren | nog niet |
 | Gsm-abonnement + internet thuis | beroepsdeel (voorstel 50% gsm, 30% internet) | facturen | vanaf 26/11 |
 | Bureau thuis | 7% van elektriciteit, onroerende voorheffing, woningverzekering, intresten woonlening | jaarafrekeningen | vanaf 26/11 (zie bureau-thuis.md) |
 | Bureau-inrichting (stoel, lamp, scherm, decor studio) | 100% | factuur | nog niet |
 | Verplaatsingen met de auto (shoots, klanten, binnenlopen) | beroepsdeel volgens rittenlijst; % aftrek hangt af van de auto: plug-in hybride benzine (bouwjaar 2021, **gekocht in 2026**). Wagen + laadkosten: CO₂ ≤ 50 g/km → 120% − 0,5% × CO₂ (max. 100%), 51-75 g/km → max. 75%. **Benzine mogelijk niet aftrekbaar** (te bevestigen door Xerius 17/12). Laadfacturen/thuisladen apart bijhouden | **rittenlijst** (rittenlijst-2026.md + tab in Sheet) + tank-/onderhoudsfacturen | ✅ gestart 3/12 |
 | Visitekaartjes, drukwerk, flyers | 100% | factuur | ⏳ Vistaprint-factuur |
-| Kledij **met SGM-logo** (merch Anthem) | 100% | factuur | gepland |
+| Kledij **met SGM-logo** (merch Anthem) | ⚠️ 100% als reclame/werkkledij? navragen bij Xerius (gewone kledij met logo is niet eenduidig) | factuur | gepland |
 | Gewone kledij | 0% | – | – |
 | Opleiding, boeken, cursussen (marketing, video) | 100% | factuur | – |
 | Advertenties (Meta, Google) | 100% | factuur Meta | later |
@@ -33,7 +36,7 @@ Geen fiscaal advies van een erkend boekhouder: twijfelgevallen (auto, verlies ve
 | Verzekering BA beroep | 100% | polis | na eerste klanten |
 | VAPZ (pensioen zelfstandige) | 100% als beroepskost, max. 8,17% van je inkomen | contract | pas zinvol bij hogere winst |
 | Restaurant met klant/prospect | 69% | factuur + met wie | – |
-| Relatiegeschenk (bv. aan klant) | 50% (max. €50 per stuk) | factuur | – |
+| Relatiegeschenk (bv. aan klant) | 50% (de €50-grens geldt voor btw, niet voor deze aftrek ⚠️) | factuur | – |
 | Parking, tol, openbaar vervoer naar klant | 100% (parking/tol met auto: volgt %-regel auto) | ticket | – |
 
 ## Kalender
