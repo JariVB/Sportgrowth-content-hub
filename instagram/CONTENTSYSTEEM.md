@@ -306,7 +306,7 @@ Volgende ronde (vanaf 16/11): RESULTAAT #2 (eerste klant of TTV/Westerlo met akk
 
 
 ## 5m. Vaste opnamesessie (11/11)
-Elke woensdag 20 minuten opnemen: 3-4 teksten na elkaar, elk 3 keer, in de vaste opstelling voor de grote SGM-studio. Daarmee worden de reels van de volgende week gemaakt. Altijd dezelfde studio, zodat volgers de plek herkennen. Geen AI-avatar: Jari spreekt altijd zelf.
+Elke woensdag 20 minuten opnemen: 3-4 teksten na elkaar, elk 3 keer, in de vaste opstelling voor de grote SGM-studio. Daarmee worden de reels van de volgende week gemaakt. Altijd dezelfde studio, zodat volgers de plek herkennen. **Afwisseling binnen de studio (14/12):** 4 standpunten (A centraal: neon + prints · B bureauhoek: scherm, latten, lamp · C zetelhoek: zetel, plant, hoodie · D dichtbij: achtergrond onscherp), gemaakt met `instagram/studio/hoeken/hoeken.py`. Wissel per post; in een split-carrousel mag boven en onder een ander standpunt. Seizoensdetail (bv. kerstlichtjes in december) mag, de studio zelf blijft dezelfde. Geen AI-avatar: Jari spreekt altijd zelf.
 
 ## 5n. Studio-reels en lessen 12-17/11
 - **Studio:** één vaste studio (`studio/v2/studio-groot-sgm.png`) via Beeble SwitchX, 720p, max. 360 frames per render → in delen, **zelfde seed** voor elk deel. Prompt met "neutral skin tones". Altijd **AI-label aan**.
