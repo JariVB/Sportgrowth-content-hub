@@ -360,3 +360,5 @@ Bijgestuurd:
 **Zo 13/12 avond:** ✅ oprichtersreel online (18u) + stories SGM (3 schermen) en privé, ✅ vastgezet + Over mij. Carrousel en reel nog niet ingepland → ma 14/12 8u30.
 
 **Status ma 14/12 (ochtend):** zo: ✅ oprichtersreel online 18u, stories SGM (3) + privé, vastgezet + Over mij. Carrousel en reel nog in te plannen (vandaag 8u30). Vandaag (hele dag vrij): inplannen, LinkedIn, binnenlopen Lokeren 10u-12u, uur verkoop 13u30, kosten november, Clapaja na 16u, 18u carrousel + story, 18u statistieken oprichtersreel. Di 15/12: 18u reel 63 clips + story, padelshoot 2 gsm's op de training; Claude: weekplan 21-27/12 + teksten opnamesessie wo.
+
+**Ma 14/12 middag:** ✅ carrousel "Een zaakvoerder zei me laatst:" (split, studio standpunt A) ingepland 18u. Nieuw: 4 studiostandpunten (instagram/studio/hoeken). Trendonderzoek 14/12 niet binnengekomen.
