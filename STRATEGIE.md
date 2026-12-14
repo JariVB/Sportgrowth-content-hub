@@ -150,3 +150,14 @@ Daarom werken we met twee motoren:
 ## 12. Beslissingen 14/12
 - **Bereikvideo's op het SGM-account** (Jari). Elke bereikvideo eindigt met "🎬 gefilmd door SportGrowth Media", zodat ze ook het werk tonen. Start: week van 4/1 (padeltraining di), 2 per week.
 - **Platformen (voorstel Claude, tenzij Jari anders beslist):** Instagram (basis) + Facebook (automatisch via Meta Business Suite) + TikTok (grootste bereik voor nieuwe accounts) + LinkedIn (enkel klantenposts: mening, bewijs, aanbod; daar zitten de zaakvoerders). YouTube Shorts later (vanaf februari). Claude levert per post de captions per platform.
+
+## 13. Volume: van langzame naar snelle groei (beslist 14/12)
+Fast growth = veel meer posts, vooral door hergebruik en testen, niet door meer filmen.
+| Periode | Instagram per week | Hoe |
+|---|---|---|
+| tot 3/1 | 3 posts + dagelijks stories | zoals gepland |
+| **vanaf 4/1** | **7 posts (1 per dag) + 5-7 trial reels** | 3 klantenposts + 2 bereikvideo's + 2 hergebruik (carrouselversie van een reel, of reel van een carrousel) · trial reels: 2e en 3e opening van dezelfde reel, enkel voor niet-volgers |
+| vanaf februari | 2 per dag (als de cijfers van januari stijgen) | meer trial reels, elke filmdag in 5 delen |
+Grondstof: dinsdagtraining (padel), woensdagsessie met **6-8 teksten** (nu 3-4), filmdagen bij klanten. Claude maakt alle versies.
+Jari: **zondag 30 min alles inplannen** via Meta Business Suite (Instagram + Facebook) en TikTok.
+Grens: elke post blijft de toets halen ("die wil ik inhuren" of "dit wil ik delen"). Liever 1 sterke post dan 3 zwakke.
