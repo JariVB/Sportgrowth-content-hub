@@ -101,3 +101,48 @@ Een week met een nieuwe klant: zijn reel wordt het bewijs van die week, de rest 
 | **Nieuwe klant** | shotlist, opname-coach, montage, captions, rapport | filmen, versturen |
 
 Claude vraagt enkel iets als een keuze echt van Jari is (geld, een klant, iets dat publiek gaat met andermans beeld). Al de rest beslist Claude volgens deze strategie.
+
+## 10. Waarop deze strategie gebaseerd is
+**Eigen cijfers** (`instagram/statistieken.md`):
+- Een gemiddelde SGM-reel haalt ±500 weergaven na 7 dagen. De beste haalde 3.061, met 44% overslaan in de eerste seconde.
+- Bij 71% overslaan zakt het bereik naar ±700, bij 84% naar ±200.
+- Michelle: van 3 naar 5.182 weergaven met echte leden.
+- Les: **de eerste seconde bepaalt alles**, en wat gedeeld wordt via stories verspreidt zich.
+
+**Accounts die we volgen en ontleden** (`instagram/swipe.md`, wekelijks trendonderzoek):
+- **@therealbrianmark** (777K): split-carrousels, een verhaal over iemand anders, trefwoord in de reacties.
+- **@tylertometich:** een onverwacht openingsbeeld, kloon-effect, cijfer als sticker in de eerste seconde.
+- **Kallaway:** de hook in 3 delen (context, de scroll stoppen, de tegendraadse draai) en verhaal met "maar / dus" in plaats van "en dan".
+- **@house.of.ag, @shotby.rene, @savvysportscommunications, @hidde_berg:** agencies en sportcommunicatie, met bewijs- en achter-de-schermenformats.
+
+**Wie groot werd en wat we van hen overnemen:**
+| Wie | Kern | Wat SGM ermee doet |
+|---|---|---|
+| **Alex Hormozi** ($100M Leads, $100M Offers) | De "Core Four": warm netwerk, koude benadering, content, advertenties. Geef gratis waarde tot ze vragen om te kopen. Volume wint: de "Rule of 100", 100 acties per dag. Een aanbod dat "dom zou zijn om te weigeren". | ANALYSE = gratis waarde. Uur verkoop + binnenlopen = koude benadering. Kickstart met resultaat na 30 dagen. Later advertenties (zie 11). |
+| **Gary Vaynerchuk** | "Document, don't create." 1 groot stuk → 30 kleine stukken. Op elk platform posten. "Jab, jab, jab, right hook": eerst geven, dan vragen. | Elke filmdag = 1 klantreel + 1 achter-de-schermenreel + carrousel + 5 stories. Elke video ook naar TikTok, YouTube Shorts en Facebook. |
+| **MrBeast** | Klikken (verpakking) × blijven kijken (retentie). Elke seconde moet het waard zijn om te blijven. Test veel versies van de verpakking. | Elke reel: hook in beeld vanaf frame 0, iets nieuws elke 1,5 s. Van elke reel 2 covers of openingen testen (trial reels). |
+| **Iman Gadzhi** (bureaus voor social media) | Kies een niche. Toon resultaten, geen diensten. Koude benadering in volume, met een voorbeeld vooraf. | Sportzaken met eigen locatie. Case Michelle vooraan. Gratis voorbeeldfilmpje bij 3 van de 10 contacten. |
+| **Justin Welsh / Dan Koe** | Persoonlijk merk boven bedrijfsmerk: mensen volgen mensen. Elke dag op dezelfde manier posten, met één duidelijk onderwerp. | Jari in beeld als gezicht van SGM (studio, filmdag), altijd hetzelfde onderwerp: meer leden via video. |
+
+## 11. Van 500 naar 100.000 weergaven: de groeimotor
+Eerlijk: **100.000 weergaven komen niet van zaakvoerders.** Er zijn maar een paar duizend sportzaken in Vlaanderen.
+Grote aantallen haal je met onderwerpen die **iedereen** boeien. Klanten haal je met onderwerpen die **zaakvoerders** boeien.
+Daarom werken we met twee motoren:
+
+| Motor | Doel | Inhoud | Hoe vaak |
+|---|---|---|---|
+| **1. Bereik** | 10K-1M weergaven, bekendheid, gezag ("die kerel van die virale padelvideo's") | sport die iedereen herkent: padelmomenten op de training (rally's, fouten, "zo reageer je op…"), achter de schermen van een filmdag, voor/na-montages, het verhaal van Jari | 2 per week |
+| **2. Klanten** | ANALYSE-aanvragen, gesprekken, Kickstart | mening, bewijs en aanbod voor zaakvoerders (ma/di/do hierboven) | 3 per week |
+
+**De 7 hefbomen voor groei** (in volgorde van impact):
+1. **De eerste seconde:** overslaan onder 50% brengen. Elke reel opent met beweging, een cijfer of een onverwacht beeld. Claude meet het per reel en past het aan.
+2. **Volume:** van 3 naar 5 posts per week (3 klanten + 2 bereik). Zonder extra werk voor Jari: de padelbeelden komen van de dinsdagtraining, Claude monteert.
+3. **Overal posten:** elke reel ook op TikTok, YouTube Shorts en Facebook. Dat geeft 4 kansen op een virale post met hetzelfde werk.
+4. **Collabs:** elke klantpost als collab, zodat het publiek van de klant meekijkt. Plus padelclubs en spelers taggen in de bereikvideo's.
+5. **Trial reels** (Instagram toont ze eerst enkel aan niet-volgers): 2 openingen testen, de winnaar blijft.
+6. **Reeksen met een vaste naam**, zodat mensen terugkomen. Bv. "Filmdag #3", "Wat zie jij fout?" (padel), "Affiche vs. verhaal".
+7. **Advertenties (vanaf 2 betalende klanten):** €5 à €10 per dag achter de beste bewijsreel, gericht op zaakvoerders binnen 30 km (Hormozi's 4e kanaal).
+
+**Doelen:**
+- **Tegen 31/1:** gemiddelde reel 2.000 weergaven, 1 reel boven 10.000, 3 klanten.
+- **Tegen 30/4:** gemiddeld 5.000, 1 reel boven 100.000, 6 klanten.
