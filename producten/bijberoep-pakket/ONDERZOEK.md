@@ -51,3 +51,8 @@ Status: ✅ officieel bevestigd · 🟡 enkel secundaire bron (boekhoudsites, so
 
 ## Belangrijk voor Jari zelf
 De rittenlijst gaat uit van aftrekbare autokosten. Als zijn wagen fossiel is en gekocht na 1/7/2023, is dat vanaf 2026 mogelijk 0%. Navragen bij Xerius (vraag 3).
+
+### Update 14/12 · Jari's wagen: plug-in hybride benzine, bouwjaar 2021
+- Bepalend is de **aankoopdatum door Jari** (niet het bouwjaar). Vóór 1/7/2023 gekocht: CO₂-formule 120% − (0,5% × g CO₂/km), minimum 50% (🟡 liantis.be, denp.be, lizy.be).
+- Onduidelijk (⚠️): brandstofkosten bij een PHEV gekocht vóór 1/7/2023 (zelfde % als andere kosten of max. 50%?) en de regel voor "valse hybrides" (kleine batterij). Navragen bij Xerius.
+- Nodig van Jari: aankoopdatum, CO₂-uitstoot (inschrijvingsbewijs, vak V.7), batterijcapaciteit (kWh), op wiens naam.
