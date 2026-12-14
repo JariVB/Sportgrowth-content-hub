@@ -8,7 +8,7 @@ Status: ✅ officieel bevestigd · 🟡 enkel secundaire bron (boekhoudsites, so
 |---|---|---|---|
 | Drempel 2026 | €1.922,16 netto belastbaar beroepsinkomen; daaronder geen bijdragen | 🟡 (bijdragentabel 2026 FOD Sociale Zekerheid te lezen) | socialsecurity.belgium.be bijdragennota 2026 · carbofisc.be · deboekhouding.be |
 | Boven de drempel | 20,5%, voorlopige minimum ±€98,51/kwartaal (excl. beheerskosten) | 🟡 | carbofisc.be · decisio.be |
-| Drempel vanaf 2027 | stijgt met €1.000 per jaar tot €30.000 in 2031 (dus ±€2.922 in 2027?) | ⚠️ te bevestigen, bedrag 2027 nog niet officieel gezien | unizo.be |
+| Drempel vanaf 2027 | "+€1.000 per jaar" enkel in 1 secundaire bron, **niet bevestigd** (geen wettekst/RSVZ gevonden, 14/12) → NIET gebruiken | ⚠️ | unizo.be |
 | Voorwaarde bijberoep | minstens halftijds werknemer/ambtenaar | 🟡 | unizo.be |
 
 ## 2. Btw
