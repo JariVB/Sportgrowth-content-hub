@@ -15,6 +15,7 @@ De `ig-*` skills in `.claude/skills/` komen uit
   tekens, lengte en hashtags betrouwbaar; beoordeel de rest zelf.
 - Uitleg voor het team: `instagram/HANDLEIDING.md`.
 - Officieel logo: S / G in een blauwe cirkel (`instagram/beeldbank/logo-sgm-origineel.png`, scherpe versie `logo-sgm-1080.png`). Gebruik dit op eindkaarten en covers.
+- **Strategie (kompas, 14/12):** `STRATEGIE.md`: doel tot 31/1, doelgroep, boodschap, klantenweg, weekritme, caption-formule, kalender tot 31/1 en de **autopiloot** (wat Claude elke dag/week zelf doet zonder dat Jari het vraagt). Volg die autopiloot in de ochtendroutine: op do staan alle posts van volgende week klaar (bestanden, covers, captions, stories), di de opnamesessie, ma de cijfers en de verkooplijst. Vraag Jari enkel iets als de keuze echt van hem is.
 - **Contentsysteem** (reeksen, weekritme, opbouw, afsluiter, gratis-analysetraject (DM)): `instagram/CONTENTSYSTEEM.md`. Elke nieuwe post volgt dit systeem.
 - **SGM-skills** (sgm-business, sgm-content-creator, sgm-designer, sgm-strateeg, sgm-webdevelopper): gebruik ze bij elke taak die erbij past (verkoop, posts, beelden, plannen, website). De bijgewerkte versie staat in `skills-sgm/` (herschreven 9/12); lees die als de geladen skill ervan afwijkt. Bij tegenspraak wint `instagram/CONTENTSYSTEEM.md` (recentste beslissingen). Geen bliksemschicht in de huisstijl.
 - Zakelijk e-mailadres: jari@sportgrowthmedia.be.
