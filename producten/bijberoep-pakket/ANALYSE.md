@@ -131,3 +131,12 @@ De eerder genoemde "drempel bijberoep +€1.000 per jaar vanaf 2027" is **niet b
 - Kosten boekhouder: https://www.companeo.be/nl_BE/boekhouding/gids/kosten-boekhouder
 - Nederland: https://www.kvk.nl/starten/de-magische-1225-uur-alles-over-het-urencriterium/ · https://www.freelance.nl/community/zelfstandigenaftrek · https://www.freelance.nl/community/zzp-2026
 - Sociale bijdragen bijberoep: https://www.liantis.be/nl/zelfstandig-worden/sociale-bijdragen/bijberoep · https://dexxter.be/blog/hoeveel-mag-je-verdienen-als-zelfstandige-in-bijberoep/
+
+## 11. Bijsturing 14/12: zonder gezicht (keuze Jari)
+Kan, met een eigen merk in plaats van een persoon. Wat verandert:
+- **Merk:** eigen naam + logo (bv. "Bijberoep in orde"), zelfde handelsnaam-principe onder je ondernemingsnummer.
+- **Content (Claude maakt alles, Jari filmt niets):** tekst-in-beeld-reels met beweging (cijfers, vragen, "fout vs goed"), schermopnames van de tools (rekenblad dat zichzelf invult), split-carrousels met tekst, korte geanimeerde uitleg. Geluid: trending muziek of een eigen stem zonder gezicht (optioneel). Geen AI-avatar of nepgezicht.
+- **Vertrouwen zonder gezicht:** "nagelezen door [erkend boekhouder]" met naam, echte testers en reviews, bronnen in elke post, duidelijke bedrijfsgegevens.
+- **Kanalen:** Google (blogartikels + gratis calculator, zoals de concurrenten, maar beter) weegt zwaarder; Instagram/TikTok als tweede kanaal; Pinterest optioneel.
+- **Wettelijk:** een webshop moet de verkoper identificeren (naam, adres, ondernemingsnummer, e-mail; Wetboek van economisch recht). Je naam staat dus op de verkooppagina, je gezicht niet. ❓ exacte vermeldingen nakijken (FOD Economie).
+- **Nadeel:** zonder gezicht groei je trager op sociale media (minder vertrouwen, minder delen). Compenseren met kwaliteit, bewijs en SEO.
