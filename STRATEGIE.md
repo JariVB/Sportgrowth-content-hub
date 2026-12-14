@@ -180,3 +180,4 @@ Niet meer alles delen op privé. Privé = Jari als persoon; SGM komt er enkel bi
 - **Geen TikTok privé** voor SGM.
 - Privé blijft belangrijk als **warm netwerk** (Hormozi): 1 keer per maand een persoonlijke update met de vraag "Ken jij een zaakvoerder die…?" levert doorverwijzingen op.
 - Claude zet in de checklist enkel nog een privé-deeltaak bij zo'n mijlpaal, met een persoonlijke tekst.
+- **Test vanaf 4/1 (2 weken), beslist 14/12:** privé enkel de sterkste post 1x/week. Claude vergelijkt weergaven van niet-volgers, profielbezoeken en ANALYSE-aanvragen met de weken ervoor. Dalen enkel de totale weergaven: zo houden. Zakken de aanvragen mee: weer vaker privé delen. Tot 3/1 deelt Jari zoals nu.
