@@ -21,6 +21,9 @@ De `ig-*` skills in `.claude/skills/` komen uit
 - Zakelijk e-mailadres: jari@sportgrowthmedia.be.
 - **Nooit content van andere accounts** (affiches, screenshots, profielen) in SGM-posts als slecht voorbeeld, ook niet geblurd, tenzij met hun schriftelijk akkoord. Gebruik een zelfgemaakt voorbeeld van een verzonnen club. (11/12: klacht Hangar Padel over hun affiche in de oprichtersreel.)
 
+## Bijberoep-pakket (tweede product, 14/12)
+Startpakket voor zelfstandigen in bijberoep (België), apart van SGM, Jari met gezicht in beeld. Map `producten/bijberoep-pakket/` (ANALYSE, ONDERZOEK, KOSTENGIDS, KWALITEIT). **Foutenprotocol in KWALITEIT.md is verplicht:** enkel feiten met officiële bron (✅), nagelezen door een erkend boekhouder, nooit "boekhouder/expert" zeggen, nooit persoonlijk advies. Nooit mengen met SGM-content of -klanten. SGM-verkoop gaat altijd voor.
+
 ## Dagelijkse to-do
 
 Jari stuurt elke ochtend een bericht zoals "Goeiemorgen, vandaag zijn we {dag datum}, wat staat er op de agenda?".
