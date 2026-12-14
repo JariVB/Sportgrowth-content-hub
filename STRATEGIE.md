@@ -156,8 +156,19 @@ Fast growth = veel meer posts, vooral door hergebruik en testen, niet door meer 
 | Periode | Instagram per week | Hoe |
 |---|---|---|
 | tot 3/1 | 3 posts + dagelijks stories | zoals gepland |
-| **vanaf 4/1** | **7 posts (1 per dag) + 5-7 trial reels** | 3 klantenposts + 2 bereikvideo's + 2 hergebruik (carrouselversie van een reel, of reel van een carrousel) · trial reels: 2e en 3e opening van dezelfde reel, enkel voor niet-volgers |
-| vanaf februari | 2 per dag (als de cijfers van januari stijgen) | meer trial reels, elke filmdag in 5 delen |
+| **vanaf 4/1** | **7 posts (1 per dag)** | 3 klantenposts + 2 bereikvideo's + 2 hergebruik (carrouselversie van een reel, of reel van een carrousel) · trial reels kunnen nog niet (te weinig volgers): **TikTok is ons testplatform**, daar gaan de 2e en 3e opening, de winnaar komt later terug op Instagram |
+| vanaf februari | 2 per dag, **enkel als de kwaliteit en de cijfers van januari het toelaten** | trial reels zodra Instagram ze toelaat, elke filmdag in 5 delen |
 Grondstof: dinsdagtraining (padel), woensdagsessie met **6-8 teksten** (nu 3-4), filmdagen bij klanten. Claude maakt alle versies.
 Jari: **zondag 30 min alles inplannen** via Meta Business Suite (Instagram + Facebook) en TikTok.
-Grens: elke post blijft de toets halen ("die wil ik inhuren" of "dit wil ik delen"). Liever 1 sterke post dan 3 zwakke.
+**Kwaliteit eerst (Jari 14/12): meer mag alleen als elke post even sterk is.** Elke post krijgt een postkaart, Claude stuurt niets door dat er niet door komt:
+1. **Rol:** bereik of klanten (en welke soort: mening, achter de schermen, aanbod, bewijs).
+2. **Voor wie:** welke zaakvoerder of welke kijker, welke sport.
+3. **Hoek:** welke gedachte van de kijker (sectie 2) of welk herkenbaar moment.
+4. **Hook in beeld vanaf frame 0** (Kallaway: context + scrollstop + tegendraadse draai), iets nieuws elke 1,5 à 2 s.
+5. **Bewijs:** een echt cijfer, een echt beeld of een echte klant. Nooit verzonnen resultaten, nooit andermans content.
+6. **Eén boodschap**, geen drie.
+7. **Afsluiter + CTA** (ANALYSE met belofte, of bij bereik: volgen voor meer).
+8. **Caption volgens de formule** (sectie 5), per platform aangepast.
+9. **Rechtencheck** (wie staat in beeld, akkoord?).
+10. **Toets:** "Wil ik die inhuren?" of "Wil ik dit delen/bewaren?" Twijfel = niet posten, dan liever 6 sterke posts die week.
+Wat Claude meet: overslaan in de eerste 3 s (doel < 50%), kijktijd, gedeeld, bewaard, profielbezoeken, ANALYSE-aanvragen. Een soort post die 2 keer onder het eigen gemiddelde zit, wordt herwerkt of valt weg.
