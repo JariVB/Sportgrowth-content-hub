@@ -146,3 +146,7 @@ Daarom werken we met twee motoren:
 **Doelen:**
 - **Tegen 31/1:** gemiddelde reel 2.000 weergaven, 1 reel boven 10.000, 3 klanten.
 - **Tegen 30/4:** gemiddeld 5.000, 1 reel boven 100.000, 6 klanten.
+
+## 12. Beslissingen 14/12
+- **Bereikvideo's op het SGM-account** (Jari). Elke bereikvideo eindigt met "🎬 gefilmd door SportGrowth Media", zodat ze ook het werk tonen. Start: week van 4/1 (padeltraining di), 2 per week.
+- **Platformen (voorstel Claude, tenzij Jari anders beslist):** Instagram (basis) + Facebook (automatisch via Meta Business Suite) + TikTok (grootste bereik voor nieuwe accounts) + LinkedIn (enkel klantenposts: mening, bewijs, aanbod; daar zitten de zaakvoerders). YouTube Shorts later (vanaf februari). Claude levert per post de captions per platform.
