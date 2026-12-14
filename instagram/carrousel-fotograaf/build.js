@@ -6,7 +6,7 @@ const R = '/home/user/Sportgrowth-content-hub', F = R + '/website/site/fonts';
 const f64 = p => 'data:font/woff2;base64,' + fs.readFileSync(p).toString('base64');
 const img = id => 'data:image/jpeg;base64,' + fs.readFileSync(__dirname + '/split/' + id + '.jpg').toString('base64');
 const S = [
-  ['Een studio-eigenaar zei me:', '“We hebben al een fotograaf.”'],
+  ['Een zaakvoerder zei me laatst:', '“We hebben al een fotograaf.”'],
   ['Top. Foto’s tonen hoe je zaak eruitziet.', 'Video toont hoe het <c>voelt</c>.'],
   ['1. Film een les van binnenuit.', 'Het zweet, het lachen, de coach die aanmoedigt.'],
   ['2. Laat een lid zelf praten.', '“Dankzij haar liep ik de 10 Miles.” Dat doet geen foto.'],
