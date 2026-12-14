@@ -363,3 +363,5 @@ Bijgestuurd:
 
 **Ma 14/12 middag:** ✅ carrousel "Een zaakvoerder zei me laatst:" (split, studio standpunt A) ingepland 18u. Nieuw: 4 studiostandpunten (instagram/studio/hoeken). Trendonderzoek 14/12 niet binnengekomen.
 **Ma 14/12:** reel 3 Michelle tussenstand 5.182 weergaven (IG + FB samen; 24 u: 3.751). Advertentie van Michelle loopt nog mee. Caption reel 63 clips: "Intussen al meer dan 5.000." Officiële meting 7 d: wo 16/12.
+
+**Weekplan 21-27/12 (kerstweek, opgesteld ma 14/12):** zie DRAAIBOEK-21-27-DEC.md. Ma 21/12 MENING reel "Affiche vs. verhaal" (kloon, studio C) · di 22/12 AANBOD split-carrousel "Zo werkt een start met SGM" (geen prijs, "nog 3 plaatsen voor januari", studio B) · do 24/12 BEWIJS reel "2026 in 20 seconden" + feestdagen (studio D met kerstlichtjes). Stories: verkoopstory di, 3 Werkwijze-stories wo → nieuw hoogtepunt. Verkoop lichter. Michelle: getuigenis vragen ma 21/12.
