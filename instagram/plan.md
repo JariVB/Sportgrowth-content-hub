@@ -367,3 +367,4 @@ Bijgestuurd:
 **Weekplan 21-27/12 (kerstweek, opgesteld ma 14/12):** zie DRAAIBOEK-21-27-DEC.md. Ma 21/12 MENING reel "Affiche vs. verhaal" (kloon, studio C) · di 22/12 AANBOD split-carrousel "Zo werkt een start met SGM" (geen prijs, "nog 3 plaatsen voor januari", studio B) · do 24/12 BEWIJS reel "2026 in 20 seconden" + feestdagen (studio D met kerstlichtjes). Stories: verkoopstory di, 3 Werkwijze-stories wo → nieuw hoogtepunt. Verkoop lichter. Michelle: getuigenis vragen ma 21/12.
 
 **Ma 14/12 (strategie):** STRATEGIE.md v2 (bronnen, twee motoren, platformen). Beslist: bereikvideo's op SGM vanaf 4/1. Nog geen Facebook-pagina en TikTok voor SGM → aanmaken wo 16/12 + Meta Business Suite als één inbox (automatisch antwoord op ANALYSE). Claude: website aanpassen aan de strategie (wo 16/12, na de cijfers van Michelle; PR naar main voor Netlify) + leadbord (alle aanvragen op één plek).
+**Ma 14/12 18u:** ✅ carrousel online + story SGM (poll foto/video) en privé.
