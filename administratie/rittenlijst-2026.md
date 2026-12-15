@@ -17,7 +17,9 @@ Km: invullen met de teller of Google Maps (heen + terug). Claude zet elke geplan
 | wo 9/12/2026 | Leeuwerikstraat 15, Lokeren | Fierce Studios, Veerstraat 1, Lokeren | prospectie: binnenlopen | 8,2 | prospect, niemand aanwezig |
 | vr 11/12/2026 | Leeuwerikstraat 15, Lokeren | The Padel Point, Gentse Baan 96, Sint-Niklaas | filmen les voor SGM (beeldbank) | 18,4 | SGM-rit, bewijs: IMG_4203 (19u32) · locatie te bevestigen |
 
-**Totaal vanaf start: 90,4 km.**
+| di 15/12/2026 | Leeuwerikstraat 15, Lokeren | The Padel Point, Gentse Baan 96, Sint-Niklaas | filmen padeltraining met 2 gsm's (SGM) | 18,4 | SGM-rit, bewijs: clips van 15/12 |
+
+**Totaal vanaf start: 108,8 km.**
 
 ## Vóór de start (aanloopkosten)
 
