@@ -22,7 +22,7 @@ De `ig-*` skills in `.claude/skills/` komen uit
 - **Nooit content van andere accounts** (affiches, screenshots, profielen) in SGM-posts als slecht voorbeeld, ook niet geblurd, tenzij met hun schriftelijk akkoord. Gebruik een zelfgemaakt voorbeeld van een verzonnen club. (11/12: klacht Hangar Padel over hun affiche in de oprichtersreel.)
 
 ## Tweede product (15/12)
-Bijberoep-pakket: **geschrapt** door Jari (15/12), bestanden blijven als archief in `producten/bijberoep-pakket/`. Nieuw idee: **online padeltraining voor beginners** (`producten/padel-online/IDEE.md`), pas na het SGM-doel van 31/1. SGM-verkoop gaat altijd voor.
+Bijberoep-pakket: **geschrapt** door Jari (15/12), bestanden blijven als archief in `producten/bijberoep-pakket/`. Padel-online: idee (`producten/padel-online/IDEE.md`). **Academy** (coachingprogramma in de stijl van Brian Mark voor coaches en lokale dienstverleners, breder dan sport): plan in `producten/academy/PLAN.md`, voorbereiding februari, pilot maart. Pas na het SGM-doel van 31/1. SGM-verkoop gaat altijd voor.
 
 ## Dagelijkse to-do
 
