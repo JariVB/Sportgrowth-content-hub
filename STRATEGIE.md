@@ -182,3 +182,6 @@ Niet meer alles delen op privé. Privé = Jari als persoon; SGM komt er enkel bi
 - Claude zet in de checklist enkel nog een privé-deeltaak bij zo'n mijlpaal, met een persoonlijke tekst.
 - **Test vanaf 4/1 (2 weken), beslist 14/12:** privé enkel de sterkste post 1x/week. Claude vergelijkt weergaven van niet-volgers, profielbezoeken en ANALYSE-aanvragen met de weken ervoor. Dalen enkel de totale weergaven: zo houden. Zakken de aanvragen mee: weer vaker privé delen. Tot 3/1 deelt Jari zoals nu.
 - **Profielfoto (14/12):** logo (instagram/beeldbank/logo-sgm-1080.png) op alle SGM-accounts (Instagram, Facebook, TikTok, LinkedIn-pagina). Jari's gezicht enkel op zijn LinkedIn-profiel en in de content. Test met gezicht pas vanaf 1.000 volgers.
+
+## 15. Wekelijks scorebord (vanaf ma 21/12)
+Elke maandag in de ochtendroutine: volgers (+/week), weergaven (gemiddelde reel), % overslaan, ANALYSE-aanvragen, contacten, gesprekken, voorstellen, klanten, tegenover de doelen tot 31/1 (3 klanten, +300 volgers, 2 ANALYSE/week, 10 contacten/3 gesprekken/1 voorstel per week). Achter op schema = meteen bijsturing voorstellen. Doel achter alles (Jari 15/12): volgers + klanten = bewijs om later als coach (Academy) te groeien.
