@@ -21,3 +21,8 @@ Status: idee, uitwerking na 31/1 (eerst 3 SGM-klanten). Bijberoep-pakket geschra
 - Trainersdiploma (Padel Vlaanderen / Sport Vlaanderen?) en jaren ervaring.
 - Merk: onder Jari's eigen naam (padel) of onder SGM? Voorstel: eigen naam, SGM blijft voor zaakvoerders.
 - Akkoord van Padel Point voor filmen en clinics.
+
+## Bijsturing 15/12: hybride, niet puur online
+- Padel leer je op het veld; een puur online cursus in het Nederlands heeft waarschijnlijk weinig betaalbereidheid (beginners volgen goedkope groepslessen op de club).
+- Model: online = gratis tips (bereik, vertrouwen) → betaald = persoonlijk: video-analyse (€29-49) + beginnersclinics op de club ("4 weken van nul naar je eerste match") + korte oefenvideo's als extra voor deelnemers.
+- Test na 31/1: 4 weken 2 beginnerstips/week (reacties, DM's over lessen/analyse) + 1 clinic aanbieden op Padel Point (snel volzet = vraag).
