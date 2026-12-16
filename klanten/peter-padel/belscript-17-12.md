@@ -20,7 +20,7 @@ BabyBallers oktober: Google €5 per inschrijving (goed), Meta **€12** per ins
 "Je zou me eind vorige week terugbellen, maar ik weet hoe druk het is in december. Heb je 5 minuten?"
 
 ## 2. Nieuws brengen (1 min)
-"Ik bel omdat ik iets wil tonen dat sinds ons gesprek gebeurd is. Ik heb begin december één voormiddag gefilmd bij een fitness in Lokeren. Haar reels haalden voordien 3 weergaven. De eerste reel met haar eigen leden haalde 3.700 weergaven in 24 uur, en staat nu boven de 5.000. Ik stuur je hem na dit gesprek door."
+"Ik bel omdat ik iets wil tonen dat sinds ons gesprek gebeurd is. Ik heb begin december één voormiddag gefilmd bij een fitness in Lokeren. Haar reels haalden voordien 3 weergaven. De eerste reel met haar eigen leden haalde 3.700 weergaven in 24 uur. Nu staat ze boven de 5.000. Ik stuur je hem na dit gesprek door."
 "Dat is exact wat ik bij TeddyPadel, BabyBallers en de club wil doen: echte mensen, echte lessen."
 
 ## 3. Vragen (laat hem praten, noteer)
@@ -58,7 +58,7 @@ Laatste uitweg (niet zelf voorstellen): TeddyPadel + club €1.123, BabyBallers 
 "Daarom het maandrapport per merk en 3 maanden. Na 3 maanden leggen we de cijfers naast elkaar. Werkt het niet, dan stop je."
 
 **"Ik heb geen tijd om mee te werken."**
-"Je hebt bijna niets te doen: één filmdag per maand waarop ik rondloop, en 5 minuten per week om goed te keuren. De rest doe ik."
+"Je hebt bijna niets te doen: één filmdag per maand waarop ik rondloop. Daarnaast 5 minuten per week om goed te keuren. De rest doe ik."
 
 ## 7. Afsluiten
 **Bij interesse:** "Top. Dan stuur ik vandaag de overeenkomst en de factuur voor de eerste maand. Welke dag in de week van 11 januari past voor de filmdag?"
