@@ -105,7 +105,7 @@ SportGrowth Media maakt video's met echte mensen voor sportzaken, clubs en sport
 
 We filmen ter plaatse (in je zaak, op je club, op een beurs of lancering), monteren korte reels en plannen ze in voor Instagram en Facebook. Voor merken brengen we je product in beeld bij echte sporters, ook samen met clubs en ambassadeurs.
 
-Uit Lokeren, actief in het Waasland en daarbuiten.
+Uit Lokeren, actief in heel Vlaanderen.
 Ondernemingsnummer BE 0787.731.753
 ```
 - Locatie: Lokeren

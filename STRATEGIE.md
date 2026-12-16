@@ -10,7 +10,7 @@ Lukt dat, dan is dit de niche. Lukt het niet, dan evalueren we op ma 1/2 het aan
 Tussendoelen per week: 10 nieuwe contacten · 3 gesprekken · 1 voorstel · 3 posts · 2 ANALYSE-aanvragen.
 
 ## 2. Voor wie
-**Zaakvoerders van sportzaken met een eigen locatie in het Waasland en omstreken.**
+**Zaakvoerders van sportzaken met een eigen locatie, in heel Vlaanderen** (Jari 16/12: wie wil betalen is klant, waar ook). Prospectie start lokaal (Waasland), omdat binnenlopen en filmen daar het snelst gaan. In bio's en op omslagen: "Lokeren · heel Vlaanderen", nooit "enkel Waasland".
 1. Eerst: fitness en personal training, pilates/yoga/dans, vechtsport, zwemscholen.
 2. Daarna: padelhallen (Jari is padeltrainer, dat is geloofwaardig).
 3. Op aanvraag: sportmerken (lancering, beurs, collab), zoals FLAXX.
