@@ -383,3 +383,4 @@ Bijgestuurd:
 
 **Wo 16/12 ±15u:** ✅ Instagram gekoppeld aan de Facebookpagina (posts en reels gaan automatisch mee). Volgende: Business Suite auto-antwoord ANALYSE, TikTok.
 ✅ Business Suite: automatisch antwoord op elk eerste bericht (FB + IG) ingesteld en getest (tekst: facebook/automatisch-antwoord.txt). Alle berichten komen samen in Business Suite → Postvak IN.
+✅ TikTok @sportgrowth_media aangemaakt (e-mail jari@, zakelijk account, logo, bio). Geen verificatie met documenten (niet nodig, KBO toont thuisadres). Eerste TikTok ma 21/12. Open: naamveld 'SportGrowth Media', websitelink (als TikTok het toelaat).
