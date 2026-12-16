@@ -375,3 +375,5 @@ Bijgestuurd:
 **Di 15/12 (Jari):** drukke werkdagen di en wo; enkel administratief/gsm. Geen training vanavond → geen rit (geschrapt uit rittenlijst + Sheet), padelshoot → di 22/12. Binnenlopen + Clapaja → do 17/12 (hele dag vrij). Uur verkoop (DM's) vanavond op de gsm.
 **Di 15/12:** ✅ reel 63 clips ingepland 18u (tag Michelle).
 **Di 15/12 18u:** ✅ reel 63 clips online + story SGM en privé. Cijfers 24 u: wo-avond.
+
+**Status wo 16/12 (ochtend):** di: ✅ reel 63 clips online + story SGM/privé, ✅ Academy-plan (producten/academy), ✅ scorebord vanaf 21/12. Bijberoep-pakket geschrapt. Niet gemeld: uur verkoop DM's, Peter, kosten november. Vandaag (drukke werkdag, enkel gsm): meting reel 3 Michelle (voor de case van do), 18u cijfers 63 clips, 19u reel 2 Michelle + story. Claude: website (zie hieronder) + case Michelle (zodra de meting binnen is). Do 17/12: hele dag thuis.
