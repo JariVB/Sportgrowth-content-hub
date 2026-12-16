@@ -26,7 +26,7 @@ Niet actief: vzw-clubs zonder budget, ketens met centrale marketing.
 
 ## 3. De boodschap
 **"Meer leden voor je sportzaak, met video's van je echte leden."**
-Bewijs: een fitness in Lokeren ging van 3 naar 5.000+ weergaven met 1 voormiddag filmen.
+Bewijs: een fitness in Lokeren ging van 3 naar 5.000+ weergaven met 1 keer filmen.
 
 ## 4. De weg van vreemde naar klant
 | Stap | Waar | Wat |
