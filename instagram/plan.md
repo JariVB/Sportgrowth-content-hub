@@ -384,3 +384,4 @@ Bijgestuurd:
 **Wo 16/12 ±15u:** ✅ Instagram gekoppeld aan de Facebookpagina (posts en reels gaan automatisch mee). Volgende: Business Suite auto-antwoord ANALYSE, TikTok.
 ✅ Business Suite: automatisch antwoord op elk eerste bericht (FB + IG) ingesteld en getest (tekst: facebook/automatisch-antwoord.txt). Alle berichten komen samen in Business Suite → Postvak IN.
 ✅ TikTok @sportgrowth_media aangemaakt (e-mail jari@, zakelijk account, logo, bio). Geen verificatie met documenten (niet nodig, KBO toont thuisadres). Eerste TikTok ma 21/12. Open: naamveld 'SportGrowth Media', websitelink (als TikTok het toelaat).
+**Wo 16/12 avond:** ✅ reel 2 Michelle online 18u → SGM-story + hoogtepunt Michelle. ✅ cijfers reel 63 clips (539 / 24 u, 69,3% overslaan, 88% stories: zwakste reel, raster-test mislukt). Open: meting reel 3 Michelle 7 d (via haar Business Suite), WhatsApp Michelle (?), uur verkoop DM's.
