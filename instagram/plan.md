@@ -382,3 +382,4 @@ Bijgestuurd:
 **Wo 16/12 (namiddag):** ✅ Peter gebeld (geen bezwaar, timing: bouw begin 2027, opvolgen ma 4/1) + WhatsApp met bouw-checklist. ✅ Facebookpagina SportGrowth Media: logo, omslag (bewijs 3 → 6.000+, '1 keer filmen'), bio, actieknop Bericht, welkomstpost vastgezet. Telefoonnummer: beslissing Jari open. Volgende: TikTok, Business Suite (auto-antwoord ANALYSE), LinkedIn (do 17/12).
 
 **Wo 16/12 ±15u:** ✅ Instagram gekoppeld aan de Facebookpagina (posts en reels gaan automatisch mee). Volgende: Business Suite auto-antwoord ANALYSE, TikTok.
+✅ Business Suite: automatisch antwoord op elk eerste bericht (FB + IG) ingesteld en getest (tekst: facebook/automatisch-antwoord.txt). Alle berichten komen samen in Business Suite → Postvak IN.
