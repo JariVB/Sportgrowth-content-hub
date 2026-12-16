@@ -185,3 +185,15 @@ Niet meer alles delen op privé. Privé = Jari als persoon; SGM komt er enkel bi
 
 ## 15. Wekelijks scorebord (vanaf ma 21/12)
 Elke maandag in de ochtendroutine: volgers (+/week), weergaven (gemiddelde reel), % overslaan, ANALYSE-aanvragen, contacten, gesprekken, voorstellen, klanten, tegenover de doelen tot 31/1 (3 klanten, +300 volgers, 2 ANALYSE/week, 10 contacten/3 gesprekken/1 voorstel per week). Achter op schema = meteen bijsturing voorstellen. Doel achter alles (Jari 15/12): volgers + klanten = bewijs om later als coach (Academy) te groeien.
+
+## 16. Facebookpagina laten groeien (16/12)
+Startpunt: pagina live 16/12, 0 volgers, IG-reels gaan automatisch mee. Bewijs dat Facebook werkt: reel 3 Michelle haalde op Facebook 4.799 weergaven tegenover 1.456 op Instagram. Facebook toont reels aan niet-volgers, dus volgers zijn niet nodig om bereik te hebben.
+1. **Reels automatisch mee** (vanaf ma 21/12): bereik bij niet-volgers.
+2. **Eerste 30 volgers** (week 21/12, na 2-3 reels op de pagina): vrienden uitnodigen via de pagina, klanten (Michelle, FLAXX, Peter) vragen om te volgen en een aanbeveling te schrijven.
+3. **Klanten taggen**: elke klantreel met de pagina van de klant erbij, zodat hun publiek SGM ziet.
+4. **Lokale ondernemersgroepen** (vanaf 4/1, 1× per week, als SGM-pagina of Jari): een tip of een voor/na met akkoord van de klant, volgens de regels van de groep, geen verkooppraat. Claude zoekt de groepen en schrijft de posts.
+5. **Reageren als pagina** (ma/do-avond, 5 min): een echte reactie bij posts van sportzaken die SGM volgt.
+6. **Privé-account**: 1× per week de sterkste post delen (zie deel 14).
+7. **Overal linken**: website, e-mailhandtekening, WhatsApp-profiel.
+8. **Advertenties**: niet vóór 31/1. Daarna eventueel een test met de case, €5/dag, doel berichten, doelgroep zaakvoerders sport in Vlaanderen.
+Meten op berichten (ANALYSE), niet op volgers. In het scorebord: FB-weergaven, FB-volgers, berichten via FB.
