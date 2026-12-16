@@ -13,7 +13,7 @@ const P={
   <div style="display:inline-block;background:#00d4ff;color:#0a1226;font:800 24px In;letter-spacing:1.5px;padding:9px 18px;border-radius:10px">SPORTGROWTH MEDIA</div>
   <div style="margin-top:22px;font:700 72px/1.02 Rj;color:#fff;text-transform:uppercase;white-space:nowrap">Meer leden voor je sportzaak</div>
   <div style="margin-top:8px;font:700 54px/1.05 Rj;color:#3fe0ff;text-transform:uppercase">met video's van je echte leden</div>
-  <div style="margin-top:28px;display:inline-flex;align-items:center;gap:14px;background:#ffffff14;border:1px solid #ffffff33;border-radius:14px;padding:12px 20px"><span style="font:700 40px Rj;color:#3fe0ff">3 → 5.000+</span><span style="font:600 24px/1.25 In;color:#e6eefc">weergaven voor een fitness<br>na 1 voormiddag filmen</span></div><div style="margin-top:22px;font:600 24px In;color:#b8c8e8">Lokeren · actief in heel Vlaanderen · sportgrowthmedia.be</div>
+  <div style="margin-top:28px;display:inline-flex;align-items:center;gap:14px;background:#ffffff14;border:1px solid #ffffff33;border-radius:14px;padding:12px 20px"><span style="font:700 40px Rj;color:#3fe0ff">3 → 6.000+</span><span style="font:600 24px/1.25 In;color:#e6eefc">weergaven voor een fitness<br>na 1 voormiddag filmen</span></div><div style="margin-top:22px;font:600 24px In;color:#b8c8e8">Lokeren · actief in heel Vlaanderen · sportgrowthmedia.be</div>
  </div></div>`],
 'post-welkom-1080x1350.png':[1080,1350,`<div class="c" style="width:1080px;height:1350px;position:relative;overflow:hidden;background:#0d1b3e;font-family:In">
  <div style="position:absolute;left:0;top:0;width:1080px;height:640px;background:url(${foto}) center 35%/cover"></div>

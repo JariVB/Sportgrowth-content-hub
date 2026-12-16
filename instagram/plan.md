@@ -377,3 +377,4 @@ Bijgestuurd:
 **Di 15/12 18u:** ✅ reel 63 clips online + story SGM en privé. Cijfers 24 u: wo-avond.
 
 **Status wo 16/12 (ochtend):** di: ✅ reel 63 clips online + story SGM/privé, ✅ Academy-plan (producten/academy), ✅ scorebord vanaf 21/12. Bijberoep-pakket geschrapt. Niet gemeld: uur verkoop DM's, Peter, kosten november. Vandaag (drukke werkdag, enkel gsm): meting reel 3 Michelle (voor de case van do), 18u cijfers 63 clips, 19u reel 2 Michelle + story. Claude: website (zie hieronder) + case Michelle (zodra de meting binnen is). Do 17/12: hele dag thuis.
+**Wo 16/12:** reel 3 Michelle (leden) > 6.000 weergaven (IG + FB). Bewijs overal naar "6.000+" (FB-omslag, IG-bio).
