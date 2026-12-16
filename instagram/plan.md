@@ -378,3 +378,5 @@ Bijgestuurd:
 
 **Status wo 16/12 (ochtend):** di: ✅ reel 63 clips online + story SGM/privé, ✅ Academy-plan (producten/academy), ✅ scorebord vanaf 21/12. Bijberoep-pakket geschrapt. Niet gemeld: uur verkoop DM's, Peter, kosten november. Vandaag (drukke werkdag, enkel gsm): meting reel 3 Michelle (voor de case van do), 18u cijfers 63 clips, 19u reel 2 Michelle + story. Claude: website (zie hieronder) + case Michelle (zodra de meting binnen is). Do 17/12: hele dag thuis.
 **Wo 16/12:** reel 3 Michelle (leden) > 6.000 weergaven (IG + FB). Bewijs overal naar "6.000+" (FB-omslag, IG-bio).
+
+**Wo 16/12 (namiddag):** ✅ Peter gebeld (geen bezwaar, timing: bouw begin 2027, opvolgen ma 4/1) + WhatsApp met bouw-checklist. ✅ Facebookpagina SportGrowth Media: logo, omslag (bewijs 3 → 6.000+, '1 keer filmen'), bio, actieknop Bericht, welkomstpost vastgezet. Telefoonnummer: beslissing Jari open. Volgende: TikTok, Business Suite (auto-antwoord ANALYSE), LinkedIn (do 17/12).
