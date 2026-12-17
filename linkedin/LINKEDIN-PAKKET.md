@@ -35,7 +35,7 @@ Dat vond ik zonde. Daarom begon ik SportGrowth Media.
 Ik film wat er écht gebeurt in sportzaken, clubs en bij sportmerken: echte leden, echte sporters, echte sfeer. Ik monteer er korte video's van en plan ze in. Zo zien mensen hoe het voelt om erbij te horen. Dan krijgen ze zin om zelf te komen.
 
 Resultaten:
-• Fitness in Lokeren: na 1 keer filmen ging ze van 3 weergaven op haar reels in een maand naar meer dan 6.000 weergaven met één video (Instagram + Facebook).
+• Fitness in Lokeren: haar reels haalden samen 3 weergaven in een hele maand. Na 1 keer filmen haalde één video meer dan 6.000 weergaven in 7 dagen (Instagram + Facebook).
 • Padelmerk FLAXX: lanceringsvideo op beurs Sports NEXT + collab-reel met spelers, 994 weergaven in 3 dagen en meer vragen via Instagram, ook over sponsoring.
 
 Voor wie:
