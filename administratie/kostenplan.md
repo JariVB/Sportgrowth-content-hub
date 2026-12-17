@@ -117,3 +117,4 @@ Nog open voor Xerius: btw-grens €25.000 (wat bij overschrijding), clausule "21
 4. **Klantenlisting:** altijd, ook nihil, met de totale jaaromzet. 2026 → vóór 31/3/2027 via Intervat.
 5. **Thuisladen:** slimme laadpaal of tussenmeter (kWh per sessie), × werkelijke prijs of CREG-tarief van het kwartaal, × beroeps%. Maandoverzichten bewaren.
 6. **Bewaren:** 10 jaar (digitaal in Drive mag). **VAPZ:** nog niet; pas bij structureel ±€2.000-3.000 netto winst per jaar.
+- **Laden (17/12):** geen laadpaal, af en toe thuis via stopcontact (bereik ±35 km elektrisch). Thuisladen zonder meter = niet aantoonbaar → niet inbrengen. Publieke laadbeurten (factuur/app) wel. Hoofdkost = **benzine: 50% × beroeps%** → alle tankbonnetjes bewaren (foto in Drive, met datum). Geen laadpaal kopen voor de aftrek.
