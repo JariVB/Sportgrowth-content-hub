@@ -66,3 +66,12 @@ Forfait = 30% van de brutowinst (max. €6.070 voor 2026), zonder verlies. Werke
 - SGM: elke factuur aan een zaak (bv. Michelle) via Peppol. Ook kunnen ontvangen.
 - Aftrek: abonnement op e-facturatiesoftware voor kleine ondernemingen 120% aftrekbaar (2024-2027, persbericht FOD Financiën). Factuur bewaren.
 - Te vragen aan Xerius (17/12): welke tool raden zij aan, en moeten facturen die in 2026 als pdf verstuurd werden opnieuw via Peppol?
+
+## Afschrijven en investeringsaftrek (Google-uitleg 17/12, nagekeken door Claude, ⚠️ bevestigen bij Xerius)
+- Grens "meteen aftrekken of afschrijven": geen wettelijke grens, €1.000 is een praktijkregel. **Let op: SGM is btw-vrijgesteld, dus de grens en de afschrijving gaan op het bedrag incl. btw** (de uitleg zei excl. btw: klopt niet voor SGM).
+- Termijnen: laptop/gsm/tablet 3 jaar, camera/lenzen/audio 3-5 jaar, accessoires onder de grens meteen, abonnementen (Adobe, Canva, CapCut…) altijd meteen.
+- Kit op één factuur boven de grens = als geheel afschrijven.
+- Gemengd gebruik: enkel het beroepsdeel, een redelijk en verdedigbaar % (geen vast wettelijk forfait van 75%; noteer hoe je aan het % komt).
+- Eenmanszaak: volledige jaarschijf in het jaar van aankoop en degressief afschrijven zouden nog mogen (afgeschaft voor vennootschappen) → bevestigen.
+- Investeringsaftrek (nieuw materiaal, ≥ 3 jaar afgeschreven): bestaat, maar % en voorwaarden (beroepsgebruik, winst nodig, overdracht bij verlies) navragen. In een verliesjaar levert ze meestal weinig op.
+- Vraag 7 aan Xerius uitbreiden: "Grens incl. btw voor mij? Volledige jaarschijf in het aankoopjaar? Investeringsaftrek bij verlies of gemengd gebruik?"
