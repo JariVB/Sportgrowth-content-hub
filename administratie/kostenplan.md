@@ -88,3 +88,10 @@ Aftrek = fiscaal % × **beroepsgebruik %** (uit de rittenlijst) en enkel bij wer
 - Btw-deel: niet van toepassing (vrijgesteld).
 - **Realistisch beroeps%:** zakelijke km (rittenlijst, ±90 km in december) gedeeld door alle km van het jaar. Waarschijnlijk klein (±5-15%). Daarom: km-stand noteren bij aankoop/1 januari en 31 december.
 - Bewaren: aankoopfactuur, verzekering, onderhoud, taksen, tank- en laadbonnen, km-standen, rittenlijst.
+
+## Offertes en btw (17/12)
+- SGM is vrijgesteld (kleine onderneming): geen btw op offertes of facturen.
+- Vermelding op offerte én factuur: "Kleine onderneming onderworpen aan de vrijstellingsregeling van belasting. Btw niet toepasselijk." (factuursjabloon gebruikt al "Bijzondere vrijstellingsregeling kleine ondernemingen").
+- Clausule voor maandpakketten: "Bedragen zonder btw (vrijgestelde kleine onderneming). Wordt SGM btw-plichtig, dan komt er 21% btw bij." Voor zakelijke klanten die btw recupereren verandert er dan netto niets. Bevestigen bij Xerius.
+- Opletten: omzetgrens €25.000 per jaar (alarm €22.500 in het Sheet). Peter met alle drie = €17.820 per jaar.
+- Altijd vermelden: looptijd, opzegtermijn, facturatiemoment (vooraf per maand). Facturen aan zaken via Peppol.
