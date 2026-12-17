@@ -105,3 +105,7 @@ Aftrek = fiscaal % × **beroepsgebruik %** (uit de rittenlijst) en enkel bij wer
 - Km-stand op 26/11 (start SGM) en op 31/12 noteren: dat bepaalt het beroeps% voor 2026.
 - **Uitleg 17/12 (Google, nagekeken):** afschrijven op de **marktwaarde op 26/11/2026** (niet de aankoopprijs), en in 2026 **pro rata 36/365** (opstartjaar). Vanaf 2027 volle jaren, over 3-4 jaar. Bewijs van de waarde: 3-4 zoekertjes (bv. AutoScout24) van een BMW X1 **sDrive25e** 2021 met gelijkaardige km, als pdf/screenshot bewaren bij de bestelbon/factuur. ⚠️ Fout in die uitleg voor SGM: btw op onderhoud of laden recupereren kan niet (vrijgesteld): alles incl. btw als kost.
 - Rekenvoorbeeld (fictief): marktwaarde €26.000, 4 jaar → €6.500 per jaar. 2026: €6.500 × 36/365 ≈ €641, × fiscaal ±100% × beroeps% (bv. 10%) ≈ €64. Klein in 2026; telt vooral vanaf 2027.
+
+## Status 17/12 (Jari)
+Bevestigd door Jari: Peppol verplicht, afschrijven (grens, termijnen, volledige jaarschijf, opstartjaar pro rata), kledij met groot logo 100% meteen, auto (gramformule, laden 100%, benzine 50% in 2026-2027, × beroeps%), auto inbrengen op marktwaarde 26/11 pro rata 36/365, offertes zonder btw met vermelding vrijstelling. De ⚠️ in die secties vervallen. Blijft gelden: SGM is vrijgesteld → nooit btw recupereren, alles incl. btw als kost.
+Nog open voor Xerius: btw-grens €25.000 (wat bij overschrijding), clausule "21% btw erbij", klantenlisting, forfait of werkelijke kosten + verlies van loon aftrekken + winst of baten, Peppol-tool + al verstuurde pdf-facturen, thuisladen bewijzen, bewaartermijn, VAPZ.
