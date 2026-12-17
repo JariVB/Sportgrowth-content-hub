@@ -1,7 +1,7 @@
 # LinkedIn-pakket · Jari Van Boxlaer + SportGrowth Media (12/12/2026)
 
 Bestanden in deze map:
-- `profielfoto-800.jpg` (jouw profielfoto, 800x800)
+- `profielfoto-jari-A-licht-1080.jpg` (profielfoto, 17/12; navy-versie voor de website)
 - `banner-profiel-1584x396.png` (achtergrond van je persoonlijk profiel)
 - `banner-pagina-1128x191.png` (omslag van de SGM-pagina)
 - `logo-pagina-400.png` (logo van de SGM-pagina)
@@ -11,7 +11,7 @@ Bestanden in deze map:
 ## DEEL 1 · Persoonlijk profiel (±20 min)
 
 ### Stap 1: foto en banner
-Profiel → tik op je foto → Bewerken → `profielfoto-800.jpg`.
+Profiel → tik op je foto → Bewerken → `profielfoto-jari-A-licht-1080.jpg` (nieuw, 17/12).
 Tik op het potloodje van de achtergrond → `banner-profiel-1584x396.png`.
 
 ### Stap 2: kopregel (Headline)
@@ -35,7 +35,7 @@ Dat vond ik zonde. Daarom begon ik SportGrowth Media.
 Ik film wat er écht gebeurt in sportzaken, clubs en bij sportmerken: echte leden, echte sporters, echte sfeer. Ik monteer er korte video's van en plan ze in. Zo zien mensen hoe het voelt om erbij te horen. Dan krijgen ze zin om zelf te komen.
 
 Resultaten:
-• Fitness in Lokeren: na één ochtend filmen haalde de eerste video op één dag ruim 3.700 weergaven, intussen meer dan 5.000. De reels de maand ervoor: samen 3.
+• Fitness in Lokeren: na 1 keer filmen ging ze van 3 weergaven op haar reels in een maand naar meer dan 6.000 weergaven met één video (Instagram + Facebook).
 • Padelmerk FLAXX: lanceringsvideo op beurs Sports NEXT + collab-reel met spelers, 994 weergaven in 3 dagen en meer vragen via Instagram, ook over sponsoring.
 
 Voor wie:
