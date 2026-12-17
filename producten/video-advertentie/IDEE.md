@@ -21,3 +21,9 @@ Pakket "video + advertentie": SGM filmt en monteert (onze sterkte: goede adverte
 
 ## Proef in januari (voorstel, Jari beslist)
 Michelle: boost reel 3 vanaf 4/1 (staat al gepland) + haar DM-antwoord met prijs en dag + telling berichten → nieuwe leden. Doel: eerste case in leden in plaats van weergaven.
+
+## Meten bij Michelle (beslist Jari 17/12)
+SGM neemt haar werk niet over: het is haar zaak. SGM meet enkel:
+- **Berichten/aanvragen:** Jari telt zelf via haar Business Suite (statistieken boost: gestarte gesprekken + nieuwe gesprekken in de inbox, enkel aantallen). 23/12, 4/1, 18/1.
+- **Nieuwe klanten:** één vraag aan Michelle, telkens bij een contactmoment (4/1, rapport 15-20/1): "Hoeveel nieuwe klanten sinds de video's en hoe vonden ze je?"
+Geen labels, geen extra werk voor haar.
