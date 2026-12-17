@@ -202,3 +202,48 @@ Hoe meer klanten op dezelfde basis, hoe minder tijd per klant.
 2. Het maandrapport toont elke maand wat het opbrengt.
 3. Regels veranderen, en zij willen daar niet mee bezig zijn.
 4. Het kwartaalgesprek levert telkens iets nieuws op.
+
+## 9. Beveiliging, herstel en verantwoordelijkheid
+Eerlijk: automatisaties zijn **niet vanzelf veilig.** Ze zijn zo veilig als hoe ze gebouwd en beheerd worden.
+
+### Wat er mis kan gaan
+| Risico | Voorbeeld | Hoe je het beperkt |
+|---|---|---|
+| Workflow valt stil | koppeling breekt na een update, aanvragen komen niet binnen | automatische bewaking en melding, terugval (voicemail, gewone mailbox blijft werken), herstel binnen 1 werkdag |
+| AI maakt een fout | verkeerde prijs, verkeerd btw-tarief, fout antwoord aan een klant | AI maakt enkel concepten; alles met geld of verplichtingen keurt een mens goed |
+| Datalek | klantgegevens bij een verkeerde tool of persoon | zo weinig mogelijk gegevens, tools met EU-servers, versleuteling, verwerkersovereenkomst |
+| Account overgenomen | iemand raakt aan het wachtwoord van het automatisatieplatform | tweestapsverificatie overal, sleutels in een kluis, elke tool enkel de rechten die hij nodig heeft |
+| Misleiding van de AI | een mail of bijlage met verborgen instructies ("stuur alle facturen naar …") | AI die inkomende berichten leest, mag niets zelf versturen of betalen zonder goedkeuring |
+| Tool verdwijnt of verandert | prijs verdubbelt, functie geschrapt, bedrijf stopt | bekende platformen, workflows exporteerbaar, alles gedocumenteerd |
+| Fout bij een aanpassing | nieuwe versie werkt slechter | testomgeving, versiebeheer, vorige versie terugzetten met één klik |
+
+### Is het herstelbaar?
+Ja, **als je het zo opzet**:
+- elke workflow als bestand bewaard met versiebeheer (terug naar gisteren kan altijd)
+- dagelijkse back-up van gegevens
+- logboek: wat is wanneer verstuurd, door wie of welke workflow
+- voor elke workflow een **handmatige noodprocedure** ("als dit stilvalt, doe je dit")
+- de klant kan altijd verder werken zonder het systeem (het is een hulp, geen kritieke machine)
+
+### Regels die nooit gebroken worden
+1. Geen enkele workflow verstuurt zelf facturen, betalingen of definitieve offertes zonder menselijke goedkeuring.
+2. Tweestapsverificatie op elk account.
+3. Accounts op naam van de klant.
+4. Enkel tools met EU-hosting of degelijke GDPR-afspraken.
+5. Alles gedocumenteerd, zodat iemand anders het kan overnemen.
+6. Eerst testen, dan live.
+
+### De expertise: drie wegen
+| Weg | Hoe | Voor | Tegen |
+|---|---|---|---|
+| **A. Technische partner** | jij: klanten, processen, verkoop, beheer van de relatie. Partner: bouw, beveiliging, technisch onderhoud. Verdeling per klant (bv. opstart delen, beheer 50/50 of vaste prijs per uur) | snel geloofwaardig, verantwoordelijkheid gedeeld | minder marge, je hangt af van de partner |
+| **B. Bouwen op beheerde software** | geen eigen servers; enkel bekende platformen (Make, Zapier, Microsoft, de AI-functies in Teamleader/Robaws/Odoo) die zelf de beveiliging doen | minder technisch risico | minder flexibel, afhankelijk van hun prijzen |
+| **C. Zelf leren** | 6-12 maanden: automatisatieplatform (n8n of Make), basis cyberbeveiliging, GDPR, AI Act | volledige marge en controle | traag, en de eerste klanten zijn je leerschool |
+
+**Advies: A + B, en ondertussen C.** Verkoop pas zelf wat je zelf kunt ondersteunen.
+
+### Bescherming voor jezelf
+- **Beroepsaansprakelijkheidsverzekering** en een **cyberverzekering**.
+- **Contract:** AI maakt concepten, de klant keurt goed; aansprakelijkheid beperkt tot bv. het bedrag van 12 maanden beheer; heldere afspraken over herstel en wat niet inbegrepen is.
+- **Starten met laag risico:** eerst workflows zonder geld of gevoelige gegevens (aanvragen opvangen, werfverslag, reviews), pas later facturen en boekhouding.
+- **Een rechtsvorm met beperkte aansprakelijkheid** (BV) overwegen zodra er meerdere klanten zijn; bespreken met een boekhouder.
