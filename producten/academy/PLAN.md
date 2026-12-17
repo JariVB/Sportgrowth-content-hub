@@ -9,11 +9,14 @@ Waarom: Jari's sterkste bewijs is verkopen (5 jaar de beste verkoper van abonnem
 Video's maken is één module, geen apart programma meer. Achtergrond: `onderzoek/ai-opleider-plan.md`.
 
 ## 1. Voor wie
-**Zelfstandigen en kleine dienstverleners die meer klanten willen zonder er meer uren in te steken**:
-personal trainers en coaches, kinesisten, diëtisten, therapeuten, kappers en schoonheidssalons, consultants, fotografen, vakmensen met een eigen zaak.
+**Zelfstandigen die te weinig klanten hebben** (niet: wie al vol zit, zoals tandartsen, huisartsen en veel kinés en vakmensen; die hebben een tijdsprobleem, geen klantenprobleem).
+Filter: veel concurrentie · makkelijk te starten · klant kiest zelf (geen doorverwijzing) · ze zitten al op sociale media maar het levert weinig op.
+1. **Eerst:** personal trainers, online en lifestylecoaches, yoga/pilates/dans, massage en wellness, schoonheid en nagels.
+2. **Daarna:** starters in bijberoep, fotografen en videografen, diëtisten, consultants en freelancers.
 - Ze verkopen een dienst van €50 of meer: 1-2 extra klanten betalen het programma terug.
-- Ze zijn goed in hun vak, maar verkopen voelt opdringerig en ze hebben geen tijd voor content en opvolging.
-- Niet: webshops, dropshipping, "snel rijk"-zoekers, influencers zonder dienst.
+- Goed in hun vak, maar verkopen voelt opdringerig en ze hebben geen tijd voor content en opvolging.
+- Niet: wie al een wachtlijst heeft, webshops, dropshipping, "snel rijk"-zoekers.
+- Valideren: 15 gesprekken in groep 1 vóór de pilot ("Hoeveel nieuwe klanten wil je per maand? Hoeveel krijg je nu?").
 
 ## 2. De belofte
 **"In 8 weken een systeem waarbij AI je content, opvolging en administratie doet, en jij gesprekken voert die klanten opleveren."**
