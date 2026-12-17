@@ -3,39 +3,44 @@
 Model: zoals @therealbrianmark (gratis content → reactiewoord → lead → gesprek → coachingprogramma), op Vlaamse schaal.
 Voorwaarde: SGM-doel 31/1 eerst (3 klanten = eerste cases). Evaluatie SGM op 1/2. Max. 2-3 u/week van Jari tot de pilot start.
 
+## 0. Onderwerp (gekozen 17/12): "AI doet het werk, jij verkoopt."
+AI maakt de content, de opvolging, de voorstellen en de administratie. De deelnemer leert gesprekken voeren die klanten opleveren.
+Waarom: Jari's sterkste bewijs is verkopen (5 jaar de beste verkoper van abonnementen in de fitness) + coachen en lesgeven. AI is wat iedereen zoekt; verkopen en vertrouwen is wat AI niet overneemt.
+Video's maken is één module, geen apart programma meer. Achtergrond: `onderzoek/ai-opleider-plan.md`.
+
 ## 1. Voor wie
-**Zelfstandige coaches en lokale dienstverleners die klanten willen via korte video's**, met hun gezicht of hun werk in beeld:
-personal trainers, sport- en yogacoaches, padel-/tennistrainers, kinesisten, diëtisten, kappers en schoonheidssalons, therapeuten, coaches.
-- Ze hebben een dienst van €40-150 per sessie of per maand: 1 extra klant betaalt het programma terug.
-- Ze kunnen SGM (done-for-you) niet betalen of willen het zelf leren.
-- Niet: webshops, dropshipping, influencers zonder dienst, vzw's.
+**Zelfstandigen en kleine dienstverleners die meer klanten willen zonder er meer uren in te steken**:
+personal trainers en coaches, kinesisten, diëtisten, therapeuten, kappers en schoonheidssalons, consultants, fotografen, vakmensen met een eigen zaak.
+- Ze verkopen een dienst van €50 of meer: 1-2 extra klanten betalen het programma terug.
+- Ze zijn goed in hun vak, maar verkopen voelt opdringerig en ze hebben geen tijd voor content en opvolging.
+- Niet: webshops, dropshipping, "snel rijk"-zoekers, influencers zonder dienst.
 
 ## 2. De belofte
-**"In 8 weken een vast systeem om met je gsm elke week video's te maken die klanten opleveren."**
-Geen garantie op volgers of omzet (mag en kan niet), wel een systeem, feedback en een planning.
+**"In 8 weken een systeem waarbij AI je content, opvolging en administratie doet, en jij gesprekken voert die klanten opleveren."**
+Geen garantie op omzet of klanten (mag en kan niet), wel een systeem, oefening, feedback en een weekritme.
 
-## 3. Aanbod (waardeladder)
+## 3. Aanbod (waardeladder, prijzen te testen)
 | Niveau | Wat | Prijs (voorstel) | Doel |
 |---|---|---|---|
-| Gratis | Gids "10 video's die elke coach kan maken" + caption-sjabloon, via reactiewoord (zie 6) | €0 | leads |
-| Instap | Online programma "Video's die klanten brengen": 8 modules, sjablonen (hooks, captions, weekplanning, opnamechecklist, AI-prompts) | €97-147 | volume, eerste bewijs |
-| Kern | **Groepscoaching 8 weken**: programma + wekelijkse groepscall (60 min) + feedback op hun video's + community | €497-797 | hoofdproduct |
-| Top | SGM doet het voor jou (sportzaken) of 1-op-1 (andere sectoren) | €199-649/maand of op offerte | upsell |
+| Gratis | Gids "10 AI-opdrachten die elke zelfstandige 5 uur per week besparen" + het gespreksschema van Jari, via reactiewoord | €0 | leads |
+| Instap | Online programma: 8 modules, AI-opdrachten, gespreksscripts, sjablonen voor opvolging | €97-197 | volume, eerste bewijs |
+| Kern | **Groepscoaching 8 weken**: programma + wekelijkse groepscall (60 min) + rollenspellen + feedback op echte gesprekken + community | €497-997 | hoofdproduct |
+| Top | 1-op-1 coaching of workshop in een bedrijf (zie `onderzoek/ai-opleider-plan.md`) | op offerte | upsell |
 
 ## 4. Het programma (8 weken)
-1. **Je doelklant en je boodschap:** wie, welke pijn, welke belofte (1 zin).
-2. **Je profiel als etalage:** bio, vastgezette posts, hoogtepunten.
-3. **Filmen met je gsm:** opstelling, licht, geluid, houding (opname-coach-principes).
-4. **Hooks die de duim stoppen:** de eerste 2 seconden, tekst + stem + beeld op één lijn.
-5. **5 formats die altijd werken:** mening, achter de schermen, bewijs, klantverhaal, split-carrousel.
-6. **Captions en de vaste oproep:** formule + reactiewoord dat een gesprek start.
-7. **Van reactie naar klant:** DM-scripts, gratis analyse/kennismaking, opvolgen.
-8. **Je weekritme met AI:** 1 uur per week plannen, filmen in 20 min, cijfers lezen en bijsturen.
-Elke week: 1 opdracht (video posten) + feedback in de groep.
+1. **Je aanbod in één zin:** wie help je, met welk probleem, welk resultaat. AI helpt formuleren en testen.
+2. **Je AI-assistent opzetten:** één assistent die je aanbod, prijzen en schrijfstijl kent. Veilig gebruik (wat voer je wel en niet in).
+3. **Content in 1 uur per week:** AI maakt ideeën, scripts en teksten; jij filmt of post. Korte video's met de gsm.
+4. **Van contact naar gesprek:** reactiewoord, DM's, eerste bericht, opvolging, met AI-sjablonen.
+5. **Het verkoopgesprek zonder pushen:** structuur (vragen, luisteren, probleem, voorstel), de methode van Jari.
+6. **Bezwaren:** "te duur", "ik denk erover na", "geen tijd". Oefenen met **AI als oefenklant** (rollenspel tot het vlot gaat).
+7. **Opvolgen en afsluiten:** voorstel of offerte met AI, opvolgberichten, doorverwijzingen vragen.
+8. **Je weekritme:** 1 uur AI-werk, vast aantal gesprekken, cijfers bijhouden en bijsturen.
+Elke week: 1 opdracht (bv. 3 gesprekken voeren, 2 posts) + feedback in de groep.
 
 ## 5. Bewijs opbouwen (voor de lancering)
 - **Pilot maart-april:** 5-8 deelnemers aan een sterk verlaagde prijs (bv. €97) in ruil voor eerlijke feedback, cijfers voor/na en een getuigenis (schriftelijk akkoord).
-- Eigen cases SGM: Michelle (3 → 5.000+), FLAXX, de klanten van januari.
+- Jari's verkoopverleden (5 jaar beste verkoper in de fitness) en eigen cases (klanten van januari).
 - Jari's eigen groei als levend voorbeeld ("zo groeide mijn account van X naar Y").
 
 ## 6. De funnel
