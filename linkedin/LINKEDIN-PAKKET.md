@@ -126,3 +126,7 @@ Daarna op je persoonlijk profiel bij Ervaring → SportGrowth Media → kies de 
 3. Job in het onderwijs (voltijds, korte of geen omschrijving)
 4. Padeltrainer · Belgium Padel Academy (vroeger Antwerp Padel Academy), 1 jaar
 5. Fitnesscoach · [naam fitnessstudio], 5 jaar: 'Vijf jaar fitnesscoach: leden begeleiden, trainingsschema's, de sfeer in een zaak mee opbouwen. Daarom weet ik wat een sportzaak nodig heeft om nieuwe leden te overtuigen.'
+
+## Links
+- Persoonlijk profiel: https://www.linkedin.com/in/jari-van-boxlaer-91957a312/
+- SGM-pagina: (volgt)
