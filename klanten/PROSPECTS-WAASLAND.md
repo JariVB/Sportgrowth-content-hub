@@ -6,6 +6,8 @@ The Padel Point: geen prospect (5/12, Jari: niet mee samenwerken).
 
 Status: leeg = nog niets · 👍 account al goed (compliment of overslaan) · 📩 eerste bericht (datum) · 🎥 analyse gestuurd · 📞 gesprek · ✅ klant · ✖ geen interesse
 
+**Ma 14/12 overdag:** binnenlopen Lokeren + 5 DM's, zie `klanten/uur-verkoop-14-12.md`.
+
 **Uur verkoop ma 30/11:** 7 contacten (Hangar, TC De Vallei, Padel9000 met filmpje; AKTIV, Fighters, Eclips DM; Pure Life mail). Opvolgen do 3/12 en ma 7/12. Za 5/12: nog niemand van de 7 gereageerd → opvolging naar 6 gestuurd (Pure Life: mail ma 7/12). Laatste bericht aan de 6: ma 7/12 (alleen wie dan nog niet antwoordde). Fighters Academy Lokeren → binnenlopen wo 9/12. Ma 7/12: laatste bericht aan de 6 gestuurd; dossier afgesloten (Pure Life: mail nog open).
 
 ## Verhuur per uur
@@ -13,7 +15,7 @@ Status: leeg = nog niets · 👍 account al goed (compliment of overslaan) · �
 | # | Zaak | Waar | Wat | Website | Instagram (volgers · laatste post) | Status |
 |---|---|---|---|---|---|---|
 | 1 | Botz Padel | Lokeren, Sinaai, Sint-Niklaas (De Jasmijn) | 11 velden, 1 abonnement voor 3 locaties, 6 indoor in Sint-Niklaas | botzpadel.be | | ✖ voorlopig: gesprek gehad + 2 reminders, geen reactie (10/11). Niet meer opvolgen; reageren ze zelf, dan graag |
-| 2 | Hangar Padel Club | Beveren (Vesten 43) | Indoor + outdoor, ±9 velden, cafetaria, shop | hangarpadel.be | | 📩 ma 30/11 DM + voorbeeldfilmpje (jeugdwerking) |
+| 2 | Hangar Padel Club | Beveren (Vesten 43) | Indoor + outdoor, ±9 velden, cafetaria, shop | hangarpadel.be | | ✖ vr 11/12: klacht over gebruik van hun affiche in oprichtersreel (onze fout). Reel verwijderd, excuses. Niet meer benaderen. |
 | 3 | LAGO Club Padel | Beveren (Pastoor Steenssensstraat 108a) | 3 velden (2 overdekt) | via Playtomic | | ✖ Jari kent hen (30/11): niet koud benaderen |
 | 4 | Pelgrim Padel | Lokeren | Padel | - | | |
 
@@ -31,7 +33,7 @@ Status: leeg = nog niets · 👍 account al goed (compliment of overslaan) · �
 | # | Zaak | Waar | Wat | Website | Instagram | Status |
 |---|---|---|---|---|---|---|
 | 9 | AKTIV GYM | Sint-Niklaas (Vlyminckshoek 6) | Personal training studio sinds 2012, max. 10 per sessie, vanaf €275/maand | aktivgym.be | | 📩 ma 30/11 DM (mooie foto's, amper video) |
-| 10 | Fierce Studios | Sint-Niklaas (Heihoekstraat 264) + Lokeren | Reformer pilates, nieuwe studio in Lokeren | fiercestudios.be | | |
+| 10 | Fierce Studios | Sint-Niklaas (Heihoekstraat 264) + Lokeren | Reformer pilates, nieuwe studio in Lokeren | fiercestudios.be | | 📩 DM 7/12 · 🚶 wo 9/12 binnengelopen Lokeren: niemand aanwezig · ✅ za 12/12 opvolg-DM (uitleg + cijfer Lokeren-fitness + gratis 15 min filmen). Laatste opvolging za 19/12 als geen antwoord. |
 | 11 | Pure Life Studio | Sint-Niklaas (2 locaties) | Pilates, yoga, aerial yoga, barre | purelifestudio.be | | 📩 ma 30/11 mail naar Sofie (geen DM mogelijk) |
 | 12 | CrossFit Lokeren | Lokeren | CrossFit-box (eigenaar Stijn) | crossfit.com | | |
 

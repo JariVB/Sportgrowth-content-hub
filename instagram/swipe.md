@@ -19,7 +19,21 @@ Werkwijze (vanaf 9/11):
 | @therealbrianmark | social media coach VS, 778K · vaste leermeester (Jari 24/11) | confronterende stelling in de camera, reactiewoord, split-screen-carrousel (2 beelden per slide, zin loopt van boven naar onder: 3.572x gedeeld) |
 | @kallawaymarketing | short-form strateeg (Kallaway), auteur van "Short-Form Storytelling Principles" (basis van onze scriptcheck 5p) · Jari 26/11 | hooks, opbouw van een verhaal in 30-60 s, visuele afwisseling |
 | @socialclips.nl | short-form bureau MKB, NL, 884 | case met cijfer vooraan (4x), klantnamen in bio, highlights Reviews/Virals, teamhumor |
+| @mysueno_sport | Belgisch sportmarketingbureau, 670 | klantcampagnes als collab (139K = 8,5x) |
+| @kiniclub.padel | sportcontent Ibiza, 1.625 | padel lifestyle-tour als collab (87,5K = 14,8x), highlights OUR WORK/COLLABS/BTS |
+| @allstarmedia.uk | agency cheerleading, 1.281 | content óp events als collab met de organisator (21x), "the leading agency for…" in bio |
 | @padelmyvibe | padel lifestyle | persoonlijk verhaal, "If I had to build a community for a padel club" |
+
+## Lessen 14/12 (trendonderzoek 2026-12-14, 31 profielen, geplakt in het gesprek)
+1. **Split-screen-carrousel blijft de bereikmachine:** Brian 8/12 emotioneel vader-zoonverhaal 75.000 likes, 3.066 reposts (niet-volgers). Zijn reels met reactiewoord halen de leads (GAME 94,9K = 4,1x, 983 verstuurd). → Onze split-carrousel (14/12) zit goed; volgende stap: een **persoonlijk/emotioneel verhaal** in die vorm, niet enkel tips.
+2. **Hook alignment (Kallaway, 57,5K, 952 reacties):** tekst in beeld + gesproken eerste zin + beeld zeggen exact hetzelfde. Nieuwe grafiek/b-roll elke 1,5-2 s (±25-30 wissels in 57 s), split en volledig beeld afwisselend. → Opgenomen in de postkaart (STRATEGIE 13, punt 4).
+3. **Kloon "High views vs Low views" (Tyler 112K = 2,1x):** viewbadges ploppen op ±1,7 s tussen de twee figuren. → Exact ons "Affiche vs. verhaal" (ma 21/12): badges 7 likes vs 3.700 op ±1,5 s.
+4. **Kleine sportagencies groeien via collabs met het resultaat:** MySueño (BE) 139K = 8,5x, Kini Club 87,5K = 14,8x, Allstar 40K = 21x, CollabClub 12K = 5,8x, allemaal collab met klant of event. Allstar: "comment if you want your team featured". → Elke klantpost als collab + **resultaat in de caption**; case Michelle do 17/12 als collab.
+5. **Mening tegen een herkenbare fout van de doelgroep** blijft de sterkste vorm in onze markt: Rene "Nederland heeft een tennisprobleem" 21,6K = 5,6x, "stop met ChatGPT-posters" 4,5x. → "Jullie Instagram is geen prikbord" wordt de mening van ma 28/12.
+6. **Bewijs op het profiel:** niche + hard cijfer in de bio (Allstar, Rene, Brian, Tyler) en een "Client Wins/Reviews"-highlight. → Profielupdate do 17/12: bio met het cijfer van Michelle + highlight "Resultaten".
+**Vergelijking met ons (statistieken.md):** filmdag-reel 62,6% overslaan, oprichtersreel 66,1%, ⅔ via stories, <2% Ontdekken. De toppers winnen het in de eerste 2 s (kloon, badges, beweging). Onze titels op een stilstaand beeld doen dat niet.
+**Niet overnemen:** nieuwe reactiewoorden (GAME, GROW, HOOK, GUIDE), Canva/CapCut (Claude maakt het), lidmaatschap/Clubhouse, playbooks als lokker. CTA blijft ANALYSE, maar **in de eerste regel van de caption én in beeld**.
+**Klantformats (nieuw):** humor-POV met lid/medewerker + seizoenshaakje (Padelclub Rotterdam oliebollen 3,4x, 18 s) · portretreeks "de mensen van de club/zaak" (VC Leest 2,5x) · collab-aankondiging met partner, geopend met bovenaanzicht (Melle 2,7x, Duinbergen 2,2x).
 
 ## Lessen 7/12 (PDF "SGM trendonderzoek 2026-12-07", ±27 profielen)
 1. **Emotionele, herkenbare split-screen-carrousel wint van verkoop:** Brian "My wife told me:" 3.500 likes (5-20x zijn verkoop-carrousels). Zelfde beeld boven en onder, één zin bovenaan. Verkoop-carrousels met reactiewoord halen wel de meeste reacties (361).
@@ -151,3 +165,24 @@ Voor SGM (vorm, niet het aanbod):
 3. Witte titelbalk bovenaan elke reel vanaf frame 0 als vaste huisstijl.
 4. Vastgezette reel: FLAXX-resultaat ("Racketmerk: 2x bereik met één reel").
 Niet overnemen: geldbeloftes (100k/mo), "DM 100k"-CTA, coachingaanbod.
+
+## 9/12 · @hidde_berg · carrousel "9 gewoontes om van editen je fulltime baan te maken" (12 slides)
+- Cover: getal + gewenst resultaat + lachend gezicht. "Swipe voor de gewoontes →".
+- Vast stramien per slide: teller (1/9) · blokletters + één woord in schuinschrift (goud) · 2 regels uitleg · 3 labels · herkenbaar UI-kaartje (streakkalender, DM, portfolio, prijstabel) · handgeschreven pijl · cliffhanger onderaan ("Maar waar richt je je op? →") · "bewaar voor later" op elke slide.
+- Slide 11: checklist "Sla deze op" (bewaren = sterkste signaal). Slide 12: "Comment start" voor een uitlegvideo (= ons ANALYSE).
+- Minpunt: AI-beelden in het portfolio-kaartje.
+- SGM-versie voorgesteld: "7 gewoontes die nieuwe leden binnenhalen" (ma 28/12), eigen beelden, CTA ANALYSE.
+
+## 10/12 · Les uit reel 3 Michelle (24 u, 3.779 weergaven)
+- 43% van de IG-kijkers via stories, 41% via feed, maar 11% via het tabblad Reels → het algoritme duwde weinig naar niet-volgers op IG.
+- Overslaan 64%: eerste frame = Cindy die stilstaat. Bevestigt de regel "beweging in de eerste seconde". Klantreels voortaan starten met actie of de sterkste zin (bv. "Dankzij haar heb ik de 10 Miles gelopen" als eerste woorden).
+- Likes vooral op het einde → mensen die blijven, vinden het goed. Probleem zit in de eerste 2 s.
+
+## 14/12 · @therealbrianmark · "I built my wife a team of Grok bots in 24 hours" (carrousel 11 slides)
+- 208 likes, 131 reacties (trefwoord "100K"), 46 keer gedeeld na 10 u. Vorm: 2 stills uit een podcastopname per slide, ondertitel onderaan, verhaal in 11 stappen (= onze split-carrousel, zie carrousel-tijdsprobleem).
+- Inhoud: "AI-bots" verpakken eigen ideeën in virale formats en monteren. Claim 500K weergaven in 24 u (niet te controleren, lead magnet).
+- Voor SGM: Jari heeft dit systeem al (Claude: ideeën → format → montage → caption). Geen extra tool nodig.
+- Idee (MENING, split-carrousel met Jari): "Een AI-bot kan je video monteren. Maar hij staat niet op je club om te filmen." → positionering: echte beelden + AI voor de montage. CTA blijft ANALYSE.
+
+## @mikewesterdijk · Fitly (17/12, via Claude in Chrome)
+Fitnessmarketing NL (Meta Ads + AI-opvolging + sales). 1.498 volgers, 1.500-2.800 views per reel. Sterkste vorm: klantcase met klant in beeld + titelbalk "[Klant] x FITLY" + groot resultaatcijfer in euro of klanten (beste: JvW Fitness 2.783 views). Tips in talking-head scoren lager (800-1.600). Les voor SGM: resultaat in klanten verkoopt beter dan weergaven; Instagram is bewijs, geen volgersmachine. Niet overnemen: garantie en omzetbeloftes. Zie producten/video-advertentie/IDEE.md.

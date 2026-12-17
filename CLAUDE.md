@@ -15,9 +15,14 @@ De `ig-*` skills in `.claude/skills/` komen uit
   tekens, lengte en hashtags betrouwbaar; beoordeel de rest zelf.
 - Uitleg voor het team: `instagram/HANDLEIDING.md`.
 - Officieel logo: S / G in een blauwe cirkel (`instagram/beeldbank/logo-sgm-origineel.png`, scherpe versie `logo-sgm-1080.png`). Gebruik dit op eindkaarten en covers.
+- **Strategie (kompas, 14/12):** `STRATEGIE.md`: doel tot 31/1, doelgroep, boodschap, klantenweg, weekritme, caption-formule, kalender tot 31/1 en de **autopiloot** (wat Claude elke dag/week zelf doet zonder dat Jari het vraagt). Volg die autopiloot in de ochtendroutine: op do staan alle posts van volgende week klaar (bestanden, covers, captions, stories), di de opnamesessie, ma de cijfers en de verkooplijst. Vraag Jari enkel iets als de keuze echt van hem is.
 - **Contentsysteem** (reeksen, weekritme, opbouw, afsluiter, gratis-analysetraject (DM)): `instagram/CONTENTSYSTEEM.md`. Elke nieuwe post volgt dit systeem.
 - **SGM-skills** (sgm-business, sgm-content-creator, sgm-designer, sgm-strateeg, sgm-webdevelopper): gebruik ze bij elke taak die erbij past (verkoop, posts, beelden, plannen, website). De bijgewerkte versie staat in `skills-sgm/` (herschreven 9/12); lees die als de geladen skill ervan afwijkt. Bij tegenspraak wint `instagram/CONTENTSYSTEEM.md` (recentste beslissingen). Geen bliksemschicht in de huisstijl.
 - Zakelijk e-mailadres: jari@sportgrowthmedia.be.
+- **Nooit content van andere accounts** (affiches, screenshots, profielen) in SGM-posts als slecht voorbeeld, ook niet geblurd, tenzij met hun schriftelijk akkoord. Gebruik een zelfgemaakt voorbeeld van een verzonnen club. (11/12: klacht Hangar Padel over hun affiche in de oprichtersreel.)
+
+## Tweede product (15/12)
+Bijberoep-pakket: **geschrapt** door Jari (15/12), bestanden blijven als archief in `producten/bijberoep-pakket/`. Padel-online: idee (`producten/padel-online/IDEE.md`). **Academy** (coachingprogramma in de stijl van Brian Mark voor coaches en lokale dienstverleners, breder dan sport): plan in `producten/academy/PLAN.md`, voorbereiding februari, pilot maart. Pas na het SGM-doel van 31/1. SGM-verkoop gaat altijd voor.
 
 ## Dagelijkse to-do
 
@@ -45,6 +50,14 @@ Checklist om af te vinken: https://claude.ai/artifact/DBgE35gbafou2zHS5PPqcV
 - Lees beide met `ArtifactData` vóór je de to-do opstelt; schrijf nieuwe taken met een `batch`.
 - Elke ochtend om ±7u30 start een routine in dit gesprek die dit automatisch doet.
 
+Opname-coach: https://claude.ai/artifact/MPBBtPndJUaUWU1B5edrXn (bron `instagram/opname-coach/opname-coach.html`)
+- Leest opstelling, houding en regie per zin luidop voor; feedback op testbeeld en takes (Claude via de pagina).
+- Collectie `opnames` (doc_id = korte naam): `titel`, `reel`, `postdatum`, `preset` (studio/staand/voice), `volgorde`, `actief`,
+  `context`, `extra`, optioneel `doel` (bv. `{"neus":[30,40]}`), `zinnen` [{zin, blik, gebaar, toon, nadruk, voorlezen}].
+  Elke nieuwe opname (opnamesessie, voice-over, shoot met Jari in beeld) zet Claude hier klaar met regie volgens sgm-content-creator.
+  Afgewerkte opnames: `actief: false`.
+- Collectie `takes`: feedback per take (opname, bestand, oordeel, punten). Lees die vóór het monteren om de beste take te kiezen.
+
 Reelscripts (overzicht voor de gsm): https://claude.ai/artifact/9u3C2nXGsL4CgptVc3yWPk
 - Bron: `instagram/reels/reelscripts.html`. Nieuwe of aangepaste scripts: daar bijwerken en opnieuw publiceren.
 
@@ -69,7 +82,7 @@ Regels voor de planning:
 - **Werkdagen:** hou de lijst rond een uur, tenzij Jari meer tijd meldt. Wil hij een dag niets doen,
   zet dan alleen wat op de gsm kan en die dag moet.
 - **Verkoop (vanaf 30/11, zie `instagram/CONTENTSYSTEEM.md` deel 4):** ma 20u-21u uur verkoop: 10 nieuwe zaken uit `klanten/PROSPECTS-WAASLAND.md`, waarvan 3 met een gratis voorbeeldfilmpje dat Claude de dinsdag ervoor klaarzet. Opvolgen na 3 en 7 dagen. Wo 10u30-12u 2-3 zaken in de buurt binnenlopen, wo-middag analyses en gesprekken. Na elke klant een doorverwijzing vragen. Doel per week: 10 contacten, 3 gesprekken, 1 voorstel. Status bijhouden in de prospectlijst.
-- **Vaste opnamesessie (vanaf 11/11):** elke woensdag 20 min in de studio-opstelling (gsm ±1,5 m, licht van voren, zwarte t-shirt, 4K 30 fps). Jari spreekt 3-4 teksten na elkaar in (elk 3 keer) voor de reels van de volgende week. Claude zet de teksten de dinsdag ervoor in de checklist en monteert alles in de grote studio (`instagram/studio/v2/studio-groot-sgm-leeg.png`, bureau zonder laptop). Eén studio voor alle reels. Monteer altijd vanuit het 4K-origineel (niet de 720p Beeble-uitvoer), anders oogt het wazig.
+- **Vaste opnamesessie (vanaf 11/11):** elke woensdag 20 min in de studio-opstelling (gsm ±1,5 m, licht van voren, zwarte t-shirt, 4K 30 fps). Jari spreekt 3-4 teksten na elkaar in (elk 3 keer) voor de reels van de volgende week. Claude zet de teksten de dinsdag ervoor in de checklist en monteert alles in de grote studio (`instagram/studio/v2/studio-groot-sgm-leeg.png`, bureau zonder laptop). Eén studio voor alle reels, maar wissel de standpunten af (14/12): A centraal, B bureauhoek, C zetelhoek, D dichtbij (`instagram/studio/hoeken/`), en af en toe een seizoensdetail. Nooit twee posts na elkaar met hetzelfde standpunt. Monteer altijd vanuit het 4K-origineel (niet de 720p Beeble-uitvoer), anders oogt het wazig.
 - **Opnames:** voor elke post met eigen beeld komt een shoot-taak (titel begint met "Shoot:") minstens
   2 dagen vóór de postdatum, monteren minstens 1 dag ervoor, en de post de dag ervoor ingepland.
   Groepeer shoots per locatie volgens de shotlist. Lukt die buffer niet, zeg het en stel voor de post
@@ -77,6 +90,16 @@ Regels voor de planning:
 
 Schrijf in het Nederlands (Vlaams), kort en concreet.
 Geen komma vlak voor of na "en" (dus niet "wat, waar, en hoe" of "en, als je wil, …"). Herschrijf de zin als er een tussenzin nodig lijkt.
+
+## Klantrapporten (statistieken)
+
+Stuurt Jari screenshots van statistieken van een klant (bv. Michelle), dan doet Claude meteen, zonder te vragen:
+1. Cijfers aflezen (welke post, welk meetmoment: 24 u, 7 d, 30 d of account 30 dagen) en invullen in `klanten/<klant>/rapport/metingen.json`.
+2. Pdf opnieuw maken: `node klanten/<klant>/rapport/rapport.js` → `rapport-<klant>.pdf`.
+3. De bijhorende "Meten: …"-taak in de checklist afvinken, committen en pushen.
+4. De pdf naar Jari sturen met 2-3 zinnen: wat opvalt (stijging, beste post, % niet-volgers).
+Onduidelijk welke post of welk moment? Kies het meest logische volgens het meetschema en zeg het erbij.
+Collab-posts: cijfers zijn SGM + klant samen; zo vermelden.
 
 ## Kosten en belastingen
 

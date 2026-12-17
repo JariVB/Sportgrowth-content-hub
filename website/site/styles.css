@@ -197,3 +197,7 @@ textarea{min-height:110px;resize:vertical}
 .founder-price s{font-size:24px;opacity:.65;margin-left:6px}
 .founder a{color:#fff;font-weight:600;text-decoration:underline}
 @media (max-width:700px){.founder{padding:22px 20px}.founder-price{font-size:28px}.founder-price b{font-size:38px}}
+
+.proof img{border-radius:var(--radius);border:1px solid var(--line)}
+.proof figcaption{margin:12px 0 24px;font-size:15px;color:var(--muted)}
+.proof figcaption b{display:inline-block;color:var(--navy);background:var(--cyan);font-size:13px;padding:3px 9px;border-radius:5px;margin-right:8px}

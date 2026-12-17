@@ -21,7 +21,9 @@ Klantaccounts: hun (toekomstige) leden, in de stem van de klant.
 - **Elke 1,5-2 s iets nieuws**: cut, label, cijferkaart, zoom.
 - **Eén gedachte per clip, één CTA per post.**
 - **Ondertitels** bij elke gesproken reel (kort, 2-4 woorden per regel, kernwoord in accentkleur).
-- **Echte beelden** van de zaak of van Jari. Geen AI-beelden van mensen (Instagram zet er "AI-content" bij en het ondermijnt de boodschap). Voorbeelden van andere accounts: als citaat met bron in beeld (@account), zonder hun geluid.
+- **Echte beelden** van de zaak of van Jari. Geen AI-beelden van mensen (Instagram zet er "AI-content" bij en het ondermijnt de boodschap). Voorbeelden van andere accounts: zie Rechten van anderen.
+- **Rechten van anderen** (regel na klacht 11/12): nooit beeld, affiche, screenshot of profiel van een ander account gebruiken als *slecht* voorbeeld, ook niet geblurd of anoniem: herkenbaar is herkenbaar, en het blijft hun foto en ontwerp. Slecht voorbeeld = altijd zelf nagemaakt voor een verzonnen club. Goed voorbeeld van een ander account: enkel na hun akkoord (DM vooraf), met @bron in beeld en zonder hun geluid.
+- **Rechtencheck vóór elke post**: elk beeld is van SGM, van een klant met akkoord, of zelf gemaakt. Herkenbare personen gaven toestemming. Twijfel = niet gebruiken.
 - **Toestemming**: wie herkenbaar in beeld komt, gaf akkoord. Kinderen: via de club/ouders.
 
 ## Weekmix SGM (ma, di, do om 18u)
