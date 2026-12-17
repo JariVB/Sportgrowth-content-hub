@@ -28,7 +28,7 @@ Website (bij "Contactgegevens"): sportgrowthmedia.be
 Profiel → Info toevoegen:
 
 ```
-Als padeltrainer zie ik het elke week: volle velden, lachende leden, spannende tornooien. En dan open ik Instagram. Een affiche. Of niets.
+Ik werkte 5 jaar als fitnesscoach en geef padelles bij de Jan Stilten Padel Academy. Ik zie het elke week: volle zalen en velden, lachende leden, spannende tornooien. En dan open ik Instagram. Een affiche. Of niets.
 
 Dat vond ik zonde. Daarom begon ik SportGrowth Media.
 
@@ -118,3 +118,11 @@ Daarna op je persoonlijk profiel bij Ervaring → SportGrowth Media → kies de 
 ## Later (optioneel)
 - Eén keer per week je beste Instagram-post opnieuw delen op LinkedIn (2 min). Inplannen kan met Buffer (gratis, 3 kanalen).
 - Connecteren met zaakvoerders na een gesprek of bezoek.
+
+
+## Ervaring (aangevuld 17/12)
+1. Oprichter · SportGrowth Media (nov 2026 – heden)
+2. Padeltrainer · Jan Stilten Padel Academy (Sint-Niklaas, freelance)
+3. Job in het onderwijs (voltijds, korte of geen omschrijving)
+4. Padeltrainer · Belgium Padel Academy (vroeger Antwerp Padel Academy), 1 jaar
+5. Fitnesscoach · [naam fitnessstudio], 5 jaar: 'Vijf jaar fitnesscoach: leden begeleiden, trainingsschema's, de sfeer in een zaak mee opbouwen. Daarom weet ik wat een sportzaak nodig heeft om nieuwe leden te overtuigen.'
