@@ -28,7 +28,7 @@ Forfait = 30% van de brutowinst (max. €6.070 voor 2026), zonder verlies. Werke
 | Bureau-inrichting (stoel, lamp, scherm, decor studio) | 100% | factuur | nog niet |
 | Verplaatsingen met de auto (shoots, klanten, binnenlopen) | beroepsdeel volgens rittenlijst; % aftrek hangt af van de auto: plug-in hybride benzine (bouwjaar 2021, **gekocht in 2026**). Wagen + laadkosten: CO₂ ≤ 50 g/km → 120% − 0,5% × CO₂ (max. 100%), 51-75 g/km → max. 75%. **Benzine mogelijk niet aftrekbaar** (te bevestigen door Xerius 17/12). Laadfacturen/thuisladen apart bijhouden | **rittenlijst** (rittenlijst-2026.md + tab in Sheet) + tank-/onderhoudsfacturen | ✅ gestart 3/12 |
 | Visitekaartjes, drukwerk, flyers | 100% | factuur | ⏳ Vistaprint-factuur |
-| Kledij **met SGM-logo** (merch Anthem) | ⚠️ 100% als reclame/werkkledij? navragen bij Xerius (gewone kledij met logo is niet eenduidig) | factuur | gepland |
+| Kledij **met SGM-logo** (merch Anthem) | 100% als publiciteitskost, meteen (niet afschrijven), **mits groot en opvallend logo** (rug 30 cm ✅; enkel een klein borstlogo wordt vaak geweigerd), geen luxekledij. Bedrag incl. btw (vrijgesteld). Praktijk volgens Dexxter/Business Textiles, ⚠️ laten bevestigen door Xerius | factuur met 'bedrukte bedrijfskledij met logo' + foto van de kledij | gepland |
 | Gewone kledij | 0% | – | – |
 | Opleiding, boeken, cursussen (marketing, video) | 100% | factuur | – |
 | Advertenties (Meta, Google) | 100% | factuur Meta | later |
@@ -75,3 +75,7 @@ Forfait = 30% van de brutowinst (max. €6.070 voor 2026), zonder verlies. Werke
 - Eenmanszaak: volledige jaarschijf in het jaar van aankoop en degressief afschrijven zouden nog mogen (afgeschaft voor vennootschappen) → bevestigen.
 - Investeringsaftrek (nieuw materiaal, ≥ 3 jaar afgeschreven): bestaat, maar % en voorwaarden (beroepsgebruik, winst nodig, overdracht bij verlies) navragen. In een verliesjaar levert ze meestal weinig op.
 - Vraag 7 aan Xerius uitbreiden: "Grens incl. btw voor mij? Volledige jaarschijf in het aankoopjaar? Investeringsaftrek bij verlies of gemengd gebruik?"
+
+## Kledij met logo en geschenken (17/12)
+- Zelf gedragen, groot logo (rug 30 cm): publiciteitskost, meteen aftrekbaar. Factuur met vermelding 'bedrukte bedrijfskledij' + foto in de map.
+- Uitdelen aan klanten: goedkope reclameartikelen met logo (t-shirt, pet) = reclame. Gerichte duurdere cadeaus = relatiegeschenk, in de personenbelasting meestal maar 50% aftrekbaar ⚠️ bevestigen. De €50-grens geldt voor de btw en is voor SGM niet van belang (geen btw-aftrek).
