@@ -22,9 +22,10 @@ Bewijs: bankdetail (geen factuur). Echte factuur nog downloaden waar "factuur no
 | 26/11/2026 | Xerius Contact | btw-activatie (€65 + 21% btw; btw niet terugvorderbaar door vrijstelling) | €78,65 | aanloop | factuur 2026/CONTACT/F/2632335 (Drive, 2. Kosten) | ✅ betaald 26/11 |
 | 27/11/2026 | Vistaprint | 250 visitekaartjes met QR-code (€29,32 + 21% btw) | €35,48 | beroepskost | ✅ factuur 0241027560 (Drive, 2. Kosten) | ✅ betaald 27/11 |
 | 27/11/2026 | Anthropic (Claude) | Claude Pro 27/11-27/12 €21,78 + €0,61 bankkosten | €22,39 | beroepskost | ✅ factuur WZB6CLI2-0009 (Drive, 2. Kosten) + bankdetail | nee |
-| | | **Totaal** | **€628,68** | | | |
+| 17/12/2026 | Leen Van Loey (merch) | hoodie AM101 + t-shirt AM015, navy, bedrukte bedrijfskledij met bedrijfslogo op borst en rug (leverancier vrijgesteld, geen btw) | €70,00 | beroepskost (publiciteit) | ✅ factuur 2026-015 (Drive, 2. Kosten) + foto kledij | ⏳ betalen vóór 31/12 (vervalt 16/1) |
+| | | **Totaal** | **€698,68** | | | |
 
-Nog aan te vullen: merch (factuur gevraagd 17/12), Accountable-abonnement, verplaatsingen (rittenlijst), Claude 27/12, auto (jaarafsluiting 28/12).
+Nog aan te vullen: Accountable-abonnement, verplaatsingen (rittenlijst), Claude 27/12, auto (jaarafsluiting 28/12).
 Per buitenlandse kaartbetaling rekent de bank €0,61 behandelingskosten bovenop het factuurbedrag (Claude: factuur €21,78 + €0,61 = €22,39 afgeschreven). Ook die zijn een kost.
 
 Drive: SportGrowth Media / SGM / SGM-administratie (1. Inkomsten · 2. Kosten (bewijzen) + submap Bankbewijzen + Google Sheet "Kostenregister 2026 SGM" · 3. Xerius en officieel · 4. Contracten en offertes). Opgeladen 25/11.
