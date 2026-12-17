@@ -129,4 +129,4 @@ Overgeslagen: Hammer Padel (Spaans merk), Cross Training Gym Lokeren (stil sinds
 
 | Zaak | Hoe | Datum | Status |
 |---|---|---|---|
-| Ademkracht Fitness · @ademkrachtfitness | volgde SGM via de case-reel Michelle | do 17/12 19u42 | Jari volgt terug + DM (bedankje + vraag). Profiel nog te bekijken (plaats, laatste posts) |
+| Ademkracht Fitness · @ademkrachtfitness | volgde SGM via de case-reel Michelle | do 17/12 19u42 | Lokerenbaan (posts zeggen 'Zele'). 902 volgers, post wekelijks maar bijna enkel ontworpen affiches met poserende foto's (opendeurdag 'Koffie & Kracht' 25+28/11: 12 bezoekers). Coach Lieve (persoonlijke start), yoga Tina do 19u30, 24/7, bio in het Engels zonder plaats. Volgt Michelle. Jari volgt terug, DM 17/12 (bedankje + gratis analyse). Analyse klaar in het gesprek |
