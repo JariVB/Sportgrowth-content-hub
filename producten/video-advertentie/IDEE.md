@@ -24,6 +24,7 @@ Michelle: boost reel 3 vanaf 4/1 (staat al gepland) + haar DM-antwoord met prijs
 
 ## Meten bij Michelle (beslist Jari 17/12)
 SGM neemt haar werk niet over: het is haar zaak. SGM meet enkel:
-- **Berichten/aanvragen:** Jari telt zelf via haar Business Suite (statistieken boost: gestarte gesprekken + nieuwe gesprekken in de inbox, enkel aantallen). 23/12, 4/1, 18/1.
-- **Nieuwe klanten:** één vraag aan Michelle, telkens bij een contactmoment (4/1, rapport 15-20/1): "Hoeveel nieuwe klanten sinds de video's en hoe vonden ze je?"
+- **Berichten via de boost:** Jari leest af in de statistieken van haar advertentie (gestarte gesprekken). Jari heeft geen toegang tot haar inbox.
+- **Alle berichten:** ruwe schatting van Michelle, samen met de vraag over klanten.
+- **Nieuwe klanten:** één vraag aan Michelle, telkens bij een contactmoment (4/1, rapport 15-20/1): "Hoeveel mensen stuurden je ongeveer een bericht sinds de video's, en hoeveel werden klant?"
 Geen labels, geen extra werk voor haar.
