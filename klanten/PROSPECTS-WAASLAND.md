@@ -124,3 +124,9 @@ Overgeslagen: Hammer Padel (Spaans merk), Cross Training Gym Lokeren (stil sinds
 | - | 2 | Handbalclub Dendermonde · @hbcdendermonde | Dendermonde | 871 | 19/11/2026 | Matchday-affiches | club, actief |
 | - | 2 | Athletic Club Sint-Niklaas · @ac_sintniklaas | Sint-Niklaas | 207 | 17/11/2026 | Uitslag-graphics | club |
 | - | 0-1 | Royal Gym Gent, Shoonya Dance, Racing Wetteren, Revamotion, HC Lokeren, Fier, Nest³, KERN Pilates, flow. | | | | Al goed bezig | ✖ |
+
+## Warme leads (inbound)
+
+| Zaak | Hoe | Datum | Status |
+|---|---|---|---|
+| Ademkracht Fitness · @ademkrachtfitness | volgde SGM via de case-reel Michelle | do 17/12 19u42 | Jari volgt terug + DM (bedankje + vraag). Profiel nog te bekijken (plaats, laatste posts) |
