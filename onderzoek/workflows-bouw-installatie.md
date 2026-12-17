@@ -247,3 +247,57 @@ Ja, **als je het zo opzet**:
 - **Contract:** AI maakt concepten, de klant keurt goed; aansprakelijkheid beperkt tot bv. het bedrag van 12 maanden beheer; heldere afspraken over herstel en wat niet inbegrepen is.
 - **Starten met laag risico:** eerst workflows zonder geld of gevoelige gegevens (aanvragen opvangen, werfverslag, reviews), pas later facturen en boekhouding.
 - **Een rechtsvorm met beperkte aansprakelijkheid** (BV) overwegen zodra er meerdere klanten zijn; bespreken met een boekhouder.
+
+## 10. Profiel van de technische partner
+### Moet hebben
+1. **Minstens 3 jaar automatisaties en koppelingen in productie bij KMO's** (n8n, Make of Zapier, API's, webhooks), met referenties die je kunt bellen.
+2. **Programmeerervaring** (JavaScript of Python) voor wat no-code niet kan.
+3. **AI-toepassingen in productie**: instructies schrijven en testen, AI laten antwoorden uit eigen documenten, fouten en misleiding opvangen, kosten bewaken.
+4. **Beveiliging als gewoonte**: tweestapsverificatie, sleutels in een kluis, minimale rechten, back-ups, logboek, bewaking met meldingen.
+5. **GDPR in de praktijk**: verwerkersovereenkomsten, EU-hosting, zo weinig mogelijk gegevens.
+6. **Werkt netjes**: versiebeheer, testomgeving, documentatie die iemand anders kan volgen.
+7. **Eigen zaak met beroepsaansprakelijkheidsverzekering.**
+8. **Een vervanger**: wat als hij ziek of op vakantie is? (tweede persoon of klein bureau)
+9. **Kan uitleggen aan een aannemer**, in het Nederlands.
+
+### Mooi meegenomen
+- koppelingen met boekhoud- en facturatiesoftware (Peppol, Exact, Odoo, Teamleader, Robaws)
+- telefoon-AI (Vapi, Retell)
+- Microsoft 365 / Google Workspace beheer
+- ervaring in de bouwsector
+
+### Rode vlaggen
+- enkel cursussen of YouTube, geen werk in productie
+- "alles kan", zonder over risico's te praten
+- wil alles op zijn eigen accounts
+- geen documentatie, geen back-upplan
+- kan niet uitleggen hoe hij een fout herstelt
+- veel te goedkoop
+
+### Testvragen in het gesprek
+1. Toon een workflow die je bouwde en nu nog draait. Wat ging er ooit mis en hoe heb je het opgelost?
+2. Hoe merk je dat een workflow stilvalt, nog vóór de klant het merkt?
+3. Hoe zet je een vorige versie terug?
+4. Waar bewaar je wachtwoorden en API-sleutels?
+5. Hoe voorkom je dat een AI die mails leest, misleid wordt?
+6. Welke tools gebruik je met EU-hosting?
+7. Wat staat er in jouw documentatie bij oplevering?
+8. Wat als jij twee weken onbereikbaar bent?
+9. Hoe bewaak je de AI-kosten per klant?
+10. Mag ik twee klanten van je bellen?
+
+### Betaalde proefopdracht
+Laat workflow 1 (aanvragen opvangen) bouwen voor de demo met de verzonnen installateur. Beoordeel: werkt het, foutafhandeling, documentatie, hoe snel hij een fout herstelt die jij er zelf in stopt.
+
+### Waar vinden
+- partnerlijsten van Make en n8n (experts per land)
+- Malt en LinkedIn (zoek op n8n, Make, AI-automatisatie, België)
+- lokale IT-bedrijven die al KMO's beheren (sterk voor beveiliging en back-ups)
+- n8n- en Make-communities
+
+### Afspraken met de partner
+- samenwerkingsovereenkomst: wie doet wat, herstel- en antwoordtijden, vervanging
+- vertrouwelijkheid en verbod om jouw klanten rechtstreeks over te nemen
+- sjablonen en werkwijze: van wie, en wat bij een breuk
+- vergoeding: vaste prijs per workflow + vast bedrag per klant per maand voor beheer, of uurtarief (indicatief €60-100/u voor een ervaren freelancer)
+- verzekering en aansprakelijkheid op papier
