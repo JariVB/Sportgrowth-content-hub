@@ -183,3 +183,6 @@ Niet overnemen: geldbeloftes (100k/mo), "DM 100k"-CTA, coachingaanbod.
 - Inhoud: "AI-bots" verpakken eigen ideeën in virale formats en monteren. Claim 500K weergaven in 24 u (niet te controleren, lead magnet).
 - Voor SGM: Jari heeft dit systeem al (Claude: ideeën → format → montage → caption). Geen extra tool nodig.
 - Idee (MENING, split-carrousel met Jari): "Een AI-bot kan je video monteren. Maar hij staat niet op je club om te filmen." → positionering: echte beelden + AI voor de montage. CTA blijft ANALYSE.
+
+## @mikewesterdijk · Fitly (17/12, via Claude in Chrome)
+Fitnessmarketing NL (Meta Ads + AI-opvolging + sales). 1.498 volgers, 1.500-2.800 views per reel. Sterkste vorm: klantcase met klant in beeld + titelbalk "[Klant] x FITLY" + groot resultaatcijfer in euro of klanten (beste: JvW Fitness 2.783 views). Tips in talking-head scoren lager (800-1.600). Les voor SGM: resultaat in klanten verkoopt beter dan weergaven; Instagram is bewijs, geen volgersmachine. Niet overnemen: garantie en omzetbeloftes. Zie producten/video-advertentie/IDEE.md.
