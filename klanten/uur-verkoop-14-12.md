@@ -8,7 +8,7 @@ Kijk eerst op Google of ze open zijn en noteer het adres. Open overdag = eerst.
 
 | # | Zaak | Adres | Toon op de gsm | Haakje | Resultaat |
 |---|---|---|---|---|---|
-| 1 | Radar Padelclub | Gentse Steenweg 144B | voorbeeld padelclub + oprichtersreel | "Wie nog nooit padel speelde, ziet nu vooral affiches. Een filmpje van een eerste keer haalt de drempel weg." | |
+| 1 | Radar Padelclub | Gentse Steenweg 144B | voorbeeld padelclub + oprichtersreel | "Wie nog nooit padel speelde, ziet nu vooral affiches. Een filmpje van een eerste keer haalt de drempel weg." | 🚶 do 17/12 ±14u gesloten → avond (18u-21u) of weekend langs |
 | 2 | P-Padel | Gentse Steenweg 151 (naast Radar) | voorbeeld padelclub | idem, kort | |
 | 3 | Pelgrim Padel | adres via Google | voorbeeld padelclub | eerst Instagram checken in de auto | |
 | 4 | NRG Fitness Lokeren | adres via Google | reel fitness Lokeren (Michelle) | "Een fitness in Lokeren ging van 3 naar 3.700 weergaven met één video van een echte les." | |
