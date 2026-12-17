@@ -13,6 +13,7 @@ Video's maken is één module, geen apart programma meer. Achtergrond: `onderzoe
 Filter: veel concurrentie · makkelijk te starten · klant kiest zelf (geen doorverwijzing) · ze zitten al op sociale media maar het levert weinig op.
 1. **Eerst:** personal trainers, online en lifestylecoaches, yoga/pilates/dans, massage en wellness, schoonheid en nagels.
 2. **Daarna:** starters in bijberoep, fotografen en videografen, diëtisten, consultants en freelancers.
+3. **Fitnesszaken en studio's (met personeel):** niet het groepsprogramma, wel een **training voor het team**: "van proefles naar abonnement" (verkoopgesprek, bezwaren, opvolging met AI, oud-leden terughalen). Sterkste bewijs van Jari (5 jaar beste abonnementsverkoper). Prijs: workshop of traject op offerte. Combineert met SGM (SGM brengt de aanvragen, de training zet ze om).
 - Ze verkopen een dienst van €50 of meer: 1-2 extra klanten betalen het programma terug.
 - Goed in hun vak, maar verkopen voelt opdringerig en ze hebben geen tijd voor content en opvolging.
 - Niet: wie al een wachtlijst heeft, webshops, dropshipping, "snel rijk"-zoekers.
