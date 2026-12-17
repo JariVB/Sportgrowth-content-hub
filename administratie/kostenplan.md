@@ -79,3 +79,12 @@ Forfait = 30% van de brutowinst (max. €6.070 voor 2026), zonder verlies. Werke
 ## Kledij met logo en geschenken (17/12)
 - Zelf gedragen, groot logo (rug 30 cm): publiciteitskost, meteen aftrekbaar. Factuur met vermelding 'bedrukte bedrijfskledij' + foto in de map.
 - Uitdelen aan klanten: goedkope reclameartikelen met logo (t-shirt, pet) = reclame. Gerichte duurdere cadeaus = relatiegeschenk, in de personenbelasting meestal maar 50% aftrekbaar ⚠️ bevestigen. De €50-grens geldt voor de btw en is voor SGM niet van belang (geen btw-aftrek).
+
+## Auto: BMW X1 plug-in hybride (bouwjaar 2021, gekocht 2026) · Google-uitleg 17/12, nagekeken
+Aftrek = fiscaal % × **beroepsgebruik %** (uit de rittenlijst) en enkel bij werkelijke kosten (niet bij forfait).
+- Wagen + vaste kosten (afschrijving 3-4 jaar tweedehands, verzekering, onderhoud, taksen): CO₂ ≤ 50 g/km → formule 120% − 0,5% × coëfficiënt (benzine 0,95) × CO₂, max. 100%. Bij 43-48 g/km ±97-100%. Exacte CO₂: inschrijvingsbewijs vak V.7. ⚠️ Afbouw in latere jaren (uitleg zegt 95% in 2027, 90% in 2028): niet bevestigd.
+- Laden: 100% × beroeps%. Thuis laden enkel aantoonbaar met aparte meter/slimme laadpaal.
+- Benzine: uitleg zegt 50% in 2026-2027, 0% vanaf 2028 ⚠️ bevestigen.
+- Btw-deel: niet van toepassing (vrijgesteld).
+- **Realistisch beroeps%:** zakelijke km (rittenlijst, ±90 km in december) gedeeld door alle km van het jaar. Waarschijnlijk klein (±5-15%). Daarom: km-stand noteren bij aankoop/1 januari en 31 december.
+- Bewaren: aankoopfactuur, verzekering, onderhoud, taksen, tank- en laadbonnen, km-standen, rittenlijst.
