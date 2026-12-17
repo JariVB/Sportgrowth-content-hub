@@ -60,3 +60,9 @@ Forfait = 30% van de brutowinst (max. €6.070 voor 2026), zonder verlies. Werke
 - Tweede microfoon of draadloze set voor interviews met leden.
 - Merch met logo (herkenbaarheid bij shoots).
 - Later: Meta-advertenties voor de gratis analyse, zodra er een klant-case is.
+
+## Peppol / e-facturatie (17/12)
+- Sinds 1/1/2026 moeten B2B-facturen tussen Belgische btw-plichtigen elektronisch (meestal via Peppol), ook voor wie de vrijstellingsregeling kleine ondernemingen gebruikt (bron: Unizo, VLAIO; officiële tekst nog nakijken op efactuur.belgium.be). Tolerantieperiode (eerste 3 maanden 2026) is voorbij; boetes tot €5.000 vermeld.
+- SGM: elke factuur aan een zaak (bv. Michelle) via Peppol. Ook kunnen ontvangen.
+- Aftrek: abonnement op e-facturatiesoftware voor kleine ondernemingen 120% aftrekbaar (2024-2027, persbericht FOD Financiën). Factuur bewaren.
+- Te vragen aan Xerius (17/12): welke tool raden zij aan, en moeten facturen die in 2026 als pdf verstuurd werden opnieuw via Peppol?
