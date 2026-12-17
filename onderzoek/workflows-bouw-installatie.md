@@ -152,3 +152,53 @@ Een filmpje van 90 seconden met een verzonnen installateur:
 - **Wijzigende regels** (premies, btw, attesten): onderdeel van het maandelijkse beheer, en een reden waarom klanten het beheer houden.
 - **Software van de klant:** elke zaak werkt met iets anders. Kies 2-3 veelgebruikte pakketten als standaard en begin bij klanten die die al gebruiken.
 - **Adoptie:** ploegleiders moeten het gebruiken. Hou het zo simpel als een WhatsApp-bericht inspreken.
+
+## 8. Het maandelijkse beheer
+Vergelijking die een vakman meteen snapt: **een onderhoudscontract, zoals voor een warmtepomp.** Het systeem draait, iemand kijkt het na, en als er iets stuk gaat wordt het hersteld zonder discussie.
+
+### Wat erin zit
+| Onderdeel | Wat je concreet doet | Tijd/klant/maand (hyp.) |
+|---|---|---|
+| 1. Toolkosten | AI, telefoonminuten, automatisatieplatform, e-handtekening, sms: jij betaalt en rekent door (of fair use) | — |
+| 2. Bewaking | automatische controle of elke workflow draait, melding bij fouten, herstel binnen 1 werkdag | 15-30 min |
+| 3. Onderhoud | koppelingen herstellen als software verandert, updates, back-ups, toegang beheren | 15-45 min |
+| 4. Kwaliteit van de AI | steekproef van gesprekken, offertes en verslagen; antwoorden en instructies bijsturen; nieuwe vragen toevoegen | 30-60 min |
+| 5. Kleine aanpassingen | nieuwe prijzen, extra dienst, andere teksten, vakantieperiode (tot X per maand inbegrepen) | 0-60 min |
+| 6. Regels bijhouden | btw, premies, attesten, AI Act, GDPR: sjablonen aanpassen als er iets verandert | 10-20 min (gedeeld over alle klanten) |
+| 7. Maandrapport | aanvragen opgevangen, offertes verstuurd en getekend, meerwerk gefactureerd, geschatte uren bespaard | 10-20 min (grotendeels automatisch) |
+| 8. Ondersteuning | vragen van de zaakvoerder of de ploeg, uitleg aan een nieuwe medewerker | 0-30 min |
+| 9. Kwartaalgesprek | wat werkt, wat kan beter, voorstel voor een volgende workflow | 30 min per kwartaal |
+
+Totaal: **±1,5 tot 4 uur per klant per maand**, mits alle klanten op dezelfde basis draaien.
+
+### Wat er níét in zit (aparte offerte)
+- nieuwe workflows of pakketten
+- koppeling met andere software
+- grote wijzigingen (andere werkwijze, nieuwe vestiging)
+- opleiding op locatie voor de hele ploeg (na de opstart)
+
+### Drie niveaus
+| Niveau | Voor wie | Inbegrepen | Prijs/maand (indicatief) |
+|---|---|---|---|
+| **Basis** | 1-2 workflows | bewaking, onderhoud, toolkosten tot een limiet, herstel binnen 2 werkdagen, kwartaalrapport | €150-300 |
+| **Plus** | 3-6 workflows | + maandrapport, kwaliteitscontrole AI, 1 u aanpassingen, herstel binnen 1 werkdag | €300-600 |
+| **Volledig** | alle workflows | + 3 u aanpassingen, kwartaalgesprek, voorrang, ondersteuning voor de ploeg | €750-1.500 |
+
+### Rekenvoorbeeld (hypothese)
+Klant op Plus aan €400/maand: toolkosten ±€60-100, 2,5 u werk → ±€120-135 per uur.
+20 klanten = ±€8.000 per maand vaste inkomsten, ±50 u werk per maand.
+Hoe meer klanten op dezelfde basis, hoe minder tijd per klant.
+
+### Afspraken in het contract
+- **Accounts op naam van de klant** (telefoonnummer, software, gegevens), jij krijgt toegang. Eerlijk, beter voor GDPR, en de klant voelt zich niet gegijzeld. Je eigen sjablonen en werkwijze blijven van jou.
+- **Looptijd:** opstart + minimum 6 maanden beheer, daarna maandelijks opzegbaar met 1 maand opzeg.
+- **Bij opzeg:** export en overdracht; het systeem stopt of de klant neemt het zelf over.
+- **Toolkosten:** limiet per niveau (bv. aantal telefoonminuten), daarboven doorgerekend aan kostprijs.
+- **Verantwoordelijkheid:** AI maakt concepten, de klant keurt prijzen, offertes en facturen goed.
+- **Verwerkersovereenkomst** (GDPR) bij elke klant.
+
+### Waarom klanten blijven betalen
+1. Zonder beheer breekt het systeem binnen enkele maanden (software verandert).
+2. Het maandrapport toont elke maand wat het opbrengt.
+3. Regels veranderen, en zij willen daar niet mee bezig zijn.
+4. Het kwartaalgesprek levert telkens iets nieuws op.
