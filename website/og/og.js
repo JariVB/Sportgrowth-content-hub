@@ -1,18 +1,16 @@
-// Deelafbeelding (WhatsApp/Facebook/LinkedIn) 1200x630 -> site/img/og.jpg
-const { chromium } = require('/opt/node22/lib/node_modules/playwright');const fs=require('fs');
-const S=__dirname+'/../site', F=S+'/fonts';
-const f=n=>'data:font/woff2;base64,'+fs.readFileSync(F+'/'+n).toString('base64');
-const logo=fs.readFileSync(S+'/favicon.svg','utf8').replace('<svg ','<svg width="100%" height="100%" ');
-const st='data:image/jpeg;base64,'+fs.readFileSync(process.argv[2]).toString('base64');
-const html=`<style>@font-face{font-family:R;src:url(${f('rajdhani-700.woff2')})}@font-face{font-family:I;src:url(${f('inter-var.woff2')})}
-body{margin:0}#o{width:1200px;height:630px;display:flex;background:#0d1b3e;font-family:I;overflow:hidden}
-.l{flex:1;padding:58px 50px 50px 64px;display:flex;flex-direction:column;justify-content:space-between;color:#e9eef8}
-.k{font:600 19px I;color:#00d4ff;letter-spacing:.06em;text-transform:uppercase}
-h1{font:700 64px/1.02 R;margin:14px 0 0;color:#fff}h1 span{color:#00d4ff}
-.p{font-size:22px;color:#a8b6d3;margin-top:18px;max-width:30ch;line-height:1.4}
-.b{display:flex;align-items:center;gap:14px}.b .m{width:58px;height:58px}.b b{font:700 30px/1 R;display:block}.b i{font:500 10px I;color:#00d4ff;letter-spacing:.42em;font-style:normal}
-.r{width:430px;background:url(${st}) center 30%/cover;position:relative}.r:before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0d1b3e 0,rgba(13,27,62,0) 30%)}
-</style><div id="o"><div class="l"><div><div class="k">Instagram voor sportclubs en sportcentra</div>
-<h1>Wij maken de Instagram van <span>jouw club</span></h1><div class="p">Elke sport. Meer leden, sponsors en volle lessen. Wij doen het, jij geeft les.</div></div>
-<div class="b"><div class="m">${logo}</div><div><b>SportGrowth</b><i>MEDIA</i></div></div></div><div class="r"></div></div>`;
-(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1200,height:630}});await p.setContent(html);await p.evaluate(()=>document.fonts.ready);await p.locator('#o').screenshot({path:__dirname+'/og.png'});await b.close();})();
+// Open Graph-beeld sportgrowthmedia.be (1200x630) · 17/12
+const { chromium } = require('/opt/node22/lib/node_modules/playwright');
+const fs=require('fs'),R='/home/user/Sportgrowth-content-hub',F=R+'/website/site/fonts';
+const d=(p,t)=>`data:${t};base64,`+fs.readFileSync(p).toString('base64');
+const font=`@font-face{font-family:Rj;src:url(${d(F+'/rajdhani-700.woff2','font/woff2')})}@font-face{font-family:In;src:url(${d(F+'/inter-var.woff2','font/woff2')})}body{margin:0}`;
+const foto=d(R+'/instagram/reels/reel16-oprichter/cover-src-4254.jpg','image/jpeg');
+const html=`<div class="c" style="width:1200px;height:630px;position:relative;overflow:hidden;background:#0d1b3e">
+ <div style="position:absolute;right:0;top:0;width:520px;height:630px;background:url(${foto}) center 40%/cover"></div>
+ <div style="position:absolute;right:0;top:0;width:520px;height:630px;background:linear-gradient(90deg,#0d1b3e 0%,#0d1b3ecc 30%,#0d1b3e22 100%)"></div>
+ <div style="position:absolute;left:70px;top:90px;width:720px">
+  <div style="display:inline-block;background:#00d4ff;color:#0a1226;font:800 22px In;letter-spacing:1.5px;padding:8px 16px;border-radius:10px">SPORTGROWTH MEDIA</div>
+  <div style="margin-top:26px;font:700 76px/0.98 Rj;color:#fff;text-transform:uppercase">Meer leden voor<br>je sportzaak</div>
+  <div style="margin-top:12px;font:700 46px/1.05 Rj;color:#3fe0ff;text-transform:uppercase">met video's van je echte leden</div>
+  <div style="margin-top:34px;font:600 28px/1.3 In;color:#e6eefc"><span style="font:700 38px Rj;color:#3fe0ff">3 → 6.000+</span> weergaven voor een fitness<br>na 1 keer filmen · Lokeren · heel Vlaanderen</div>
+ </div></div>`;
+(async()=>{const b=await chromium.launch();const p=await b.newPage({viewport:{width:1200,height:630}});await p.setContent(`<style>${font}</style>`+html);await p.evaluate(()=>document.fonts.ready);await p.locator('.c').screenshot({path:R+'/website/site/img/og.jpg',type:'jpeg',quality:88});await b.close();})();
