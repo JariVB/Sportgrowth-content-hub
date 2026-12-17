@@ -95,3 +95,11 @@ Aftrek = fiscaal % × **beroepsgebruik %** (uit de rittenlijst) en enkel bij wer
 - Clausule voor maandpakketten: "Bedragen zonder btw (vrijgestelde kleine onderneming). Wordt SGM btw-plichtig, dan komt er 21% btw bij." Voor zakelijke klanten die btw recupereren verandert er dan netto niets. Bevestigen bij Xerius.
 - Opletten: omzetgrens €25.000 per jaar (alarm €22.500 in het Sheet). Peter met alle drie = €17.820 per jaar.
 - Altijd vermelden: looptijd, opzegtermijn, facturatiemoment (vooraf per maand). Facturen aan zaken via Peppol.
+
+### Aankoopbewijs auto (ontvangen 17/12)
+- BMW X1 sDrive25e (plug-in hybride benzine), eerste ingebruikname 4/11/2021, gekocht 27/05/2026 bij een garage (tweedehands, met btw).
+- Prijs: €28.490 incl. btw (€23.458,68 excl. + €5.031,32 btw), waarvan set 19"-banden/velgen + TPMS €1.239,67 excl. btw en korting €500. Voorschot €500 betaald met Bancontact.
+- Km-stand bij aankoop: 32.215 km.
+- ⚠️ Het document is een **bestelbon**, geen factuur → de echte factuur opvragen bij de garage en in Drive (2. Kosten) bewaren.
+- ⚠️ Gekocht vóór de start van SGM (26/11/2026) = privéwagen die je nu deels beroepsmatig gebruikt. Vragen aan Xerius: afschrijven op de aankoopprijs of op de waarde bij start? Pro rata vanaf 26/11? Beroeps% op basis van km vanaf 26/11?
+- Km-stand op 26/11 (start SGM) en op 31/12 noteren: dat bepaalt het beroeps% voor 2026.
