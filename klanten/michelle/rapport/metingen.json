@@ -1,314 +1,359 @@
 {
- "klant": "Michelle De Tobel",
- "zaak": "Voedingsconsulente Michelle · fitness in Lokeren",
- "account": "@detobelmichelle",
- "datum_rapport": "januari 2027",
- "periode_voor": "2/11 – 1/12/2026",
- "periode_na": "2/12/2026 – 1/1/2027",
- "account_cijfers": [
-  {
-   "wat": "Weergaven (alles)",
-   "voor": 10365,
-   "na": null
-  },
-  {
-   "wat": "Bereikte accounts",
-   "voor": 353,
-   "na": null
-  },
-  {
-   "wat": "Weergaven op reels",
-   "voor": 3,
-   "na": null
-  },
-  {
-   "wat": "Interacties op reels",
-   "voor": 1,
-   "na": null
-  },
-  {
-   "wat": "Profielbezoeken",
-   "voor": null,
-   "na": null
-  },
-  {
-   "wat": "Volgers (netto erbij)",
-   "voor": -1,
-   "na": null
-  }
- ],
- "posts": [
-  {
-   "naam": "Reel 3 · Cindy en Eva",
-   "datum": "9/12",
-   "collab": true,
-   "w24": 3751,
-   "w7": 6255,
-   "w30": null,
-   "niet_volgers": 80,
-   "gedeeld": 8,
-   "bewaard": 0,
-   "start": null,
-   "noot": "7 d: IG 1.456 + FB 4.799 · organisch 3.847 · via advertentie 2.176 (boost Michelle, €33,45 op 16/12, loopt nog) · 52 reacties · 8 keer gedeeld · 5 nieuwe volgers (FB) · 57 linkklikken (alle via advertentie). 24 u: 3.751 (organisch 3.186)"
-  },
-  {
-   "naam": "Reel 2 · eerste les",
-   "datum": "16/12",
-   "collab": false,
-   "w24": null,
-   "w7": null,
-   "w30": null,
-   "niet_volgers": null,
-   "gedeeld": null,
-   "bewaard": null,
-   "start": null,
-   "noot": ""
-  },
-  {
-   "naam": "Carrousel · starten in januari",
-   "datum": "23/12",
-   "collab": false,
-   "w24": null,
-   "w7": null,
-   "w30": null,
-   "niet_volgers": null,
-   "gedeeld": null,
-   "bewaard": null,
-   "start": null,
-   "noot": ""
-  },
-  {
-   "naam": "Reel 1 · nieuw toestel",
-   "datum": "30/12",
-   "collab": true,
-   "w24": null,
-   "w7": null,
-   "w30": null,
-   "niet_volgers": null,
-   "gedeeld": null,
-   "bewaard": null,
-   "start": null,
-   "noot": ""
-  }
- ],
- "resultaat": {
-  "start_reacties": null,
-  "berichten": 5,
-  "nieuwe_leden": 0,
-  "hoe_gevonden": "10/12: 'veel berichten voor de prijzen' na reel 3 (aantal nog te tellen door Michelle) · 16/12: nog geen nieuwe klanten; mensen vragen telkens naar de prijs, Michelle antwoordt met een uitnodiging voor een gesprek (drempel). Tip: prijsindicatie + gratis kennismaking met concrete dag."
- },
- "lessen": [
-  "Echte leden aan het woord scoren: van 3 weergaven op reels in 30 dagen naar ruim 3.000 in één dag, 3 op 4 kijkers volgden je nog niet.",
-  "Delen werkt: 43% van de Instagram-kijkers kwam via stories (jij, SGM, Cindy en Eva). Elke nieuwe video dus meteen in je story.",
-  "Het begin kan sterker: 64% scrolt in de eerste seconden door. Volgende video's starten met beweging of de sterkste zin, niet met iemand die stilstaat."
- ],
- "citaat": "",
- "volgende_stap": {
-  "pakket": "Basis",
-  "wat": "4 posts per maand waarvan 2 reels. Jij filmt met je gsm, ik zeg wat en monteer alles.",
-  "prijs": "€199 per maand · eerste maand €99 (Kickstart-voordeel) · maandelijks opzegbaar"
- },
- "metingen_detail": {
-  "reel3_24u": {
-   "tijd": "do 10/12 17u51",
-   "totaal": {
-    "weergaven": 3751,
-    "organisch": 3186,
-    "advertentie": 498,
-    "interacties": 57,
-    "reacties": 47,
-    "opmerkingen": 1,
-    "gedeeld": 7,
-    "opgeslagen": 1,
-    "nieuwe_volgers": 5,
-    "volgers": 957,
-    "niet_volgers": 2725
-   },
-   "instagram": {
-    "weergaven": 1310,
-    "bereik": 864,
-    "interacties": 33,
-    "likes": 29,
-    "gedeeld": 3,
-    "opgeslagen": 0,
-    "hookratio": 36.0,
-    "behoud": 60.4,
-    "gem_kijktijd_s": 10,
-    "lengte_s": 21,
-    "volgers": 534,
-    "niet_volgers": 760,
-    "vrouwen": 66.8,
-    "leeftijd": {
-     "18-24": 6.6,
-     "25-34": 38.4,
-     "35-44": 29.9,
-     "45-54": 14.6,
-     "55-64": 8.8,
-     "65+": 1.7
-    }
-   },
-   "facebook": {
-    "weergaven": 2460,
-    "organisch": 1892,
-    "advertentie": 506,
-    "interacties": 24,
-    "reacties": 18,
-    "opmerkingen": 1,
-    "gedeeld": 4,
-    "opgeslagen": 1,
-    "hookratio": 40.2,
-    "behoud": 35.9,
-    "gem_kijktijd_s": 10,
-    "volgers": 423,
-    "niet_volgers": 1975,
-    "nieuwe_volgers": 5,
-    "linkklikken": 9
-   },
-   "advertentie": {
-    "status": "actief, doorlopend (geen einddatum)",
-    "weergaven": 746,
-    "uitgegeven_eur": 7.42,
-    "gestart_door": "Michelle (niet door SGM)"
-   },
-   "instagram_app": {
-    "tijd": "do 10/12 17u55",
-    "weergaven_totaal": 3779,
-    "ig": 1312,
-    "fb": 2467,
-    "kijkers_ig": 855,
-    "gem_kijktijd_s": 10,
-    "bronnen": {
-     "verhalen": 42.9,
-     "overzicht": 40.9,
-     "tabblad_reels": 11.1,
-     "profiel": 2.5,
-     "ontdekken": 0.5
+  "klant": "Michelle De Tobel",
+  "zaak": "Voedingsconsulente Michelle · fitness in Lokeren",
+  "account": "@detobelmichelle",
+  "datum_rapport": "januari 2027",
+  "periode_voor": "2/11 – 1/12/2026",
+  "periode_na": "2/12/2026 – 1/1/2027",
+  "account_cijfers": [
+    {
+      "wat": "Weergaven (alles)",
+      "voor": 10365,
+      "na": null
     },
-    "overslaan": 64.0,
-    "delen": 0.3,
-    "vind_ik_leuk": 3.2,
-    "opslaan": 0.0,
-    "opnieuw_plaatsen": 0.1,
-    "opmerkingen": 0.0,
-    "likes_moment": "vooral op het einde (0:21)",
-    "leeftijd": {
-     "13-17": 1.5,
-     "18-24": 6.9,
-     "25-34": 35.9,
-     "35-44": 29.3,
-     "45-54": 15.3,
-     "55-64": 9.4,
-     "65+": 1.8
+    {
+      "wat": "Bereikte accounts",
+      "voor": 353,
+      "na": null
+    },
+    {
+      "wat": "Weergaven op reels",
+      "voor": 3,
+      "na": null
+    },
+    {
+      "wat": "Interacties op reels",
+      "voor": 1,
+      "na": null
+    },
+    {
+      "wat": "Profielbezoeken",
+      "voor": null,
+      "na": null
+    },
+    {
+      "wat": "Volgers (netto erbij)",
+      "voor": -1,
+      "na": null
     }
-   }
-  },
-  "facebook_pagina": {
-   "voor_2_11_tot_1_12": {
-    "weergaven": 62,
-    "interacties": 0,
-    "nieuwe_volgers": 0,
-    "linkklikken": 5,
-    "bron": "Business Suite, screenshot do 10/12 18u08"
-   },
-   "tussenstand_10_12": {
-    "periode": "±1/12-10/12 (te bevestigen)",
-    "weergaven": 2900,
-    "waarvan_advertentie": "±500",
-    "kijkers": 1800,
-    "interacties": 101,
-    "nieuwe_volgers": 4,
-    "linkklikken": 13,
-    "weergaven_3s": 952,
-    "kijktijd": "5 u 11 min",
-    "weergaven_volgers": 663,
-    "weergaven_niet_volgers": 2191,
-    "bron": "Business Suite, screenshot do 10/12 18u09"
-   }
-  },
-  "instagram_account": {
-   "voor_nov_30d": {
-    "periode": "±1/11-30/11 (Business Suite)",
-    "weergaven": 8400,
-    "weergaven_volgers": 8310,
-    "weergaven_niet_volgers": 100,
-    "bereik": 367,
-    "bereik_volgers": 350,
-    "bereik_niet_volgers": 18,
-    "interacties": 44,
-    "stories": 43,
-    "berichten": 7,
-    "top": "foto veld 358, Black Friday 318/316, agenda 275"
-   },
-   "tussenstand_10_12": {
-    "periode": "±1/12-10/12",
-    "weergaven": 4400,
-    "weergaven_volgers": 3216,
-    "weergaven_niet_volgers": 1220,
-    "bereik": 1200,
-    "bereik_volgers": 355,
-    "bereik_niet_volgers": 828,
-    "interacties": 64,
-    "stories": 9,
+  ],
+  "posts": [
+    {
+      "naam": "Reel 3 · Cindy en Eva",
+      "datum": "9/12",
+      "collab": true,
+      "w24": 3751,
+      "w7": 6255,
+      "w30": null,
+      "niet_volgers": 80,
+      "gedeeld": 8,
+      "bewaard": 0,
+      "start": null,
+      "noot": "7 d: IG 1.456 + FB 4.799 · organisch 3.847 · via advertentie 2.176 (boost Michelle, €33,45 op 16/12, loopt nog) · 52 reacties · 8 keer gedeeld · 5 nieuwe volgers (FB) · 57 linkklikken (alle via advertentie). 24 u: 3.751 (organisch 3.186)"
+    },
+    {
+      "naam": "Reel 2 · eerste les",
+      "datum": "16/12",
+      "collab": false,
+      "w24": 3206,
+      "w7": null,
+      "w30": null,
+      "niet_volgers": 69,
+      "gedeeld": 5,
+      "bewaard": 0,
+      "start": null,
+      "noot": "24 u: FB 2.297 + IG 909 · organisch 1.717 · via advertentie 1.336 (boost Michelle 16/12-23/12, €16,13 na 24 u) · 34 reacties · 5 keer gedeeld · 29 linkklikken (28 via advertentie) · 0 nieuwe volgers"
+    },
+    {
+      "naam": "Carrousel · starten in januari",
+      "datum": "23/12",
+      "collab": false,
+      "w24": null,
+      "w7": null,
+      "w30": null,
+      "niet_volgers": null,
+      "gedeeld": null,
+      "bewaard": null,
+      "start": null,
+      "noot": ""
+    },
+    {
+      "naam": "Reel 1 · nieuw toestel",
+      "datum": "30/12",
+      "collab": true,
+      "w24": null,
+      "w7": null,
+      "w30": null,
+      "niet_volgers": null,
+      "gedeeld": null,
+      "bewaard": null,
+      "start": null,
+      "noot": ""
+    }
+  ],
+  "resultaat": {
+    "start_reacties": null,
     "berichten": 5,
-    "top": "reel 3 (bereik 864)"
-   }
+    "nieuwe_leden": 0,
+    "hoe_gevonden": "10/12: 'veel berichten voor de prijzen' na reel 3 (aantal nog te tellen door Michelle) · 16/12: nog geen nieuwe klanten; mensen vragen telkens naar de prijs, Michelle antwoordt met een uitnodiging voor een gesprek (drempel). Tip: prijsindicatie + gratis kennismaking met concrete dag."
   },
-  "reel3_7d": {
-   "tijd": "wo 16/12 18u11",
-   "totaal": {
-    "weergaven": 6255,
-    "organisch": 3847,
-    "advertentie": 2176,
-    "facebook": 4799,
-    "instagram": 1456,
-    "interacties": 62,
-    "interacties_fb": 26,
-    "interacties_ig": 36,
-    "reacties": 52,
-    "opmerkingen": 1,
-    "gedeeld": 8,
-    "opgeslagen": 0,
-    "linkklikken": 57,
-    "linkklikken_organisch": 0,
-    "nieuwe_volgers": 5,
-    "volgers": 1174,
-    "niet_volgers": 4846
-   },
-   "advertentie": {
-    "status": "actief, doorlopend sinds 9/12",
-    "weergaven_campagne": 3068,
-    "uitgegeven_eur": 33.45
-   }
+  "lessen": [
+    "Echte leden aan het woord scoren: van 3 weergaven op reels in 30 dagen naar ruim 3.000 in één dag, 3 op 4 kijkers volgden je nog niet.",
+    "Delen werkt: 43% van de Instagram-kijkers kwam via stories (jij, SGM, Cindy en Eva). Elke nieuwe video dus meteen in je story.",
+    "Het begin kan sterker: 64% scrolt in de eerste seconden door. Volgende video's starten met beweging of de sterkste zin, niet met iemand die stilstaat."
+  ],
+  "citaat": "",
+  "volgende_stap": {
+    "pakket": "Basis",
+    "wat": "4 posts per maand waarvan 2 reels. Jij filmt met je gsm, ik zeg wat en monteer alles.",
+    "prijs": "€199 per maand · eerste maand €99 (Kickstart-voordeel) · maandelijks opzegbaar"
   },
-  "account_tussentijds_16_12": {
-   "tijd": "wo 16/12 18u15",
-   "bron": "Business Suite Statistieken, 'deze maand'",
-   "instagram": {
-    "weergaven": 6600,
-    "stijging_pct": 81.8,
-    "interacties": 79,
-    "interacties_stijging_pct": 316,
-    "volgers": 8,
-    "klikken_links": 19
-   },
-   "facebook": {
-    "weergaven": 5800,
-    "stijging_pct": 26323,
-    "interacties": 115,
-    "volgers": 5,
-    "klikken_links": 62
-   },
-   "top": "reel 3 6,3K (incl. boost) · volgende eigen posts ±300 (stay young 306, Recover 305, Insentials 291) · SGM-filmdagreel 207",
-   "noot": "incl. betaalde boost reel 3"
+  "metingen_detail": {
+    "reel3_24u": {
+      "tijd": "do 10/12 17u51",
+      "totaal": {
+        "weergaven": 3751,
+        "organisch": 3186,
+        "advertentie": 498,
+        "interacties": 57,
+        "reacties": 47,
+        "opmerkingen": 1,
+        "gedeeld": 7,
+        "opgeslagen": 1,
+        "nieuwe_volgers": 5,
+        "volgers": 957,
+        "niet_volgers": 2725
+      },
+      "instagram": {
+        "weergaven": 1310,
+        "bereik": 864,
+        "interacties": 33,
+        "likes": 29,
+        "gedeeld": 3,
+        "opgeslagen": 0,
+        "hookratio": 36.0,
+        "behoud": 60.4,
+        "gem_kijktijd_s": 10,
+        "lengte_s": 21,
+        "volgers": 534,
+        "niet_volgers": 760,
+        "vrouwen": 66.8,
+        "leeftijd": {
+          "18-24": 6.6,
+          "25-34": 38.4,
+          "35-44": 29.9,
+          "45-54": 14.6,
+          "55-64": 8.8,
+          "65+": 1.7
+        }
+      },
+      "facebook": {
+        "weergaven": 2460,
+        "organisch": 1892,
+        "advertentie": 506,
+        "interacties": 24,
+        "reacties": 18,
+        "opmerkingen": 1,
+        "gedeeld": 4,
+        "opgeslagen": 1,
+        "hookratio": 40.2,
+        "behoud": 35.9,
+        "gem_kijktijd_s": 10,
+        "volgers": 423,
+        "niet_volgers": 1975,
+        "nieuwe_volgers": 5,
+        "linkklikken": 9
+      },
+      "advertentie": {
+        "status": "actief, doorlopend (geen einddatum)",
+        "weergaven": 746,
+        "uitgegeven_eur": 7.42,
+        "gestart_door": "Michelle (niet door SGM)"
+      },
+      "instagram_app": {
+        "tijd": "do 10/12 17u55",
+        "weergaven_totaal": 3779,
+        "ig": 1312,
+        "fb": 2467,
+        "kijkers_ig": 855,
+        "gem_kijktijd_s": 10,
+        "bronnen": {
+          "verhalen": 42.9,
+          "overzicht": 40.9,
+          "tabblad_reels": 11.1,
+          "profiel": 2.5,
+          "ontdekken": 0.5
+        },
+        "overslaan": 64.0,
+        "delen": 0.3,
+        "vind_ik_leuk": 3.2,
+        "opslaan": 0.0,
+        "opnieuw_plaatsen": 0.1,
+        "opmerkingen": 0.0,
+        "likes_moment": "vooral op het einde (0:21)",
+        "leeftijd": {
+          "13-17": 1.5,
+          "18-24": 6.9,
+          "25-34": 35.9,
+          "35-44": 29.3,
+          "45-54": 15.3,
+          "55-64": 9.4,
+          "65+": 1.8
+        }
+      }
+    },
+    "facebook_pagina": {
+      "voor_2_11_tot_1_12": {
+        "weergaven": 62,
+        "interacties": 0,
+        "nieuwe_volgers": 0,
+        "linkklikken": 5,
+        "bron": "Business Suite, screenshot do 10/12 18u08"
+      },
+      "tussenstand_10_12": {
+        "periode": "±1/12-10/12 (te bevestigen)",
+        "weergaven": 2900,
+        "waarvan_advertentie": "±500",
+        "kijkers": 1800,
+        "interacties": 101,
+        "nieuwe_volgers": 4,
+        "linkklikken": 13,
+        "weergaven_3s": 952,
+        "kijktijd": "5 u 11 min",
+        "weergaven_volgers": 663,
+        "weergaven_niet_volgers": 2191,
+        "bron": "Business Suite, screenshot do 10/12 18u09"
+      }
+    },
+    "instagram_account": {
+      "voor_nov_30d": {
+        "periode": "±1/11-30/11 (Business Suite)",
+        "weergaven": 8400,
+        "weergaven_volgers": 8310,
+        "weergaven_niet_volgers": 100,
+        "bereik": 367,
+        "bereik_volgers": 350,
+        "bereik_niet_volgers": 18,
+        "interacties": 44,
+        "stories": 43,
+        "berichten": 7,
+        "top": "foto veld 358, Black Friday 318/316, agenda 275"
+      },
+      "tussenstand_10_12": {
+        "periode": "±1/12-10/12",
+        "weergaven": 4400,
+        "weergaven_volgers": 3216,
+        "weergaven_niet_volgers": 1220,
+        "bereik": 1200,
+        "bereik_volgers": 355,
+        "bereik_niet_volgers": 828,
+        "interacties": 64,
+        "stories": 9,
+        "berichten": 5,
+        "top": "reel 3 (bereik 864)"
+      }
+    },
+    "reel3_7d": {
+      "tijd": "wo 16/12 18u11",
+      "totaal": {
+        "weergaven": 6255,
+        "organisch": 3847,
+        "advertentie": 2176,
+        "facebook": 4799,
+        "instagram": 1456,
+        "interacties": 62,
+        "interacties_fb": 26,
+        "interacties_ig": 36,
+        "reacties": 52,
+        "opmerkingen": 1,
+        "gedeeld": 8,
+        "opgeslagen": 0,
+        "linkklikken": 57,
+        "linkklikken_organisch": 0,
+        "nieuwe_volgers": 5,
+        "volgers": 1174,
+        "niet_volgers": 4846
+      },
+      "advertentie": {
+        "status": "actief, doorlopend sinds 9/12",
+        "weergaven_campagne": 3068,
+        "uitgegeven_eur": 33.45
+      }
+    },
+    "account_tussentijds_16_12": {
+      "tijd": "wo 16/12 18u15",
+      "bron": "Business Suite Statistieken, 'deze maand'",
+      "instagram": {
+        "weergaven": 6600,
+        "stijging_pct": 81.8,
+        "interacties": 79,
+        "interacties_stijging_pct": 316,
+        "volgers": 8,
+        "klikken_links": 19
+      },
+      "facebook": {
+        "weergaven": 5800,
+        "stijging_pct": 26323,
+        "interacties": 115,
+        "volgers": 5,
+        "klikken_links": 62
+      },
+      "top": "reel 3 6,3K (incl. boost) · volgende eigen posts ±300 (stay young 306, Recover 305, Insentials 291) · SGM-filmdagreel 207",
+      "noot": "incl. betaalde boost reel 3"
+    },
+    "berichten_klanten_16_12": {
+      "bron": "Michelle via Jari, 17/12",
+      "periode": "9/12-16/12",
+      "berichten": 5,
+      "klanten": 0,
+      "noot": "enkel effect reel 3 (testimonial, geen duidelijke volgende stap). Reel 2 'eerste les' (16/12 18u) toont de eerste stap: berichten erna apart vragen op 4/1."
+    },
+    "reel2_24u": {
+      "tijd": "do 17/12 18u06",
+      "totaal": {
+        "weergaven": 3206,
+        "organisch": 1717,
+        "advertentie": 1336,
+        "interacties": 39,
+        "interacties_advertentie": 6,
+        "reacties": 34,
+        "opmerkingen": 0,
+        "gedeeld": 5,
+        "opgeslagen": 0,
+        "nieuwe_volgers": 0,
+        "volgers": 927,
+        "niet_volgers": 2085,
+        "linkklikken": 29,
+        "linkklikken_advertentie": 28
+      },
+      "facebook": {
+        "weergaven": 2297,
+        "interacties": 27
+      },
+      "instagram": {
+        "weergaven": 909,
+        "interacties": 12
+      },
+      "advertentie": {
+        "status": "actief, eindigt 23/12",
+        "weergaven": 2107,
+        "uitgegeven_eur": 16.13,
+        "gestarte_gesprekken": null,
+        "gestart_door": "Michelle (niet door SGM)"
+      },
+      "noot": "Advertentie-weergaven (2.107) tellen anders dan het overzicht (1.336 via advertentie); in het rapport het overzicht gebruiken."
+    },
+    "facebook_pagina_17_12": {
+      "tijd": "do 17/12 18u06",
+      "periode": "30 dagen",
+      "weergaven": 7600,
+      "stijging_pct": 13796,
+      "interacties": 138,
+      "volgers_nieuw": 6,
+      "linkklikken": 83,
+      "top": "reel 3 6,4K · reel 2 3,2K (beide met boost) · Recover 326 · SGM-filmdagreel 207 · reel 2 story 181 · 168"
+    }
   },
-  "berichten_klanten_16_12": {
-   "bron": "Michelle via Jari, 17/12",
-   "periode": "9/12-16/12",
-   "berichten": 5,
-   "klanten": 0,
-   "noot": "enkel effect reel 3 (testimonial, geen duidelijke volgende stap). Reel 2 'eerste les' (16/12 18u) toont de eerste stap: berichten erna apart vragen op 4/1."
-  }
- },
- "advertentie_michelle": "Bewust gestart door Michelle (10/12). In rapport organisch en betaald apart vermelden.",
- "akkoord_cijfers": "Ja, 10/12 18u31 (Messenger): cijfers gebruiken + taggen in SGM-post"
+  "advertentie_michelle": "Bewust gestart door Michelle (10/12). In rapport organisch en betaald apart vermelden.",
+  "akkoord_cijfers": "Ja, 10/12 18u31 (Messenger): cijfers gebruiken + taggen in SGM-post"
 }
