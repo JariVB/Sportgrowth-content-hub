@@ -109,3 +109,11 @@ Aftrek = fiscaal % × **beroepsgebruik %** (uit de rittenlijst) en enkel bij wer
 ## Status 17/12 (Jari)
 Bevestigd door Jari: Peppol verplicht, afschrijven (grens, termijnen, volledige jaarschijf, opstartjaar pro rata), kledij met groot logo 100% meteen, auto (gramformule, laden 100%, benzine 50% in 2026-2027, × beroeps%), auto inbrengen op marktwaarde 26/11 pro rata 36/365, offertes zonder btw met vermelding vrijstelling. De ⚠️ in die secties vervallen. Blijft gelden: SGM is vrijgesteld → nooit btw recupereren, alles incl. btw als kost.
 Nog open voor Xerius: btw-grens €25.000 (wat bij overschrijding), clausule "21% btw erbij", klantenlisting, forfait of werkelijke kosten + verlies van loon aftrekken + winst of baten, Peppol-tool + al verstuurde pdf-facturen, thuisladen bewijzen, bewaartermijn, VAPZ.
+
+## Antwoorden 17/12 (Jari, bevestigd)
+1. **SGM = winst** (geen baten). Forfait 30% (max €6.070 in 2026) of werkelijke kosten: kiezen bij de aangifte (lente 2027), elk jaar opnieuw. Loon kan forfait houden, SGM werkelijke kosten. **Verlies SGM wordt afgetrokken van het loon** → alle kosten bewijzen loont. Verwachting 2026: werkelijke kosten.
+2. **Btw-grens:** 2026 pro rata vanaf 26/11 ≈ **€2.465** (36 dagen). 2027: **€26.000**. Overschrijding ≤ 10%: vrijgesteld tot 31/12, melden vóór 15/12 (formulier e604B), btw-plichtig vanaf 1/1. Overschrijding > 10%: meteen 21% btw vanaf de factuur die de grens doorbreekt. Omzet 2026 SGM: Kickstart Michelle €197 → ruim onder de grens. Clausule offertes: "Vrijgesteld van btw op basis van de kleine ondernemingsregeling. Indien de wettelijke omzetdrempel tijdens de looptijd van de overeenkomst wordt overschreden, wordt het maandbedrag verhoogd met 21% btw."
+3. **Peppol:** verplicht (ontvangen en versturen B2B). Al verstuurde pdf-facturen niet opnieuw. Tools: Accountable (gratis instap), Dexxter of Billit.
+4. **Klantenlisting:** altijd, ook nihil, met de totale jaaromzet. 2026 → vóór 31/3/2027 via Intervat.
+5. **Thuisladen:** slimme laadpaal of tussenmeter (kWh per sessie), × werkelijke prijs of CREG-tarief van het kwartaal, × beroeps%. Maandoverzichten bewaren.
+6. **Bewaren:** 10 jaar (digitaal in Drive mag). **VAPZ:** nog niet; pas bij structureel ±€2.000-3.000 netto winst per jaar.
