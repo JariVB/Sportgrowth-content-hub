@@ -197,3 +197,6 @@ Startpunt: pagina live 16/12, 0 volgers, IG-reels gaan automatisch mee. Bewijs d
 7. **Overal linken**: website, e-mailhandtekening, WhatsApp-profiel.
 8. **Advertenties**: niet vóór 31/1. Daarna eventueel een test met de case, €5/dag, doel berichten, doelgroep zaakvoerders sport in Vlaanderen.
 Meten op berichten (ANALYSE), niet op volgers. In het scorebord: FB-weergaven, FB-volgers, berichten via FB.
+
+## 17. Bewijs (17/12)
+Volledig systeem in `instagram/BEWIJS.md`: bewijs vóór belofte, bewijsladder (bereik → gedrag → leden), 5 vormen (case study-reel, klant aan het woord, case-carrousel, win van de week, bewijsregel overal) en het verzamelen bij elke klant (akkoord, nulmeting, meetmomenten, selfie op de filmdag, video na 30 dagen).
