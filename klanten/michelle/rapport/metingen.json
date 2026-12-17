@@ -93,7 +93,7 @@
  ],
  "resultaat": {
   "start_reacties": null,
-  "berichten": null,
+  "berichten": 5,
   "nieuwe_leden": 0,
   "hoe_gevonden": "10/12: 'veel berichten voor de prijzen' na reel 3 (aantal nog te tellen door Michelle) · 16/12: nog geen nieuwe klanten; mensen vragen telkens naar de prijs, Michelle antwoordt met een uitnodiging voor een gesprek (drempel). Tip: prijsindicatie + gratis kennismaking met concrete dag."
  },
@@ -300,6 +300,12 @@
    },
    "top": "reel 3 6,3K (incl. boost) · volgende eigen posts ±300 (stay young 306, Recover 305, Insentials 291) · SGM-filmdagreel 207",
    "noot": "incl. betaalde boost reel 3"
+  },
+  "berichten_klanten_16_12": {
+   "bron": "Michelle via Jari, 17/12",
+   "periode": "9/12-16/12",
+   "berichten": 5,
+   "klanten": 0
   }
  },
  "advertentie_michelle": "Bewust gestart door Michelle (10/12). In rapport organisch en betaald apart vermelden.",
