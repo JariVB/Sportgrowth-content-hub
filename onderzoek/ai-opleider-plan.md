@@ -39,3 +39,24 @@ Subsidie: nagaan of de KMO-portefeuille (Vlaanderen) opleidingen bij Jari kan on
 2. Claude maakt de workshop "AI voor de zaakvoerder: 10 uur per week terug".
 3. Gratis testen bij 2-3 bedrijven uit het netwerk → feedback en getuigenissen.
 4. Eerste betaalde workshops verkopen en 2 lezingen vastleggen.
+
+## Online coaching (17/12, vraag van Jari: "zoals Brian Mark")
+Er bestaat al een uitgewerkt plan in dit model: `producten/academy/PLAN.md` (funnel, waardeladder, pilot, planning, wettelijke punten). Dat plan blijft de basis; enkel het **onderwerp** moet nog gekozen worden.
+
+### Wat werkt in online coaching (en wat niet)
+- Werkt: één scherpe doelgroep, één concreet resultaat, eigen bewijs, elke week gratis content, een verkoopgesprek (hier zit Jari's sterkte), een programma met opvolging en groep.
+- Werkt niet: "coach voor iedereen", geen bewijs, beloftes over omzet, enkel een cursus zonder begeleiding (die wordt door AI goedkoop).
+
+### Drie mogelijke onderwerpen
+| Onderwerp | Voor wie | Bewijs van Jari | Vraag | Score |
+|---|---|---|---|---|
+| **A. Verkopen zonder te pushen (+ AI als assistent)** | zelfstandigen, coaches, dienstverleners | sterk: beste verkoper in 5 jaar fitness | groot, blijvend | ★★★★★ |
+| B. AI voor zelfstandigen: "10 uur per week terug" | zelfstandigen en kleine zaakvoerders | nog op te bouwen (leren in het openbaar) | groot, groeiend | ★★★★ |
+| C. Klanten via korte video's (huidig Academy-plan) | coaches en lokale dienstverleners | cases SGM | groot, veel concurrentie | ★★★★ |
+
+### Voorstel
+Combineer A en B tot één boodschap: **"AI doet het werk, jij verkoopt."**
+- AI maakt je content, opvolging, offertes en administratie.
+- Jij leert gesprekken voeren die klanten opleveren.
+- Video's (C) worden één module, geen apart programma.
+Keuze definitief maken bij de evaluatie op 1/2.
