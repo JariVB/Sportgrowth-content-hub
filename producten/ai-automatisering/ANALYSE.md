@@ -84,3 +84,35 @@ Gereedschap (geen eigen software): n8n of Make, ManyChat of Meta-koppeling voor 
 - **Platformregels:** Meta verandert de regels voor DM-automatisatie geregeld. Enkel officiële koppelingen gebruiken.
 - **Onderhoud:** elke klant extra = extra beheer. Daarom standaardiseren: één basis, kleine aanpassingen.
 - **Tijd:** Jari doet dit in bijberoep. Een derde project naast SGM en de Academy versnippert. Daarom: geen apart bedrijf, wel een module binnen SGM.
+
+## 8. AI-bestendig bouwen (17/12, vraag van Jari: "iets dat nooit verdwijnt")
+
+Niets is gegarandeerd voor altijd. Wel kun je bouwen op wat AI niet kan overnemen.
+
+**Wat AI wél overneemt:** alles wat op een scherm gebeurt en herhaalbaar is: teksten, captions, standaardmontage, stockbeelden, eenvoudige websites, simpele analyses. Wie dáár zijn waarde haalt, verliest.
+
+**Wat AI níét overneemt:**
+1. **Fysiek aanwezig zijn.** Een AI kan geen echte leden filmen in een echte zaak in Lokeren.
+2. **Echtheid.** Hoe meer AI-beelden het internet overspoelen, hoe meer echte mensen en echte beelden waard zijn.
+3. **Vertrouwen en relaties.** Mensen kopen van mensen die ze kennen.
+4. **Verantwoordelijkheid voor resultaat.** Een tool levert een uitkomst. Jij staat ervoor in.
+5. **Smaak en oordeel.** Kiezen wat werkt voor díé zaak.
+6. **Eigen publiek en netwerk.** Volgers, mailinglijst, klanten die je doorverwijzen. Dat is van jou, geen tool neemt het af.
+7. **Gemeenschap.** Mensen samenbrengen (offline en online).
+
+**Toets voor elk nieuw aanbod (5 vragen):**
+1. Kan een zaakvoerder dit binnen 2 jaar zelf met een app in 10 minuten? → zo ja, niet op bouwen.
+2. Heb ik ervoor ter plaatse of als persoon nodig? → hoe meer, hoe beter.
+3. Verkoop ik een resultaat (leden, klanten) of een taak (posts, een montage)? → resultaat.
+4. Bouw ik iets op dat van mij blijft (publiek, netwerk, cases, naam)? → altijd ja.
+5. Maakt AI dit voor mij goedkoper om te leveren? → zo ja, des te beter: AI als werknemer, niet als concurrent.
+
+**Toegepast op SGM:**
+| Deel | Risico | Wat doen |
+|---|---|---|
+| Captions, teksten, standaardmontage | hoog | AI laten doen, niet apart verkopen |
+| Echte beelden van echte leden en coaches | laag | kern van het aanbod, "echt" als verkoopargument |
+| Strategie en resultaat (leden binnenhalen) | laag | verkopen als resultaat, met cijfers |
+| Ledenmotor (opvolging) | middel: tools worden makkelijker | waarde zit in instellen, beheren en de koppeling met content |
+| Jari als persoon (padeltrainer, gezicht, netwerk Waasland) | zeer laag | zichtbaar blijven, persoonlijk merk opbouwen |
+| Academy (mensen leren werken met video en AI) | laag zolang er begeleiding en gemeenschap is | coaching en groep, niet enkel een cursus |
