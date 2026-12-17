@@ -76,3 +76,38 @@ Een goede kans scoort ja op alle vijf:
 2. Voer 15-20 gesprekken van 20 minuten met zaakvoerders: "Waar verlies je elke week tijd? Wat heb je al geprobeerd? Wat zou je ervoor betalen?"
 3. Schrijf letterlijk op wat ze zeggen. Komt hetzelfde probleem bij 10 van de 20 terug: dat is je product.
 4. Verkoop het eerst als dienst (met de hand en bestaande tools), pas daarna software bouwen.
+
+## 7. AI-workflows als bedrijf (17/12)
+De vraag is echt en groeit: bijna elke KMO zal binnen 10 jaar processen hebben die AI (deels) zelf uitvoert.
+
+**Wat bedrijven eigenlijk nodig hebben (en waar ze nu struikelen):**
+1. Weten welke processen ze hebben (meestal staat niets op papier).
+2. Kiezen welke de moeite waard zijn (veel tijd, vaak herhaald, duidelijke regels).
+3. Gegevens op orde (klantenlijst, prijzen, documenten).
+4. Bouwen en koppelen (mail, boekhouding, CRM, agenda, telefoon).
+5. Mensen meekrijgen (personeel vertrouwt of gebruikt het niet).
+6. Bewaken en onderhouden (tools veranderen, AI maakt fouten, regels veranderen).
+De tools (Make, Zapier, n8n, Microsoft Copilot, AI-agents) worden makkelijker. Stappen 1, 2, 5 en 6 blijven mensenwerk.
+
+**Workflows die in bijna elke branche terugkomen:**
+- aanvraag binnen → antwoord → opvolging → afspraak
+- factuur of document binnen → lezen → inboeken (Peppol/boekhouding)
+- offerte opmaken uit notities, foto's of een gesprek
+- mailbox sorteren en antwoorden voorbereiden
+- verslag uit een ingesproken memo of gesprek
+- nieuwe werknemer inwerken (documenten, uitleg, vragen)
+- wekelijks rapport uit verschillende systemen
+
+**Verdienmodel (drie lagen):**
+| Laag | Wat | Indicatieve prijs (te testen) |
+|---|---|---|
+| Doorlichting | 1-2 dagen processen in kaart, top 5 workflows met besparing | €750-2.500 vast |
+| Bouw | per workflow of per pakket | €1.500-7.500 |
+| Beheer | bewaken, aanpassen, rapport, opleiding | €250-1.500/maand |
+Het beheer is waar de blijvende waarde en de vaste inkomsten zitten.
+
+**Hoe je je onderscheidt van de duizenden "automatisatiebureaus":**
+- Kies één branche en bouw een **bibliotheek van kant-en-klare workflows** voor die branche. De tiende klant kost een fractie van de eerste.
+- Verkoop **uren terug of omzet**, geen techniek ("8 uur admin per week minder").
+- Neem **verantwoordelijkheid** (beheer, monitoring, AI Act/GDPR in orde).
+- Over 5-10 jaar vervangen AI-agents veel losse workflows. Wie dan de processen, de gegevens en het vertrouwen van de klant beheert, blijft nodig.
