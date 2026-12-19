@@ -27,3 +27,24 @@ Laatste post > 2 weken: nee · < 1 post/week: nee · enkel affiches/tekst: ja (b
 
 ## Volgende stap
 Doel vragen (17/12). Versturen za 19/12 vóór 12u: tekst met 3 punten + korte video-analyse (schermopname met stem, max. 90 s). Aanbod: 15 minuten gratis komen filmen (bv. Lieve met een nieuw lid) of Kickstart. Bewijs: Michelle (kennen ze).
+
+## Klaar om te sturen (za 19/12, geen antwoord op de doelvraag → gericht op nieuwe leden)
+
+**Tekst (DM):**
+Hey! Hier zijn jullie 3 verbeterpunten, zoals beloofd 🙌
+
+1. Toon echte mensen in plaats van affiches. Jullie beloven een rustige start met Lieve. Dat geloof je pas als je het ziet: een video van 20 seconden van Lieve met een nieuw lid zegt meer dan een affiche.
+2. Laat leden het zelf zeggen. De review van Martine over de yoga staat nu als tekst. Laat haar dat na de les van Tina zelf vertellen. Tag haar, dan deelt ze het met haar vrienden.
+3. Zet jullie bio in het Nederlands, met plaats en actie. Bijvoorbeeld:
+Fitness in Zele · 24/7 open
+Persoonlijke start met Lieve 💪
+Gratis kennismaking 👇
+
+In het filmpje hieronder toon ik het even. Als je wil, kom ik eens 15 minuten gratis filmen, bv. Lieve met een nieuw lid. Dan zie je meteen het verschil 🙂
+
+**Script video-analyse (schermopname van hun profiel met je stem, max. 90 s):**
+1. (profiel, langzaam scrollen) "Hey, Jari van SportGrowth Media. Ik heb even naar jullie Instagram gekeken."
+2. (open de affiche 'Koffie & Kracht') "Jullie posten heel regelmatig, top. Maar bijna alles is een affiche, en daar scrollen mensen snel voorbij. Wat ze willen zien: hoe voelt het om hier binnen te stappen?"
+3. (open 'Kom op adem, kom op kracht' met Lieve) "Deze belofte is sterk: rustig trainen met iemand die je op weg helpt. Film dat. Twintig seconden van Lieve met een nieuw lid."
+4. (open de review van Martine) "Deze review: laat Martine het zelf zeggen, na de yoga. Tag haar, dan zien al haar vrienden het."
+5. (terug naar de bio) "En de bio: in het Nederlands, met waar jullie zitten en een uitnodiging. Wil je dat ik eens 15 minuten kom filmen? Laat maar weten."
